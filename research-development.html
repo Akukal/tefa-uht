@@ -172,28 +172,27 @@
                         <div class="notice">Submitting this prototype form does not book a trial or confirm technical
                             feasibility. The TEFA UHT team must review the request and confirm the next steps.</div>
                     </div>
-                    <form class="form-panel demo-form" novalidate>
+                    <form class="form-panel" action="https://formsubmit.co/haikalidris199@gmail.com" method="POST">
                         <h3>Project brief</h3>
-                        <label>Full name<input placeholder="Your name" required></label>
-                        <label>Company / institution<input placeholder="Organization name" required></label>
+                        <input type="hidden" name="_subject" value="New TEFA UHT R&amp;D project inquiry">
+                        <label>Full name<input name="full_name" placeholder="Your name" required></label>
+                        <label>Company / institution<input name="organization" placeholder="Organization name" required></label>
                         <div class="form-row">
-                            <label>Email<input type="email" placeholder="name@company.com" required></label>
-                            <label>WhatsApp number<input type="tel" placeholder="+62..."></label>
+                            <label>Email<input type="email" name="email" placeholder="name@company.com" required></label>
+                            <label>WhatsApp number<input type="tel" name="whatsapp" placeholder="+62..."></label>
                         </div>
-                        <label>Product category<select required>
+                        <label>Product category<select name="product_category" required>
                                 <option value="">Select a category</option>
                                 <option>Milk-based beverage</option>
                                 <option>Plant-based beverage</option>
                                 <option>Other liquid food</option>
                             </select></label>
-                        <label>Expected raw material volume<input placeholder="e.g. 500 litres"></label>
-                        <label>Project objective<textarea rows="4"
+                        <label>Expected raw material volume<input name="expected_raw_material_volume" placeholder="e.g. 500 litres"></label>
+                        <label>Project objective<textarea name="project_objective" rows="4"
                                 placeholder="Describe your product and what you want to explore..."
                                 required></textarea></label>
                         <button class="btn btn-light" type="submit">Submit project brief →</button>
-                        <p class="form-note">Demo form only — not connected to a receiving system.</p>
-                        <div class="form-success" role="status">Your demo form has been validated. This is not a
-                            confirmed trial — connect this form to an official channel before launch.</div>
+                        <p class="form-note">Your project brief will be sent to the TEFA UHT team. Submission does not confirm a trial.</p>
                     </form>
                 </div>
             </div>

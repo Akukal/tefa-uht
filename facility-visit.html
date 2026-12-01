@@ -65,29 +65,29 @@
           <h2>Tell us about<br>your <em>group.</em></h2>
           <p class="lead">Include the purpose of the visit, group size, and a preferred date. Alternative dates help the team plan.</p>
         </div>
-        <form class="form-panel demo-form" novalidate>
+        <form class="form-panel" action="https://formsubmit.co/haikalidris199@gmail.com" method="POST">
           <h3>Facility visit request</h3>
-          <label>Institution / organization<input placeholder="e.g. Universitas X" required></label>
-          <label>Responsible person<input placeholder="Full name" required></label>
+          <input type="hidden" name="_subject" value="New TEFA UHT facility visit request">
+          <label>Institution / organization<input name="organization" placeholder="e.g. Universitas X" required></label>
+          <label>Responsible person<input name="responsible_person" placeholder="Full name" required></label>
           <div class="form-row">
-            <label>Email<input type="email" placeholder="name@example.com" required></label>
-            <label>WhatsApp number<input type="tel" placeholder="+62..."></label>
+            <label>Email<input type="email" name="email" placeholder="name@example.com" required></label>
+            <label>WhatsApp number<input type="tel" name="whatsapp" placeholder="+62..."></label>
           </div>
           <div class="form-row">
-            <label>Number of participants<input type="number" min="1" placeholder="e.g. 25" required></label>
-            <label>Proposed date<input type="date" required></label>
+            <label>Number of participants<input type="number" name="participants" min="1" placeholder="e.g. 25" required></label>
+            <label>Proposed date<input type="date" name="proposed_date" required></label>
           </div>
-          <label>Purpose of visit<select required>
+          <label>Purpose of visit<select name="purpose" required>
             <option value="">Select a purpose</option>
             <option>Academic / study visit</option>
             <option>Industry / partner visit</option>
             <option>Community / government visit</option>
             <option>Other</option>
           </select></label>
-          <label>Additional notes<textarea rows="3" placeholder="Anything the team should know?"></textarea></label>
+          <label>Additional notes<textarea name="additional_notes" rows="3" placeholder="Anything the team should know?"></textarea></label>
           <button class="btn btn-primary" type="submit">Submit visit request →</button>
-          <p class="form-note">Demo form only — no visit is scheduled until confirmed.</p>
-          <div class="form-success" role="status">Your demo request has been validated. The visit is not yet scheduled — connect this form to an official channel before launch.</div>
+          <p class="form-note">Your request will be sent to the TEFA UHT team. A visit is not scheduled until confirmed.</p>
         </form>
       </div>
     </div>

@@ -48,20 +48,21 @@
           <p>Share your organization, event date, quantity, and preferred flavour. Availability requires confirmation.</p>
           <div class="notice">This is an inquiry form, not an instant purchase or confirmed order. Product supply is subject to availability and confirmation by the TEFA UHT manager. Requests are limited to internal campus needs.</div>
         </div>
-        <form class="form-panel demo-form" novalidate>
+        <form class="form-panel" action="https://formsubmit.co/haikalidris199@gmail.com" method="POST">
           <h3>Event supply inquiry</h3>
-          <label>Committee / department name<input placeholder="Your organization" required></label>
-          <label>Contact person<input placeholder="Full name" required></label>
+          <input type="hidden" name="_subject" value="New TEFA UHT event supply inquiry">
+          <label>Committee / department name<input name="organization" placeholder="Your organization" required></label>
+          <label>Contact person<input name="contact_person" placeholder="Full name" required></label>
           <div class="form-row">
-            <label>Email<input type="email" placeholder="name@example.com" required></label>
-            <label>WhatsApp number<input type="tel" placeholder="+62..." required></label>
+            <label>Email<input type="email" name="email" placeholder="name@example.com" required></label>
+            <label>WhatsApp number<input type="tel" name="whatsapp" placeholder="+62..." required></label>
           </div>
-          <label>Event name<input placeholder="e.g. Graduation ceremony" required></label>
+          <label>Event name<input name="event_name" placeholder="e.g. Graduation ceremony" required></label>
           <div class="form-row">
-            <label>Event date<input type="date" required></label>
-            <label>Estimated quantity<input type="number" min="1" placeholder="Number of bottles" required></label>
+            <label>Event date<input type="date" name="event_date" required></label>
+            <label>Estimated quantity<input type="number" name="estimated_quantity" min="1" placeholder="Number of bottles" required></label>
           </div>
-          <label>Preferred flavour<select required>
+          <label>Preferred flavour<select name="preferred_flavour" required>
             <option value="">Choose a flavour</option>
             <option>Strawberry</option>
             <option>Chocolate</option>
@@ -69,10 +70,9 @@
             <option>Plain</option>
             <option>To be discussed</option>
           </select></label>
-          <label>Additional details<textarea rows="3" placeholder="Delivery location, schedule, or other notes..."></textarea></label>
+          <label>Additional details<textarea name="additional_details" rows="3" placeholder="Delivery location, schedule, or other notes..."></textarea></label>
           <button class="btn btn-primary" type="submit">Send event inquiry →</button>
-          <p class="form-note">Demo form only — no order is sent or confirmed.</p>
-          <div class="form-success" role="status">Your demo inquiry has been validated. This is not a confirmed order — connect this form to an official channel before launch.</div>
+          <p class="form-note">Your inquiry will be sent to the TEFA UHT team. This is not a confirmed order.</p>
         </form>
       </div>
     </div>
