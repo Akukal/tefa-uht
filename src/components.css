@@ -609,7 +609,7 @@ em {
 }
 
 .section.dark p {
-    color: #B9CBC0
+    color: gray
 }
 
 .section-head {
@@ -664,7 +664,8 @@ em {
 }
 
 .card h3 {
-    margin: 0
+    margin: 0;
+    color: var(--ink);
 }
 
 .card p {
@@ -680,7 +681,7 @@ em {
 }
 
 .card.featured h3 {
-    color: var(--cream)
+    color: var(--soft-ink)
 }
 
 .card.featured p {
@@ -688,7 +689,7 @@ em {
 }
 
 .card.featured .num {
-    color: var(--accent)
+    color: var(--accent-soft)
 }
 
 .split {
