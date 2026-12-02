@@ -796,6 +796,14 @@ em {
     line-height: 1.55
 }
 
+.contact-map {
+    display: block;
+    width: 100%;
+    height: clamp(280px, 52vw, 450px);
+    border: 0;
+    border-radius: var(--radius-lg)
+}
+
 .section.dark .notice {
     background: rgba(217, 130, 43, .12);
     color: #E5D9C7;
