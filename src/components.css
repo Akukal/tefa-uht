@@ -1127,6 +1127,23 @@ em {
     padding: 18px 20px 20px
 }
 
+.catalogue-card .product-order {
+    margin: 0 20px 20px;
+}
+
+.form-help {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 1.4;
+    text-transform: none;
+}
+
+.section.dark .form-help {
+    color: #B9CBC0;
+}
+
 .catalogue-card .badge {
     position: absolute;
     top: 14px;
@@ -1486,7 +1503,12 @@ em {
 /* Responsive safeguards: content breakpoints, not device presets. */
 html,
 body {
-    overflow-x: hidden;
+    overflow-x: clip;
+}
+
+#project-inquiry,
+#event-order-form {
+    scroll-margin-top: 96px;
 }
 
 .wrap {

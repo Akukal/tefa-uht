@@ -4,27 +4,33 @@
 
     if (nav) {
         const normalizePath = path => path.replace(/index\.html$/i, '').replace(/\/+$/, '') || '/';
-        const currentPath = normalizePath(window.location.pathname);
+        const updateActiveNav = () => {
+            const currentPath = normalizePath(window.location.pathname);
 
-        nav.querySelectorAll('.nav-link.active, .dropdown-menu a.active').forEach(link => {
-            link.classList.remove('active');
-            link.removeAttribute('aria-current');
-        });
+            nav.querySelectorAll('.nav-link.active, .dropdown-menu a.active').forEach(link => {
+                link.classList.remove('active');
+                link.removeAttribute('aria-current');
+            });
 
-        nav.querySelectorAll('a[href]').forEach(link => {
-            const destination = new URL(link.href, window.location.href);
-            if (destination.origin !== window.location.origin ||
-                normalizePath(destination.pathname) !== currentPath) {
-                return;
-            }
+            nav.querySelectorAll('a[href]').forEach(link => {
+                const destination = new URL(link.href, window.location.href);
+                if (destination.origin !== window.location.origin ||
+                    normalizePath(destination.pathname) !== currentPath ||
+                    destination.hash !== window.location.hash) {
+                    return;
+                }
 
-            link.classList.add('active');
-            link.setAttribute('aria-current', 'page');
-            const dropdown = link.closest('.nav-dropdown');
-            if (dropdown) {
-                dropdown.querySelector('.dropdown-trigger').classList.add('active');
-            }
-        });
+                link.classList.add('active');
+                link.setAttribute('aria-current', 'page');
+                const dropdown = link.closest('.nav-dropdown');
+                if (dropdown) {
+                    dropdown.querySelector('.dropdown-trigger').classList.add('active');
+                }
+            });
+        };
+
+        updateActiveNav();
+        window.addEventListener('hashchange', updateActiveNav);
     }
 
     if (toggle && nav) {
@@ -76,6 +82,14 @@
                 toggle.focus();
             }
         });
+    }
+
+    const flavourSelect = document.querySelector('[name="preferred_flavour"]');
+    const requestedFlavour = new URLSearchParams(window.location.search).get('flavour');
+    if (flavourSelect && requestedFlavour) {
+        const option = Array.from(flavourSelect.options).find(item =>
+            item.value.toLowerCase() === requestedFlavour.toLowerCase());
+        if (option) flavourSelect.value = option.value;
     }
 
     const header = document.querySelector('.site-header');

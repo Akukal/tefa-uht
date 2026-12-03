@@ -18,7 +18,7 @@
 <body>
     <div class="topbar">
         <div class="wrap topbar-inner"><span class="topbar-tag"><span class="dot"></span> Teaching Factory · Politeknik
-                Negeri Jember</span><a href="../get-involved/contact/">Get in touch →</a></div>
+                Negeri Jember</span><a href="../get-involved/contact/">Contact →</a></div>
     </div>
 
     <header class="site-header" id="top">
@@ -30,7 +30,16 @@
             <nav class="main-nav" id="mainNav" aria-label="Primary">
                 <a class="nav-link" href="../">Home</a>
                 <a class="nav-link" href="../about/">About</a>
-                <a class="nav-link active" href="./">R&amp;D Services</a>
+                <div class="nav-dropdown">
+                    <button class="nav-link dropdown-trigger" type="button">R&amp;D Services <svg class="caret"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M6 9l6 6 6-6" />
+                        </svg></button>
+                    <div class="dropdown-menu">
+                        <a href="./">Overview</a>
+                        <a href="#project-inquiry">Project Inquiry</a>
+                    </div>
+                </div>
                 <div class="nav-dropdown"><button class="nav-link dropdown-trigger" type="button">Facilities <svg
                             class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                             <path d="M6 9l6 6 6-6" />
@@ -52,9 +61,9 @@
                     <div class="dropdown-menu"><a href="../get-involved/collaboration/">Collaboration</a><a
                             href="../get-involved/facility-visit/">Facility Visit</a><a href="../get-involved/contact/">Contact</a></div>
                 </div>
-                <a class="nav-link nav-cta" href="../get-involved/contact/">Get in touch</a>
+                <a class="nav-link nav-cta" href="../get-involved/contact/">Contact</a>
             </nav>
-            <a class="header-cta" href="../get-involved/contact/">Get in touch →</a>
+            <a class="header-cta" href="../get-involved/contact/">Contact →</a>
         </div>
     </header>
 
@@ -66,7 +75,7 @@
                 <h1>Test smarter.<br><em>Develop with purpose.</em></h1>
                 <p>Explore liquid food processing at pilot scale. Start with your product idea and trial objectives.</p>
                 <div class="hero-actions" style="margin-top:24px"><a class="btn btn-light"
-                        href="#project-inquiry">Discuss a project →</a><a class="btn btn-ghost"
+                        href="#project-inquiry">Start a project inquiry →</a><a class="btn btn-ghost"
                         href="../facilities/overview/">Explore
                         facilities</a></div>
             </div>
@@ -178,7 +187,7 @@
                         <label>Company / institution<input name="organization" placeholder="Organization name" required></label>
                         <div class="form-row">
                             <label>Email<input type="email" name="email" placeholder="name@company.com" required></label>
-                            <label>WhatsApp number<input type="tel" name="whatsapp" placeholder="+62..."></label>
+                            <label>WhatsApp number<input type="tel" name="whatsapp" placeholder="+62 812-3456-7890"></label>
                         </div>
                         <label>Product category<select name="product_category" required>
                                 <option value="">Select a category</option>
@@ -186,7 +195,7 @@
                                 <option>Plant-based beverage</option>
                                 <option>Other liquid food</option>
                             </select></label>
-                        <label>Expected raw material volume<input name="expected_raw_material_volume" placeholder="e.g. 500 litres"></label>
+                        <label>Expected raw material volume (L)<input name="expected_raw_material_volume" placeholder="e.g. 500"></label>
                         <label>Project objective<textarea name="project_objective" rows="4"
                                 placeholder="Describe your product and what you want to explore..."
                                 required></textarea></label>

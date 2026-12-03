@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../../src/components.css">
 </head>
 <body>
-<div class="topbar"><div class="wrap topbar-inner"><span class="topbar-tag"><span class="dot"></span> Teaching Factory · Politeknik Negeri Jember</span><a href="../../get-involved/contact/">Get in touch →</a></div></div>
+<div class="topbar"><div class="wrap topbar-inner"><span class="topbar-tag"><span class="dot"></span> Teaching Factory · Politeknik Negeri Jember</span><a href="../../get-involved/contact/">Contact →</a></div></div>
 
 <header class="site-header" id="top">
   <div class="wrap header-inner">
@@ -18,13 +18,13 @@
     <nav class="main-nav" id="mainNav" aria-label="Primary">
       <a class="nav-link" href="../../">Home</a>
       <a class="nav-link" href="../../about/">About</a>
-      <a class="nav-link" href="../../research-development/">R&amp;D Services</a>
+      <div class="nav-dropdown"><button class="nav-link dropdown-trigger" type="button">R&amp;D Services <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button><div class="dropdown-menu"><a href="../../research-development/">Overview</a><a href="../../research-development/#project-inquiry">Project Inquiry</a></div></div>
       <div class="nav-dropdown"><button class="nav-link dropdown-trigger" type="button">Facilities <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button><div class="dropdown-menu"><a href="../../facilities/overview/">Overview</a><a href="../../facilities/gallery/">Gallery</a></div></div>
       <div class="nav-dropdown"><button class="nav-link dropdown-trigger active" type="button">Products <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button><div class="dropdown-menu"><a href="../catalogue/">Catalogue</a><a href="../milk-knowledge/">Milk Knowledge</a><a href="./">Event Orders</a></div></div>
       <div class="nav-dropdown"><button class="nav-link dropdown-trigger" type="button">Get Involved <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button><div class="dropdown-menu"><a href="../../get-involved/collaboration/">Collaboration</a><a href="../../get-involved/facility-visit/">Facility Visit</a><a href="../../get-involved/contact/">Contact</a></div></div>
-      <a class="nav-link nav-cta" href="../../get-involved/contact/">Get in touch</a>
+      <a class="nav-link nav-cta" href="../../get-involved/contact/">Contact</a>
     </nav>
-    <a class="header-cta" href="../../get-involved/contact/">Get in touch →</a>
+    <a class="header-cta" href="../../get-involved/contact/">Contact →</a>
   </div>
 </header>
 
@@ -48,27 +48,25 @@
           <p>Share your organization, event date, quantity, and preferred flavour so the team can plan campus supply.</p>
           <div class="notice">This is an inquiry form, not an instant purchase. The manager reviews each request against the production schedule and campus needs. Requests are limited to internal campus activities.</div>
         </div>
-        <form class="form-panel" action="https://formsubmit.co/haikalidris199@gmail.com" method="POST">
+        <form class="form-panel" id="event-order-form" action="https://formsubmit.co/haikalidris199@gmail.com" method="POST">
           <h3>Event supply inquiry</h3>
           <input type="hidden" name="_subject" value="New TEFA UHT event supply inquiry">
           <label>Committee / department name<input name="organization" placeholder="Your organization" required></label>
           <label>Contact person<input name="contact_person" placeholder="Full name" required></label>
           <div class="form-row">
             <label>Email<input type="email" name="email" placeholder="name@example.com" required></label>
-            <label>WhatsApp number<input type="tel" name="whatsapp" placeholder="+62..." required></label>
+            <label>WhatsApp number<input type="tel" name="whatsapp" placeholder="+62 812-3456-7890" required></label>
           </div>
           <label>Event name<input name="event_name" placeholder="e.g. Graduation ceremony" required></label>
           <div class="form-row">
-            <label>Event date<input type="date" name="event_date" required></label>
-            <label>Estimated quantity<input type="number" name="estimated_quantity" min="1" placeholder="Number of bottles" required></label>
+            <label>Event date<input type="date" name="event_date" required><small class="form-help">Select the date from the calendar.</small></label>
+            <label>Estimated quantity (bottles)<input type="number" name="estimated_quantity" min="1" placeholder="e.g. 100" required></label>
           </div>
           <label>Preferred flavour<select name="preferred_flavour" required>
             <option value="">Choose a flavour</option>
-            <option>Strawberry</option>
-            <option>Chocolate</option>
-            <option>Vanilla</option>
-            <option>Plain</option>
-            <option>To be discussed</option>
+            <option value="Strawberry">Strawberry</option>
+            <option value="Chocolate">Chocolate</option>
+            <option value="Plain">Plain</option>
           </select></label>
           <label>Additional details<textarea name="additional_details" rows="3" placeholder="Delivery location, schedule, or other notes..."></textarea></label>
           <button class="btn btn-primary" type="submit">Send event inquiry →</button>

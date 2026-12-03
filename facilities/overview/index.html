@@ -18,7 +18,7 @@
 <body>
     <div class="topbar">
         <div class="wrap topbar-inner"><span class="topbar-tag"><span class="dot"></span> Teaching Factory · Politeknik
-                Negeri Jember</span><a href="../../get-involved/contact/">Get in touch →</a></div>
+                Negeri Jember</span><a href="../../get-involved/contact/">Contact →</a></div>
     </div>
 
     <header class="site-header" id="top">
@@ -30,7 +30,16 @@
             <nav class="main-nav" id="mainNav" aria-label="Primary">
                 <a class="nav-link" href="../../">Home</a>
                 <a class="nav-link" href="../../about/">About</a>
-                <a class="nav-link" href="../../research-development/">R&amp;D Services</a>
+                <div class="nav-dropdown">
+                    <button class="nav-link dropdown-trigger" type="button">R&amp;D Services <svg class="caret"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M6 9l6 6 6-6" />
+                        </svg></button>
+                    <div class="dropdown-menu">
+                        <a href="../../research-development/">Overview</a>
+                        <a href="../../research-development/#project-inquiry">Project Inquiry</a>
+                    </div>
+                </div>
                 <div class="nav-dropdown"><button class="nav-link dropdown-trigger active" type="button">Facilities
                         <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                             <path d="M6 9l6 6 6-6" />
@@ -52,9 +61,9 @@
                     <div class="dropdown-menu"><a href="../../get-involved/collaboration/">Collaboration</a><a
                             href="../../get-involved/facility-visit/">Facility Visit</a><a href="../../get-involved/contact/">Contact</a></div>
                 </div>
-                <a class="nav-link nav-cta" href="../../get-involved/contact/">Get in touch</a>
+                <a class="nav-link nav-cta" href="../../get-involved/contact/">Contact</a>
             </nav>
-            <a class="header-cta" href="../../get-involved/contact/">Get in touch →</a>
+            <a class="header-cta" href="../../get-involved/contact/">Contact →</a>
         </div>
     </header>
 
@@ -78,6 +87,23 @@
                     </div>
                     <p>The facility includes UHT and tubular sterilization equipment, automatic packaging, and PLC-based
                         controls. Machine readiness varies — see notes below.</p>
+                </div>
+                <div class="stat-strip" aria-label="Published UHT process parameters">
+                    <div class="stat"><strong>1,000 L</strong><span>Published process capacity</span></div>
+                    <div class="stat"><strong>135–150 °C</strong><span>UHT temperature</span></div>
+                    <div class="stat"><strong>2–5 sec</strong><span>Process duration</span></div>
+                </div>
+                <p class="catalogue-note">Illustrative facility preview</p>
+                <div class="gallery-grid">
+                    <a class="gallery-tile" href="../gallery/" data-label="PROCESSING EQUIPMENT"
+                        aria-label="Open the facility gallery: processing equipment"
+                        style="background-image:url('https://polije.ac.id/wp-content/uploads/elementor/thumbs/DSC00447-rixrdlelvocpfpgqur18v9m9b4y0dqiop4zdx0ii2m.jpg')"></a>
+                    <a class="gallery-tile" href="../gallery/" data-label="CONTROL &amp; AUTOMATION"
+                        aria-label="Open the facility gallery: control and automation"
+                        style="background-image:url('https://polije.ac.id/wp-content/uploads/elementor/thumbs/IMG_4478-rixrdlelvocpfpgqur18v9m9b4y0dqiop4zdx0iiv8.jpg')"></a>
+                    <a class="gallery-tile" href="../gallery/" data-label="PRACTICAL LEARNING"
+                        aria-label="Open the facility gallery: practical learning"
+                        style="background-image:url('https://polije.ac.id/wp-content/uploads/elementor/thumbs/WhatsApp-Image-2025-11-06-at-10.27.00-rixrdlelvocpfpgqur18v9m9b4y0dqiop4zdx0ijia.jpeg')"></a>
                 </div>
 
                 <table class="data-table">
@@ -131,22 +157,19 @@
                     <article class="card">
                         <div class="num">01 / PROCESSING</div>
                         <h3>UHT Processing Machine</h3>
-                        <p>Part of the facility's processing line. At the time of interview and observation, the machine
-                            was still undergoing optimization.</p>
+                        <p>The UHT machine was undergoing optimization at the time of observation.</p>
                         <div class="status pending">Under optimization</div>
                     </article>
                     <article class="card">
                         <div class="num">02 / PROCESSING</div>
                         <h3>Sterilization Machine</h3>
-                        <p>A tubular sterilization unit is available. Production is currently constrained by the
-                            availability of specialized packaging required for the process.</p>
+                        <p>Production depends on specialized packaging.</p>
                         <div class="status pending">Packaging constraint</div>
                     </article>
                     <article class="card featured">
                         <div class="num">03 / PACKAGING</div>
                         <h3>Automatic Packaging</h3>
-                        <p>Automatic filling and packaging system designed to operate as a closed process. Packaging has
-                            been a recurring technical challenge.</p>
+                        <p>Closed-process filling, with packaging as a known technical challenge.</p>
                         <div class="status" style="color:#C9E0D2">Observed in facility</div>
                     </article>
                 </div>
@@ -159,9 +182,8 @@
                     <div>
                         <span class="eyebrow">Control &amp; process flow</span>
                         <h2>Centralized control.<br><em>Connected stages.</em></h2>
-                        <p class="lead">Equipment operation and material transfer are managed centrally through a
-                            Programmable Logic Controller (PLC) panel.</p>
-                        <p>Students can observe automation, process sequencing, and troubleshooting.</p>
+                        <p class="lead">A PLC panel coordinates equipment and material transfer, giving students
+                            hands-on experience with process sequencing and troubleshooting.</p>
                         <div class="notice">This page describes observed facility features. Detailed machine
                             specifications, throughput, operating parameters, and availability should be requested from
                             the facility manager.</div>
@@ -209,6 +231,7 @@
                 </table>
                 <div class="notice">The published capacity is up to 1,000 litres per process. The UHT machine is
                     undergoing optimization, and the tubular sterilization process depends on specialized packaging.</div>
+                <a class="btn btn-primary" href="../../research-development/#project-inquiry">Start an R&amp;D project inquiry →</a>
             </div>
         </section>
 
@@ -219,26 +242,25 @@
                         <span class="eyebrow">Learning through operation</span>
                         <h2>Understand each<br><em>stage of the line.</em></h2>
                     </div>
-                    <p>Students learn each stage of the production workflow — not just the final product.</p>
+                    <p>Students practise the main production stages.</p>
                 </div>
                 <div class="feature-list">
                     <article><b>01</b>
                         <div>
                             <h3>Mixing</h3>
-                            <p>Preparation and mixing of ingredients according to production requirements.</p>
+                            <p>Ingredient preparation and formulation.</p>
                         </div>
                     </article>
                     <article><b>02</b>
                         <div>
                             <h3>Heating &amp; processing</h3>
-                            <p>Observation of the heating and processing stages using available equipment.</p>
+                            <p>Heat treatment using available equipment.</p>
                         </div>
                     </article>
                     <article><b>03</b>
                         <div>
                             <h3>Filling &amp; packaging</h3>
-                            <p>Understanding the automated filling and packaging flow, including operational challenges
-                                at this stage.</p>
+                            <p>Automated filling and packaging flow.</p>
                         </div>
                     </article>
                 </div>

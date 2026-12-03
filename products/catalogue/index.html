@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../../src/components.css">
 </head>
 <body>
-<div class="topbar"><div class="wrap topbar-inner"><span class="topbar-tag"><span class="dot"></span> Teaching Factory · Politeknik Negeri Jember</span><a href="../../get-involved/contact/">Get in touch →</a></div></div>
+<div class="topbar"><div class="wrap topbar-inner"><span class="topbar-tag"><span class="dot"></span> Teaching Factory · Politeknik Negeri Jember</span><a href="../../get-involved/contact/">Contact →</a></div></div>
 
 <header class="site-header" id="top">
   <div class="wrap header-inner">
@@ -18,13 +18,13 @@
     <nav class="main-nav" id="mainNav" aria-label="Primary">
       <a class="nav-link" href="../../">Home</a>
       <a class="nav-link" href="../../about/">About</a>
-      <a class="nav-link" href="../../research-development/">R&amp;D Services</a>
+      <div class="nav-dropdown"><button class="nav-link dropdown-trigger" type="button">R&amp;D Services <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button><div class="dropdown-menu"><a href="../../research-development/">Overview</a><a href="../../research-development/#project-inquiry">Project Inquiry</a></div></div>
       <div class="nav-dropdown"><button class="nav-link dropdown-trigger" type="button">Facilities <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button><div class="dropdown-menu"><a href="../../facilities/overview/">Overview</a><a href="../../facilities/gallery/">Gallery</a></div></div>
       <div class="nav-dropdown"><button class="nav-link dropdown-trigger active" type="button">Products <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button><div class="dropdown-menu"><a href="./">Catalogue</a><a href="../milk-knowledge/">Milk Knowledge</a><a href="../event-orders/">Event Orders</a></div></div>
       <div class="nav-dropdown"><button class="nav-link dropdown-trigger" type="button">Get Involved <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button><div class="dropdown-menu"><a href="../../get-involved/collaboration/">Collaboration</a><a href="../../get-involved/facility-visit/">Facility Visit</a><a href="../../get-involved/contact/">Contact</a></div></div>
-      <a class="nav-link nav-cta" href="../../get-involved/contact/">Get in touch</a>
+      <a class="nav-link nav-cta" href="../../get-involved/contact/">Contact</a>
     </nav>
-    <a class="header-cta" href="../../get-involved/contact/">Get in touch →</a>
+    <a class="header-cta" href="../../get-involved/contact/">Contact →</a>
   </div>
 </header>
 
@@ -53,14 +53,17 @@
           <img src="../../assets/images/products/strawberry-milk.png" alt="TEFA Dairy strawberry milk">
           <span class="badge accent">Featured</span>
           <h3>Strawberry</h3>
+          <a class="btn btn-ghost product-order" href="../event-orders/?flavour=strawberry#event-order-form">Request strawberry →</a>
         </article>
         <article class="catalogue-card">
           <img src="../../assets/images/products/chocolate-milk.png" alt="TEFA Dairy chocolate milk">
           <h3>Chocolate</h3>
+          <a class="btn btn-ghost product-order" href="../event-orders/?flavour=chocolate#event-order-form">Request chocolate →</a>
         </article>
         <article class="catalogue-card">
           <img src="../../assets/images/products/plain-milk.png" alt="TEFA Dairy plain milk">
           <h3>Plain</h3>
+          <a class="btn btn-ghost product-order" href="../event-orders/?flavour=plain#event-order-form">Request plain →</a>
         </article>
       </div>
       <p class="catalogue-note">TEFA Dairy pasteurized milk is available in strawberry, chocolate, and plain variants.</p>
@@ -130,7 +133,7 @@
   <section class="cta-band">
     <div class="wrap cta-inner">
       <h2>Need <em>event supply?</em></h2>
-      <a class="btn btn-primary" href="../event-orders/">Event orders →</a>
+      <a class="btn btn-primary" href="../event-orders/#event-order-form">Request campus event supply →</a>
     </div>
   </section>
 </main>
