@@ -68,6 +68,17 @@ button {
     color: inherit
 }
 
+:where(a, button, input, select, textarea):focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px
+}
+
+button:not(:disabled):active,
+a.btn:active,
+a.header-cta:active {
+    transform: translateY(1px) scale(.98)
+}
+
 input,
 select,
 textarea {
@@ -152,7 +163,7 @@ em {
     font-weight: 600;
     font-size: 14px;
     letter-spacing: .01em;
-    transition: transform .2s, background .2s, color .2s, border-color .2s;
+    transition: transform .2s, background .2s, color .2s, border-color .2s, box-shadow .2s;
     white-space: nowrap
 }
 
@@ -170,7 +181,9 @@ em {
 }
 
 .btn-primary:hover {
-    background: var(--forest-deep)
+    background: var(--forest-deep);
+    box-shadow: 0 8px 18px rgba(11, 42, 30, .18);
+    transform: translateY(-2px)
 }
 
 .btn-ghost {
@@ -181,16 +194,38 @@ em {
 
 .btn-ghost:hover {
     border-color: var(--forest);
-    background: #fff
+    background: #fff;
+    transform: translateY(-2px)
 }
 
 .btn-light {
     background: var(--cream);
-    color: var(--forest)
+    color: var(--forest);
+    border: 1px solid var(--line)
 }
 
 .btn-light:hover {
-    background: #fff
+    color: var(--cream);
+    background: var(--forest);
+    border-color: var(--forest);
+    transform: translateY(-2px)
+}
+
+.page-hero .btn-light:hover {
+    color: var(--forest);
+    background: var(--sage);
+    border-color: var(--cream)
+}
+
+.page-hero .btn-ghost {
+    color: var(--cream);
+    border-color: rgba(255, 255, 255, .25)
+}
+
+.page-hero .btn-ghost:hover {
+    color: var(--forest);
+    background: var(--cream);
+    border-color: var(--cream)
 }
 
 /* ---------- Topbar ---------- */
@@ -306,7 +341,7 @@ em {
     font-weight: 600;
     color: var(--ink-soft);
     border-radius: 8px;
-    transition: .2s;
+    transition: color .2s, background-color .2s, transform .2s, box-shadow .2s;
     display: inline-flex;
     align-items: center;
     gap: 6px;
@@ -316,12 +351,19 @@ em {
 
 .nav-link:hover {
     color: var(--forest);
-    background: var(--sage)
+    background: var(--sage);
+    transform: translateY(-1px)
 }
 
 .nav-link.active {
-    color: var(--forest);
-    background: var(--sage)
+    color: var(--cream);
+    background: var(--forest);
+    box-shadow: inset 0 -2px var(--accent)
+}
+
+.nav-link.active:hover {
+    color: var(--cream);
+    background: var(--forest-deep)
 }
 
 .nav-cta {
@@ -343,7 +385,15 @@ em {
 }
 
 .header-cta:hover {
-    background: var(--forest-deep)
+    background: var(--forest-deep);
+    box-shadow: 0 8px 18px rgba(11, 42, 30, .18);
+    transform: translateY(-2px)
+}
+
+.btn:active,
+.header-cta:active,
+.nav-link:active {
+    transform: translateY(1px) scale(.98)
 }
 
 .nav-dropdown {
@@ -356,10 +406,16 @@ em {
     height: 10px
 }
 
-.nav-dropdown:hover .dropdown-trigger,
-.nav-dropdown:focus-within .dropdown-trigger {
+.nav-dropdown:hover .dropdown-trigger:not(.active),
+.nav-dropdown:focus-within .dropdown-trigger:not(.active),
+.nav-dropdown.is-open .dropdown-trigger:not(.active) {
     color: var(--forest);
     background: var(--sage)
+}
+
+.nav-dropdown.is-open .dropdown-trigger.active {
+    color: var(--cream);
+    background: var(--forest-deep)
 }
 
 .nav-dropdown:hover .caret,
@@ -405,6 +461,16 @@ em {
     color: var(--forest)
 }
 
+.dropdown-menu a.active {
+    color: var(--forest);
+    background: var(--sage);
+    font-weight: 700
+}
+
+.dropdown-menu a.active:hover {
+    background: var(--cream)
+}
+
 .menu-toggle {
     display: none;
     width: 44px;
@@ -415,6 +481,12 @@ em {
     gap: 4px;
     align-items: center;
     justify-content: center
+}
+
+.menu-toggle:hover,
+.menu-toggle.is-open {
+    border-color: var(--forest);
+    background: var(--sage)
 }
 
 .menu-toggle span {
@@ -651,7 +723,7 @@ em {
 .card:hover {
     transform: translateY(-4px);
     box-shadow: var(--shadow);
-    border-color: transparent
+    border-color: var(--forest)
 }
 
 .card .num {
@@ -1040,7 +1112,7 @@ em {
 .catalogue-card:hover {
     transform: translateY(-4px);
     box-shadow: var(--shadow);
-    border-color: transparent
+    border-color: var(--forest)
 }
 
 .catalogue-card img {
@@ -1302,6 +1374,7 @@ em {
 
     .dropdown-menu {
         position: static;
+        display: none;
         opacity: 1;
         visibility: visible;
         transform: none;
@@ -1310,6 +1383,10 @@ em {
         background: transparent;
         padding: 0 0 4px 18px;
         min-width: 0
+    }
+
+    .nav-dropdown.is-open .dropdown-menu {
+        display: block
     }
 
     .dropdown-menu a {
@@ -1321,6 +1398,10 @@ em {
     .nav-dropdown:hover .caret,
     .nav-dropdown:focus-within .caret {
         transform: none
+    }
+
+    .nav-dropdown.is-open .caret {
+        transform: rotate(180deg)
     }
 }
 
