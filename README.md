@@ -4,6 +4,10 @@ Dashboard statis untuk memantau ringkasan kapasitas produksi, daftar produk susu
 
 **Kapasitas produksi: 1.000 liter per batch (2 batch/hari, 8 jam operasi).**
 
+## Wireframe
+
+Lihat [wireframe low-fidelity](wireframe/index.html) untuk versi wireframe halaman-halaman situs.
+
 ## Anggota & Peran
 
 | Peran| Nama| Tanggung Jawab|
