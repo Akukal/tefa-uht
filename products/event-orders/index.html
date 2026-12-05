@@ -1,109 +1,344 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Submit a campus event product supply inquiry for TEFA UHT pasteurized milk varieties.">
-<title>Event Orders · TEFA UHT</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../src/components.css">
-</head>
-<body>
-<div class="topbar"><div class="wrap topbar-inner"><span class="topbar-tag"><span class="dot"></span> Teaching Factory · Politeknik Negeri Jember</span><a href="../../get-involved/contact/">Contact →</a></div></div>
-
-<header class="site-header" id="top">
-  <div class="wrap header-inner">
-    <a class="brand" href="../../"><span class="brand-mark">UHT<span class="brand-dot">.</span></span><span class="brand-copy"><strong>TEFA UHT</strong><small>Politeknik Negeri Jember</small></span></a>
-    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Toggle navigation" aria-controls="mainNav"><span></span><span></span><span></span></button>
-    <nav class="main-nav" id="mainNav" aria-label="Primary">
-      <a class="nav-link" href="../../">Home</a>
-      <a class="nav-link" href="../../about/">About</a>
-      <div class="nav-dropdown"><button class="nav-link dropdown-trigger" type="button">R&amp;D Services <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button><div class="dropdown-menu"><a href="../../research-development/">Overview</a><a href="../../research-development/#project-inquiry">Project Inquiry</a></div></div>
-      <div class="nav-dropdown"><button class="nav-link dropdown-trigger" type="button">Facilities <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button><div class="dropdown-menu"><a href="../../facilities/overview/">Overview</a><a href="../../facilities/gallery/">Gallery</a></div></div>
-      <div class="nav-dropdown"><button class="nav-link dropdown-trigger active" type="button">Products <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button><div class="dropdown-menu"><a href="../catalogue/">Catalogue</a><a href="../milk-knowledge/">Milk Knowledge</a><a href="./">Event Orders</a></div></div>
-      <div class="nav-dropdown"><button class="nav-link dropdown-trigger" type="button">Get Involved <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button><div class="dropdown-menu"><a href="../../get-involved/">Overview</a><a href="../../get-involved/facility-visit/">Facility Visit</a><a href="../../get-involved/contact/">Contact</a></div></div>
-      <a class="nav-link nav-cta" href="../../get-involved/contact/">Contact</a>
-    </nav>
-    <a class="header-cta" href="../../get-involved/contact/">Contact →</a>
-  </div>
-</header>
-
-<main>
-  <section class="page-hero">
-    <div class="wrap">
-      <div class="breadcrumb">TEFA UHT / Campus Event Supply</div>
-      <span class="eyebrow light">Campus Event Supply</span>
-      <h1>Make your campus event<br><em>easier to prepare.</em></h1>
-      <p>Ask about TEFA UHT product supply for your campus event.</p>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Submit a campus event product supply inquiry for TEFA UHT pasteurized milk varieties."
+    />
+    <title>Event Orders · TEFA UHT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../src/event-orders.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="wrap topbar-inner">
+        <span class="topbar-tag"
+          ><span class="dot"></span> Teaching Factory · Politeknik Negeri
+          Jember</span
+        ><a href="../../get-involved/contact/">Contact →</a>
+      </div>
     </div>
-  </section>
 
-  <section class="section">
-    <div class="wrap">
-      <div class="form-layout">
-        <div>
-          <span class="eyebrow">For campus committees</span>
-          <h2>Plan your supply<br><em>request.</em></h2>
-          <p class="lead">Past campus use cases include canteens, student orientation, graduation, and campus anniversaries.</p>
-          <p>Share your organization, event date, quantity, and preferred flavour so the team can plan campus supply.</p>
-          <div class="notice">This is an inquiry form, not an instant purchase. The manager reviews each request against the production schedule and campus needs. Requests are limited to internal campus activities.</div>
-        </div>
-        <form class="form-panel" id="event-order-form" action="https://formsubmit.co/haikalidris199@gmail.com" method="POST">
-          <h3>Event supply inquiry</h3>
-          <input type="hidden" name="_subject" value="New TEFA UHT event supply inquiry">
-          <label>Committee / department name<input name="organization" placeholder="Your organization" required></label>
-          <label>Contact person<input name="contact_person" placeholder="Full name" required></label>
-          <div class="form-row">
-            <label>Email<input type="email" name="email" placeholder="name@example.com" required></label>
-            <label>WhatsApp number<input type="tel" name="whatsapp" placeholder="+62 812-3456-7890" required></label>
+    <header class="site-header" id="top">
+      <div class="wrap header-inner">
+        <a class="brand" href="../../"
+          ><span class="brand-mark">UHT<span class="brand-dot">.</span></span
+          ><span class="brand-copy"
+            ><strong>TEFA UHT</strong
+            ><small>Politeknik Negeri Jember</small></span
+          ></a
+        >
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+          aria-controls="mainNav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav" id="mainNav" aria-label="Primary">
+          <a class="nav-link" href="../../">Home</a>
+          <a class="nav-link" href="../../about/">About</a>
+          <div class="nav-dropdown">
+            <button class="nav-link dropdown-trigger" type="button">
+              R&amp;D Services
+              <svg
+                class="caret"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+              >
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </button>
+            <div class="dropdown-menu">
+              <a href="../../research-development/">Overview</a
+              ><a href="../../research-development/#project-inquiry"
+                >Project Inquiry</a
+              >
+            </div>
           </div>
-          <label>Event name<input name="event_name" placeholder="e.g. Graduation ceremony" required></label>
-          <div class="form-row">
-            <label>Event date<input type="date" name="event_date" required><small class="form-help">Select the date from the calendar.</small></label>
-            <label>Estimated quantity (bottles)<input type="number" name="estimated_quantity" min="1" placeholder="e.g. 100" required></label>
+          <div class="nav-dropdown">
+            <button class="nav-link dropdown-trigger" type="button">
+              Facilities
+              <svg
+                class="caret"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+              >
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </button>
+            <div class="dropdown-menu">
+              <a href="../../facilities/overview/">Overview</a
+              ><a href="../../facilities/gallery/">Gallery</a>
+            </div>
           </div>
-          <label>Preferred flavour<select name="preferred_flavour" required>
-            <option value="">Choose a flavour</option>
-            <option value="Strawberry">Strawberry</option>
-            <option value="Chocolate">Chocolate</option>
-            <option value="Plain">Plain</option>
-          </select></label>
-          <label>Additional details<textarea name="additional_details" rows="3" placeholder="Delivery location, schedule, or other notes..."></textarea></label>
-          <button class="btn btn-primary" type="submit">Send event inquiry →</button>
-          <p class="form-note">Your inquiry will be sent to the TEFA UHT team for review.</p>
-        </form>
+          <div class="nav-dropdown">
+            <button class="nav-link dropdown-trigger active" type="button">
+              Products
+              <svg
+                class="caret"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+              >
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </button>
+            <div class="dropdown-menu">
+              <a href="../catalogue/">Catalogue</a
+              ><a href="../milk-knowledge/">Milk Knowledge</a
+              ><a href="./">Event Orders</a>
+            </div>
+          </div>
+          <div class="nav-dropdown">
+            <button class="nav-link dropdown-trigger" type="button">
+              Get Involved
+              <svg
+                class="caret"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+              >
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </button>
+            <div class="dropdown-menu">
+              <a href="../../get-involved/">Overview</a
+              ><a href="../../get-involved/facility-visit/">Facility Visit</a
+              ><a href="../../get-involved/contact/">Contact</a>
+            </div>
+          </div>
+          <a class="nav-link nav-cta" href="../../get-involved/contact/"
+            >Contact</a
+          >
+        </nav>
+        <a class="header-cta" href="../../get-involved/contact/">Contact →</a>
       </div>
-    </div>
-  </section>
+    </header>
 
-  <section class="section cream">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <span class="eyebrow">Order process</span>
-          <h2>How a request <em>moves.</em></h2>
+    <main>
+      <section class="page-hero">
+        <div class="wrap">
+          <div class="breadcrumb">TEFA UHT / Campus Event Supply</div>
+          <span class="eyebrow light">Campus Event Supply</span>
+          <h1>Make your campus event<br /><em>easier to prepare.</em></h1>
+          <p>Ask about TEFA UHT product supply for your campus event.</p>
         </div>
-        <p>Every request is reviewed before anything is produced or promised.</p>
-      </div>
-      <div class="card-grid" style="grid-template-columns:repeat(4,1fr)">
-        <article class="card"><div class="num">01</div><h3>Submit</h3><p>Fill the form with event details, quantities, and preferred flavours.</p></article>
-        <article class="card"><div class="num">02</div><h3>Review</h3><p>The manager reviews availability, timing, and feasibility.</p></article>
-        <article class="card"><div class="num">03</div><h3>Plan</h3><p>The team shares a supply plan based on the request and production schedule.</p></article>
-        <article class="card"><div class="num">04</div><h3>Prepare</h3><p>Production is scheduled per the agreed plan.</p></article>
-      </div>
-    </div>
-  </section>
-</main>
+      </section>
 
-<footer class="site-footer">
-  <div class="wrap footer-grid">
-    <div><a class="brand" href="../../"><span class="brand-mark">UHT<span class="brand-dot">.</span></span><span class="brand-copy"><strong>TEFA UHT</strong><small>Politeknik Negeri Jember</small></span></a><p class="footer-tagline">Learning. Production. Innovation.</p></div>
-    <div><h4>Explore</h4><ul><li><a href="../../about/">About</a></li><li><a href="../../facilities/overview/">Facilities</a></li><li><a href="../catalogue/">Products</a></li><li><a href="../milk-knowledge/">Milk Knowledge</a></li></ul></div>
-    <div><h4>Services</h4><ul><li><a href="../../research-development/">R&amp;D Services</a></li><li><a href="../../get-involved/facility-visit/">Facility Visit</a></li><li><a href="./">Event Orders</a></li></ul></div>
-    <div><h4>Get Involved</h4><ul><li><a href="../../get-involved/contact/">Contact</a></li><li><a href="#top">Back to top ↑</a></li></ul></div>
-  </div>
-  <div class="wrap footer-bottom"><span>© 2026 TEFA UHT · Politeknik Negeri Jember</span><span>Facility manager: Hutama Puranto Aji</span></div>
-</footer>
-<script src="../../assets/main.js" defer></script>
-</body>
+      <section class="section">
+        <div class="wrap">
+          <div class="form-layout">
+            <div>
+              <span class="eyebrow">For campus committees</span>
+              <h2>Plan your supply<br /><em>request.</em></h2>
+              <p class="lead">
+                Past campus use cases include canteens, student orientation,
+                graduation, and campus anniversaries.
+              </p>
+              <p>
+                Share your organization, event date, quantity, and preferred
+                flavour so the team can plan campus supply.
+              </p>
+              <div class="notice">
+                This is an inquiry form, not an instant purchase. The manager
+                reviews each request against the production schedule and campus
+                needs. Requests are limited to internal campus activities.
+              </div>
+            </div>
+            <form
+              class="form-panel"
+              id="event-order-form"
+              action="https://formsubmit.co/haikalidris199@gmail.com"
+              method="POST"
+            >
+              <h3>Event supply inquiry</h3>
+              <input
+                type="hidden"
+                name="_subject"
+                value="New TEFA UHT event supply inquiry"
+              />
+              <label
+                >Committee / department name<input
+                  name="organization"
+                  placeholder="Your organization"
+                  required
+              /></label>
+              <label
+                >Contact person<input
+                  name="contact_person"
+                  placeholder="Full name"
+                  required
+              /></label>
+              <div class="form-row">
+                <label
+                  >Email<input
+                    type="email"
+                    name="email"
+                    placeholder="name@example.com"
+                    required
+                /></label>
+                <label
+                  >WhatsApp number<input
+                    type="tel"
+                    name="whatsapp"
+                    placeholder="+62 812-3456-7890"
+                    required
+                /></label>
+              </div>
+              <label
+                >Event name<input
+                  name="event_name"
+                  placeholder="e.g. Graduation ceremony"
+                  required
+              /></label>
+              <div class="form-row">
+                <label
+                  >Event date<input
+                    type="date"
+                    name="event_date"
+                    required
+                  /><small class="form-help"
+                    >Select the date from the calendar.</small
+                  ></label
+                >
+                <label
+                  >Estimated quantity (bottles)<input
+                    type="number"
+                    name="estimated_quantity"
+                    min="1"
+                    placeholder="e.g. 100"
+                    required
+                /></label>
+              </div>
+              <label
+                >Preferred flavour<select name="preferred_flavour" required>
+                  <option value="">Choose a flavour</option>
+                  <option value="Strawberry">Strawberry</option>
+                  <option value="Chocolate">Chocolate</option>
+                  <option value="Plain">Plain</option>
+                </select></label
+              >
+              <label
+                >Additional details<textarea
+                  name="additional_details"
+                  rows="3"
+                  placeholder="Delivery location, schedule, or other notes..."
+                ></textarea>
+              </label>
+              <button class="btn btn-primary" type="submit">
+                Send event inquiry →
+              </button>
+              <p class="form-note">
+                Your inquiry will be sent to the TEFA UHT team for review.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cream">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">Order process</span>
+              <h2>How a request <em>moves.</em></h2>
+            </div>
+            <p>
+              Every request is reviewed before anything is produced or promised.
+            </p>
+          </div>
+          <div class="card-grid process-grid">
+            <article class="card">
+              <div class="num">01</div>
+              <h3>Submit</h3>
+              <p>
+                Fill the form with event details, quantities, and preferred
+                flavours.
+              </p>
+            </article>
+            <article class="card">
+              <div class="num">02</div>
+              <h3>Review</h3>
+              <p>The manager reviews availability, timing, and feasibility.</p>
+            </article>
+            <article class="card">
+              <div class="num">03</div>
+              <h3>Plan</h3>
+              <p>
+                The team shares a supply plan based on the request and
+                production schedule.
+              </p>
+            </article>
+            <article class="card">
+              <div class="num">04</div>
+              <h3>Prepare</h3>
+              <p>Production is scheduled per the agreed plan.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a class="brand" href="../../"
+            ><span class="brand-mark">UHT<span class="brand-dot">.</span></span
+            ><span class="brand-copy"
+              ><strong>TEFA UHT</strong
+              ><small>Politeknik Negeri Jember</small></span
+            ></a
+          >
+          <p class="footer-tagline">Learning. Production. Innovation.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="../../about/">About</a></li>
+            <li><a href="../../facilities/overview/">Facilities</a></li>
+            <li><a href="../catalogue/">Products</a></li>
+            <li><a href="../milk-knowledge/">Milk Knowledge</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="../../research-development/">R&amp;D Services</a></li>
+            <li>
+              <a href="../../get-involved/facility-visit/">Facility Visit</a>
+            </li>
+            <li><a href="./">Event Orders</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get Involved</h4>
+          <ul>
+            <li><a href="../../get-involved/contact/">Contact</a></li>
+            <li><a href="#top">Back to top ↑</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <span>© 2026 TEFA UHT · Politeknik Negeri Jember</span
+        ><span>Facility manager: Hutama Puranto Aji</span>
+      </div>
+    </footer>
+    <script src="../../assets/main.js" defer></script>
+  </body>
 </html>

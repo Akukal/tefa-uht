@@ -4,6 +4,10 @@ Dashboard statis untuk memantau ringkasan kapasitas produksi, daftar produk susu
 
 **Kapasitas produksi: 1.000 liter per batch (2 batch/hari, 8 jam operasi).**
 
+## Frontend styles
+
+Each HTML page loads its own standalone stylesheet from `src/pages/`. These files include the shared design rules needed by that page, plus its page-specific layout and responsive breakpoints; there is no shared stylesheet dependency. Keep desktop rules first, then group overrides once at the end in descending breakpoint order (`1100px`, `1024px`, `900px`, `640px`, `380px`). Use `repeat(n, 1fr)` consistently for equal-width grid tracks.
+
 ## Wireframe
 
 Lihat [wireframe low-fidelity](wireframe/index.html) untuk versi wireframe halaman-halaman situs.
