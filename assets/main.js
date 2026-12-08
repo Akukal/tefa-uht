@@ -1,4 +1,7 @@
 (() => {
+    // -------------------------------------------------------------------------
+    // Navigasi aktif: menandai tautan yang sesuai dengan halaman dan hash URL.
+    // -------------------------------------------------------------------------
     const toggle = document.getElementById('menuToggle');
     const nav = document.getElementById('mainNav');
 
@@ -33,6 +36,9 @@
         window.addEventListener('hashchange', updateActiveNav);
     }
 
+    // -------------------------------------------------------------------------
+    // Menu responsif: mengatur menu mobile, dropdown, dan penutupan dengan Escape.
+    // -------------------------------------------------------------------------
     if (toggle && nav) {
         toggle.addEventListener('click', () => {
             const open = nav.classList.toggle('open');
@@ -84,6 +90,9 @@
         });
     }
 
+    // -------------------------------------------------------------------------
+    // Pilihan flavour: memilih opsi dari parameter flavour pada URL.
+    // -------------------------------------------------------------------------
     const flavourSelect = document.querySelector('[name="preferred_flavour"]');
     const requestedFlavour = new URLSearchParams(window.location.search).get('flavour');
     if (flavourSelect && requestedFlavour) {
@@ -92,6 +101,20 @@
         if (option) flavourSelect.value = option.value;
     }
 
+    // -------------------------------------------------------------------------
+    // Validasi nomor telepon: batasi input ke nomor 08 dengan 11–13 digit.
+    // -------------------------------------------------------------------------
+    document.querySelectorAll('input[type="tel"]').forEach(input => {
+        input.pattern = '08[0-9]{9,11}';
+        input.minLength = 11;
+        input.maxLength = 13;
+        input.inputMode = 'numeric';
+        input.title = 'Enter 11 to 13 digits, starting with 08.';
+    });
+
+    // -------------------------------------------------------------------------
+    // Header saat scroll: tampilkan status scrolled setelah halaman digulir.
+    // -------------------------------------------------------------------------
     const header = document.querySelector('.site-header');
     if (header) {
         const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
