@@ -1,5 +1,5 @@
 /* =========================================================
-   TEFA UHT — Design System
+   TEFA UHT — Sistem desain: warna, tipografi, dan fondasi tampilan
    ========================================================= */
 :root {
     --ink: #10231C;
@@ -139,7 +139,7 @@ em {
     color: #9CB4A6
 }
 
-/* ---------- Buttons ---------- */
+/* ---------- Tombol dan variasi tombol ---------- */
 .btn {
     display: inline-flex;
     align-items: center;
@@ -197,7 +197,7 @@ em {
     transform: translateY(-2px)
 }
 
-/* ---------- Topbar (opsional — hapus blok ini jika topbar tidak diinginkan) ---------- */
+/* ---------- Bilah informasi atas (opsional) ---------- */
 .topbar {
     display: none;
 }
@@ -234,7 +234,7 @@ em {
     color: var(--cream)
 }
 
-/* ---------- Header ---------- */
+/* ---------- Header dan navigasi utama ---------- */
 .site-header {
     position: sticky;
     top: 0;
@@ -511,7 +511,7 @@ em {
     max-width: 26ch
 }
 
-/* ---------- Section primitives ---------- */
+/* ---------- Komponen dasar section dan tata letak konten ---------- */
 .section {
     padding: 96px 0
 }
@@ -689,7 +689,7 @@ em {
     color: var(--warning)
 }
 
-/* ---------- CTA band ---------- */
+/* ---------- CTA: area ajakan untuk melakukan tindakan ---------- */
 .cta-band {
     padding: 80px 0;
     background: var(--cream);
@@ -721,7 +721,7 @@ em {
     color: #7E9A8C
 }
 
-/* ---------- Footer ---------- */
+/* ---------- Footer dan informasi penutup halaman ---------- */
 .site-footer {
     background: var(--forest-deep);
     color: var(--cream);
@@ -803,13 +803,13 @@ em {
     color: var(--cream)
 }
 
-/* ---------- Layout safeguards ---------- */
+/* ---------- Pengaman tata letak dan overflow ---------- */
 html,
 body {
     overflow-x: clip;
 }
 
-/* ---------- Home page hero ---------- */
+/* ---------- Hero beranda: pesan utama dan informasi ringkas ---------- */
 .hero {
     padding: 84px 0 72px;
     position: relative;
@@ -874,7 +874,7 @@ body {
     line-height: 1.5
 }
 
-/* ---------- Responsive ---------- */
+/* ---------- Responsif: penyesuaian untuk berbagai ukuran layar ---------- */
 @media (max-width: 1100px) {
   .header-inner {
     gap: 16px;

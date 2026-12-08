@@ -1,5 +1,5 @@
 /* =========================================================
-   TEFA UHT — Design System
+   TEFA UHT — Sistem desain: warna, tipografi, dan fondasi tampilan
    ========================================================= */
 :root {
     --ink: #10231C;
@@ -89,7 +89,7 @@ h3 {
     letter-spacing: -.01em
 }
 
-/* Layout safeguards */
+/* ---------- Pengaman tata letak dan overflow ---------- */
 html,
 body {
     overflow-x: clip;
@@ -99,7 +99,7 @@ img {
     max-width: 100%;
 }
 
-/* Product catalogue page */
+/* ---------- Katalog: susunan kartu dan detail produk ---------- */
 .catalogue-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);

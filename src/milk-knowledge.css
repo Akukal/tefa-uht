@@ -1,5 +1,5 @@
 /* =========================================================
-   TEFA UHT — Design System
+   TEFA UHT — Sistem desain: warna, tipografi, dan fondasi tampilan
    ========================================================= */
 :root {
     --ink: #10231C;
@@ -145,7 +145,7 @@ em {
     color: #9CB4A6
 }
 
-/* ---------- Buttons ---------- */
+/* ---------- Tombol dan variasi tombol ---------- */
 .btn {
     display: inline-flex;
     align-items: center;
@@ -178,7 +178,7 @@ em {
     transform: translateY(-2px)
 }
 
-/* ---------- Topbar ---------- */
+/* ---------- Bilah informasi di bagian paling atas ---------- */
 .topbar {
     display: none;
 }
@@ -215,7 +215,7 @@ em {
     color: var(--cream)
 }
 
-/* ---------- Header ---------- */
+/* ---------- Header dan navigasi utama ---------- */
 .site-header {
     position: sticky;
     top: 0;
@@ -459,7 +459,7 @@ em {
     transform: translateY(-6px) rotate(-45deg)
 }
 
-/* ---------- Page hero (inner pages) ---------- */
+/* ---------- Hero: area pengantar utama halaman ---------- */
 .page-hero {
     padding: 80px 0 64px;
     background: var(--forest-deep);
@@ -506,7 +506,7 @@ em {
     z-index: 1
 }
 
-/* ---------- Section primitives ---------- */
+/* ---------- Komponen dasar section dan tata letak konten ---------- */
 .section {
     padding: 96px 0
 }
@@ -659,7 +659,7 @@ em {
     line-height: 1.55
 }
 
-/* ---------- CTA band ---------- */
+/* ---------- CTA: area ajakan untuk melakukan tindakan ---------- */
 .cta-band {
     padding: 80px 0;
     background: var(--cream);
@@ -680,7 +680,7 @@ em {
     max-width: 20ch
 }
 
-/* ---------- Footer ---------- */
+/* ---------- Footer dan informasi penutup halaman ---------- */
 .site-footer {
     background: var(--forest-deep);
     color: var(--cream);
@@ -762,7 +762,7 @@ em {
     color: var(--cream)
 }
 
-/* Layout safeguards */
+/* ---------- Pengaman tata letak dan overflow ---------- */
 html,
 body {
     overflow-x: clip;
@@ -788,7 +788,7 @@ svg {
     white-space: nowrap;
 }
 
-/* Responsive overrides: wide to narrow */
+/* ---------- Responsif: penyesuaian layar lebar hingga sempit ---------- */
 
 @media (max-width: 1100px) {
   .header-inner {
