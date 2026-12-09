@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="News and simple stories about TEFA UHT, food processing, products, and student learning." />
+    <title>News &amp; Stories | TEFA UHT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ["Plus Jakarta Sans", "sans-serif"] },
+            colors: {
+              forest: "#14583c",
+              deep: "#103c2b",
+              lime: "#c9e66b",
+              paper: "#fbfaf6",
+              ink: "#17251e",
+              muted: "#66736b",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-paper font-sans text-ink antialiased">
+    <div class="bg-deep py-2 text-[11px] uppercase tracking-widest text-white">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-6">
+        <span>Teaching Factory · Jember State Polytechnic</span>
+        <a href="../get-involved/contact/" class="hover:underline">Contact us ↗</a>
+      </div>
+    </div>
+
+    <header class="sticky top-0 z-30 border-b border-black/10 bg-white">
+      <nav class="mx-auto flex w-full max-w-7xl items-center justify-between gap-4 px-6 py-3" aria-label="Main navigation">
+        <a class="shrink-0 text-xl font-extrabold tracking-tight text-forest" href="../" aria-label="TEFA UHT home">TEFA UHT<span class="text-amber-600">.</span></a>
+
+        <div class="hidden items-center gap-1 lg:flex">
+          <a class="rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] hover:text-forest" href="../about/">About</a>
+          <div class="group relative">
+            <button type="button" class="flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest" aria-haspopup="true">
+              Facilities <i class="fa-solid fa-chevron-down text-xs transition-transform group-hover:rotate-180 group-focus-within:rotate-180" aria-hidden="true"></i>
+            </button>
+            <div class="invisible pointer-events-none absolute left-0 top-full z-40 w-56 pt-2 opacity-0 transition group-hover:visible group-hover:pointer-events-auto group-hover:opacity-100 group-focus-within:visible group-focus-within:pointer-events-auto group-focus-within:opacity-100">
+              <div class="rounded-xl border border-black/10 bg-white p-2 shadow-xl">
+                <a class="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="../facilities/overview/">Facility overview</a>
+                <a class="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="../facilities/gallery/">Gallery</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="group relative">
+            <button type="button" class="flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest" aria-haspopup="true">
+              Products <i class="fa-solid fa-chevron-down text-xs transition-transform group-hover:rotate-180 group-focus-within:rotate-180" aria-hidden="true"></i>
+            </button>
+            <div class="invisible pointer-events-none absolute left-0 top-full z-40 w-56 pt-2 opacity-0 transition group-hover:visible group-hover:pointer-events-auto group-hover:opacity-100 group-focus-within:visible group-focus-within:pointer-events-auto group-focus-within:opacity-100">
+              <div class="rounded-xl border border-black/10 bg-white p-2 shadow-xl">
+                <a class="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="../products/catalogue/">Product catalogue</a>
+                <a class="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="../products/milk-knowledge/">Milk guide</a>
+                <a class="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="../products/event-orders/">Event orders</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="group relative">
+            <button type="button" class="flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest" aria-haspopup="true">
+              Services <i class="fa-solid fa-chevron-down text-xs transition-transform group-hover:rotate-180 group-focus-within:rotate-180" aria-hidden="true"></i>
+            </button>
+            <div class="invisible pointer-events-none absolute left-0 top-full z-40 w-56 pt-2 opacity-0 transition group-hover:visible group-hover:pointer-events-auto group-hover:opacity-100 group-focus-within:visible group-focus-within:pointer-events-auto group-focus-within:opacity-100">
+              <div class="rounded-xl border border-black/10 bg-white p-2 shadow-xl">
+                <a class="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="../research-development/">R&amp;D services</a>
+                <a class="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="../research-development/#project-inquiry">Project inquiry</a>
+                <a class="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="../get-involved/facility-visit/">Facility visit</a>
+                <a class="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="../get-involved/contact/">Contact</a>
+              </div>
+            </div>
+          </div>
+
+          <a class="rounded-full bg-[#f1f2e9] px-3 py-2 text-sm font-semibold text-forest" href="./" aria-current="page">News</a>
+        </div>
+
+        <a class="hidden shrink-0 items-center gap-2 rounded-full border border-forest px-5 py-2.5 text-sm font-bold text-forest transition hover:bg-forest hover:text-white lg:inline-flex" href="../get-involved/contact/">Work with us ↗</a>
+
+        <details class="relative lg:hidden">
+          <summary class="flex cursor-pointer list-none items-center gap-2 rounded-full border border-forest px-4 py-2 text-sm font-bold text-forest [&::-webkit-details-marker]:hidden">
+            Menu <i class="fa-solid fa-bars" aria-hidden="true"></i>
+          </summary>
+          <div class="absolute right-0 top-full z-40 mt-3 w-[calc(100vw-3rem)] max-w-sm rounded-2xl border border-black/10 bg-white p-4 shadow-xl">
+            <a class="block rounded-lg px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9]" href="../about/">About</a>
+            <details class="py-1">
+              <summary class="flex cursor-pointer list-none items-center justify-between rounded-lg px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] [&::-webkit-details-marker]:hidden">
+                Facilities <i class="fa-solid fa-chevron-down text-xs" aria-hidden="true"></i>
+              </summary>
+              <div class="space-y-1 pl-4 pt-1">
+                <a class="block rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="../facilities/overview/">Facility overview</a>
+                <a class="block rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="../facilities/gallery/">Gallery</a>
+              </div>
+            </details>
+            <details class="py-1">
+              <summary class="flex cursor-pointer list-none items-center justify-between rounded-lg px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] [&::-webkit-details-marker]:hidden">
+                Products <i class="fa-solid fa-chevron-down text-xs" aria-hidden="true"></i>
+              </summary>
+              <div class="space-y-1 pl-4 pt-1">
+                <a class="block rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="../products/catalogue/">Product catalogue</a>
+                <a class="block rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="../products/milk-knowledge/">Milk guide</a>
+                <a class="block rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="../products/event-orders/">Event orders</a>
+              </div>
+            </details>
+            <details class="py-1">
+              <summary class="flex cursor-pointer list-none items-center justify-between rounded-lg px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] [&::-webkit-details-marker]:hidden">
+                Services <i class="fa-solid fa-chevron-down text-xs" aria-hidden="true"></i>
+              </summary>
+              <div class="space-y-1 pl-4 pt-1">
+                <a class="block rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="../research-development/">R&amp;D services</a>
+                <a class="block rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="../research-development/#project-inquiry">Project inquiry</a>
+                <a class="block rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="../get-involved/facility-visit/">Facility visit</a>
+                <a class="block rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="../get-involved/contact/">Contact</a>
+              </div>
+            </details>
+            <a class="rounded-lg bg-[#f1f2e9] px-3 py-2 text-sm font-semibold text-forest block" href="./" aria-current="page">News</a>
+            <a class="mt-3 block rounded-full bg-forest px-4 py-2.5 text-center text-sm font-bold text-white" href="../get-involved/contact/">Work with us ↗</a>
+          </div>
+        </details>
+      </nav>
+    </header>
+    <main>
+      <section class="bg-deep py-16 text-white md:py-20">
+        <div class="mx-auto max-w-7xl px-6">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-lime">News &amp; stories</p>
+          <h1 class="mt-3 max-w-2xl text-4xl font-extrabold tracking-tight sm:text-5xl">
+            Ideas from the <em class="font-normal italic text-lime">factory floor.</em>
+          </h1>
+          <p class="mt-4 max-w-xl text-base leading-7 text-white/80">
+            Read simple stories about our process, products, and student learning. See how TEFA UHT helps people learn by doing.
+          </p>
+        </div>
+      </section>
+
+      <section class="py-16">
+        <div class="mx-auto max-w-7xl px-6">
+          <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-[0.18em] text-forest">Browse stories</p>
+              <h2 class="mt-2 text-3xl font-extrabold tracking-tight">Learn about TEFA UHT</h2>
+            </div>
+            <div class="flex flex-wrap gap-2" role="group" aria-label="Filter stories">
+              <button
+                class="filter rounded-full border border-forest bg-forest px-4 py-2 text-sm font-semibold text-white transition"
+                type="button"
+                data-filter="all"
+                aria-pressed="true"
+              >
+                All stories
+              </button>
+              <button
+                class="filter rounded-full border border-black/15 bg-white px-4 py-2 text-sm font-semibold text-ink transition hover:border-forest hover:text-forest"
+                type="button"
+                data-filter="process"
+                aria-pressed="false"
+              >
+                Process
+              </button>
+              <button
+                class="filter rounded-full border border-black/15 bg-white px-4 py-2 text-sm font-semibold text-ink transition hover:border-forest hover:text-forest"
+                type="button"
+                data-filter="products"
+                aria-pressed="false"
+              >
+                Products
+              </button>
+              <button
+                class="filter rounded-full border border-black/15 bg-white px-4 py-2 text-sm font-semibold text-ink transition hover:border-forest hover:text-forest"
+                type="button"
+                data-filter="learning"
+                aria-pressed="false"
+              >
+                Learning
+              </button>
+            </div>
+          </div>
+
+          <div class="mt-10 grid gap-6 md:grid-cols-3">
+            <article
+              class="story-card flex flex-col overflow-hidden rounded-2xl border border-black/10 bg-white"
+              data-category="process"
+            >
+              <a
+                class="block aspect-[16/10] w-full overflow-hidden bg-[#f3f0e8]"
+                href="#pilot-process"
+                aria-label="Read How a pilot food process works"
+              >
+                <img
+                  src="../assets/images/mesin.jpg"
+                  alt="Food processing equipment"
+                  loading="lazy"
+                  class="h-full w-full object-cover transition duration-300 hover:scale-105"
+                />
+              </a>
+              <div class="flex flex-1 flex-col p-6">
+                <div class="text-xs font-bold uppercase tracking-widest text-forest">
+                  Process · 3 min read
+                </div>
+                <h3 class="mt-2 text-xl font-bold">How a pilot food process works</h3>
+                <p class="mt-2 flex-1 text-sm leading-6 text-muted">
+                  See the main steps, from mixing to heat treatment and filling.
+                </p>
+                <a
+                  class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-forest hover:underline"
+                  href="#pilot-process"
+                  >Read story <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
+
+            <article
+              class="story-card flex flex-col overflow-hidden rounded-2xl border border-black/10 bg-white"
+              data-category="products"
+            >
+              <a
+                class="block aspect-[16/10] w-full overflow-hidden bg-[#f3f0e8]"
+                href="#product-trials"
+                aria-label="Read From milk products to new ideas"
+              >
+                <img
+                  src="../assets/images/products/strawberry-milk.png"
+                  alt="Strawberry milk product"
+                  loading="lazy"
+                  class="h-full w-full object-cover transition duration-300 hover:scale-105"
+                />
+              </a>
+              <div class="flex flex-1 flex-col p-6">
+                <div class="text-xs font-bold uppercase tracking-widest text-forest">
+                  Products · 2 min read
+                </div>
+                <h3 class="mt-2 text-xl font-bold">From milk products to new ideas</h3>
+                <p class="mt-2 flex-1 text-sm leading-6 text-muted">
+                  Learn what is in our product list and what is still being tested.
+                </p>
+                <a
+                  class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-forest hover:underline"
+                  href="#product-trials"
+                  >Read story <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
+
+            <article
+              class="story-card flex flex-col overflow-hidden rounded-2xl border border-black/10 bg-white"
+              data-category="learning"
+            >
+              <a
+                class="block aspect-[16/10] w-full overflow-hidden bg-[#f3f0e8]"
+                href="#learning"
+                aria-label="Read Learning with real equipment"
+              >
+                <img
+                  src="../assets/images/practical-learning.jpeg"
+                  alt="Students learning in the factory"
+                  loading="lazy"
+                  class="h-full w-full object-cover transition duration-300 hover:scale-105"
+                />
+              </a>
+              <div class="flex flex-1 flex-col p-6">
+                <div class="text-xs font-bold uppercase tracking-widest text-forest">
+                  Learning · 2 min read
+                </div>
+                <h3 class="mt-2 text-xl font-bold">Learning with real equipment</h3>
+                <p class="mt-2 flex-1 text-sm leading-6 text-muted">
+                  Students learn about machines, process steps, and teamwork.
+                </p>
+                <a
+                  class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-forest hover:underline"
+                  href="#learning"
+                  >Read story <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="border-t border-black/10 bg-white py-16" aria-label="Full stories">
+        <div class="mx-auto max-w-4xl space-y-8 px-6">
+          <article class="rounded-2xl border border-black/10 bg-paper p-6 md:p-8" id="pilot-process">
+            <div class="text-xs font-bold uppercase tracking-widest text-forest">Process</div>
+            <h2 class="mt-2 text-2xl font-bold">How a pilot food process works</h2>
+            <p class="mt-3 text-base leading-7 text-muted">
+              A food process has a number of steps. The team prepares ingredients, mixes them, and uses the available heating equipment. The product can then move to filling and packing. The right steps depend on the product and equipment.
+            </p>
+            <a
+              class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-forest hover:underline"
+              href="../facilities/overview/"
+              >See facility details ↗</a
+            >
+          </article>
+
+          <article class="rounded-2xl border border-black/10 bg-paper p-6 md:p-8" id="product-trials">
+            <div class="text-xs font-bold uppercase tracking-widest text-forest">Products</div>
+            <h2 class="mt-2 text-2xl font-bold">From milk products to new ideas</h2>
+            <p class="mt-3 text-base leading-7 text-muted">
+              The product list shows pasteurized milk and other food work. Some items are ideas or past tests. A product photo does not mean it is ready to buy. Ask our team about products in stock.
+            </p>
+            <a
+              class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-forest hover:underline"
+              href="../products/catalogue/"
+              >Open product list ↗</a
+            >
+          </article>
+
+          <article class="rounded-2xl border border-black/10 bg-paper p-6 md:p-8" id="learning">
+            <div class="text-xs font-bold uppercase tracking-widest text-forest">Learning</div>
+            <h2 class="mt-2 text-2xl font-bold">Learning with real equipment</h2>
+            <p class="mt-3 text-base leading-7 text-muted">
+              A Teaching Factory gives students a place to connect lessons with work. Students can learn about equipment, process steps, safe work, and teamwork with staff.
+            </p>
+            <a
+              class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-forest hover:underline"
+              href="../about/"
+              >Learn about TEFA UHT ↗</a
+            >
+          </article>
+        </div>
+      </section>
+
+      <section class="bg-lime/35 py-14">
+        <div class="mx-auto flex max-w-7xl flex-col justify-between gap-6 px-6 md:flex-row md:items-center">
+          <div>
+            <h2 class="text-2xl font-extrabold tracking-tight sm:text-3xl">Want to learn more?</h2>
+            <p class="mt-2 text-base text-muted">Read about our facilities or contact our team.</p>
+          </div>
+          <a
+            class="inline-flex w-fit shrink-0 items-center gap-2 rounded-full bg-forest px-6 py-3 text-sm font-bold text-white transition hover:bg-deep"
+            href="../get-involved/contact/"
+            >Contact the team ↗</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-deep py-14 text-white">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="grid gap-10 border-b border-white/15 pb-10 md:grid-cols-4">
+          <div>
+            <a class="text-xl font-extrabold tracking-tight text-white" href="../">
+              TEFA UHT<span class="text-lime">.</span>
+            </a>
+            <p class="mt-3 text-sm leading-6 text-white/75">
+              Teaching Factory UHT<br />
+              Jember State Polytechnic<br />
+              Jl. Mastrip, Jember 68101, East Java<br />
+              <a href="mailto:tefa.uht@polije.ac.id" class="underline hover:text-lime">tefa.uht@polije.ac.id</a>
+            </p>
+          </div>
+          <div>
+            <h3 class="text-xs font-bold uppercase tracking-widest text-lime">Explore</h3>
+            <ul class="mt-3 space-y-2 text-sm text-white/80">
+              <li><a href="../about/" class="hover:text-white">About TEFA UHT</a></li>
+              <li><a href="../facilities/overview/" class="hover:text-white">Facilities</a></li>
+              <li><a href="../facilities/gallery/" class="hover:text-white">Gallery</a></li>
+              <li><a href="./" class="hover:text-white">News</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-xs font-bold uppercase tracking-widest text-lime">Products &amp; services</h3>
+            <ul class="mt-3 space-y-2 text-sm text-white/80">
+              <li><a href="../products/catalogue/" class="hover:text-white">Product catalogue</a></li>
+              <li><a href="../products/milk-knowledge/" class="hover:text-white">Milk guide</a></li>
+              <li><a href="../products/event-orders/" class="hover:text-white">Event orders</a></li>
+              <li><a href="../research-development/" class="hover:text-white">R&amp;D services</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-xs font-bold uppercase tracking-widest text-lime">Connect</h3>
+            <ul class="mt-3 space-y-2 text-sm text-white/80">
+              <li><a href="../get-involved/facility-visit/" class="hover:text-white">Facility visit</a></li>
+              <li><a href="../get-involved/contact/" class="hover:text-white">Contact</a></li>
+              <li><a href="../get-involved/contact/" class="hover:text-white">Work with us</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="pt-6 text-xs text-white/65">
+          © 2026 TEFA UHT · Jember State Polytechnic
+        </div>
+      </div>
+    </footer>
+    <script>
+      document.querySelectorAll(".filter").forEach((button) => {
+        button.addEventListener("click", () => {
+          const selected = button.dataset.filter;
+          document.querySelectorAll(".filter").forEach((item) => {
+            const active = item === button;
+            item.setAttribute("aria-pressed", String(active));
+            item.classList.toggle("bg-forest", active);
+            item.classList.toggle("text-white", active);
+            item.classList.toggle("border-forest", active);
+            item.classList.toggle("bg-white", !active);
+            item.classList.toggle("text-ink", !active);
+            item.classList.toggle("border-black/15", !active);
+          });
+          document.querySelectorAll(".story-card").forEach((card) => {
+            const hide = selected !== "all" && card.dataset.category !== selected;
+            card.classList.toggle("hidden", hide);
+          });
+        });
+      });
+    </script>
+  </body>
+</html>

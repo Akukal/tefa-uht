@@ -1,1215 +1,589 @@
 <!doctype html>
-<html lang="id">
+<html lang="en" class="scroll-smooth">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Teaching Factory UHT Politeknik Negeri Jember — ruang belajar, produksi, dan kolaborasi inovasi pangan cair."
-    />
-    <title>TEFA UHT — Dari Laboratorium ke Lini Produksi</title>
+    <meta name="description" content="Teaching Factory UHT at Jember State Polytechnic — a place for student learning, campus milk production, and food testing." />
+    <title>TEFA UHT — From Food Ideas to Real Products</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="src/tailwind.css" />
-    <style>
-      :root {
-        --green: #14583c;
-        --deep: #103c2b;
-        --lime: #c9e66b;
-        --ink: #17251e;
-        --muted: #66736b;
-        --paper: #fbfaf6;
-        --line: #e3e8e2;
-        --wrap: 1200px;
-      }
-      * {
-        box-sizing: border-box;
-      }
-      html {
-        scroll-behavior: smooth;
-      }
-      body {
-        margin: 0;
-        background: var(--paper);
-        color: var(--ink);
-        font-family: "Plus Jakarta Sans", system-ui, sans-serif;
-      }
-      a {
-        color: inherit;
-        text-decoration: none;
-      }
-      img {
-        display: block;
-        width: 100%;
-        object-fit: cover;
-      }
-      button {
-        font: inherit;
-      }
-      .wrap {
-        width: min(var(--wrap), calc(100% - 48px));
-        margin: auto;
-      }
-      .topline {
-        font-size: 11px;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-        background: var(--deep);
-        color: #fff;
-        padding: 10px 0;
-      }
-      .topline .wrap {
-        display: flex;
-        justify-content: space-between;
-      }
-      .header {
-        height: 82px;
-        background: #fff;
-        display: flex;
-        align-items: center;
-        position: sticky;
-        top: 0;
-        z-index: 10;
-        border-bottom: 1px solid var(--line);
-      }
-      .nav {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-      }
-      .brand {
-        font-weight: 800;
-        font-size: 22px;
-        letter-spacing: -1px;
-        color: var(--green);
-      }
-      .brand i {
-        font-style: normal;
-        color: #d58e41;
-      }
-      .links {
-        display: flex;
-        align-items: center;
-        gap: 30px;
-        font-size: 13px;
-        font-weight: 600;
-      }
-      .links a:hover {
-        color: var(--green);
-      }
-      .pill {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        gap: 12px;
-        padding: 13px 20px;
-        border: 1px solid var(--green);
-        border-radius: 40px;
-        color: var(--green);
-        font-size: 13px;
-        font-weight: 700;
-        transition: 0.2s;
-      }
-      .pill:hover {
-        background: var(--green);
-        color: white;
-      }
-      .pill.fill {
-        background: var(--green);
-        color: white;
-      }
-      .menu-toggle {
-        display: none;
-        border: 0;
-        background: none;
-        color: var(--green);
-        font-size: 24px;
-      }
-      .hero {
-        min-height: 660px;
-        position: relative;
-        display: flex;
-        align-items: flex-end;
-        color: white;
-        background:
-          linear-gradient(90deg, rgba(8, 35, 23, 0.78), rgba(8, 35, 23, 0.1)),
-          url("assets/images/hero.jpg") center/cover;
-      }
-      .hero:after {
-        content: "";
-        position: absolute;
-        inset: 45% 0 0;
-        background: linear-gradient(transparent, rgba(6, 25, 17, 0.45));
-      }
-      .hero-content {
-        position: relative;
-        z-index: 1;
-        padding: 110px 0 84px;
-        max-width: 850px;
-      }
-      .eyebrow {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        color: #9ccf9f;
-        font-size: 11px;
-        font-weight: 800;
-        letter-spacing: 0.19em;
-        text-transform: uppercase;
-      }
-      .eyebrow:before {
-        content: "";
-        width: 28px;
-        height: 2px;
-        background: #8dbb68;
-      }
-      .hero h1 {
-        font-size: clamp(44px, 7.4vw, 88px);
-        line-height: 1.02;
-        letter-spacing: -0.065em;
-        margin: 24px 0;
-      }
-      .hero h1 em {
-        font-family: Georgia, serif;
-        font-weight: 400;
-        color: var(--lime);
-      }
-      .hero p {
-        font-size: 17px;
-        line-height: 1.8;
-        color: #e6ece7;
-        max-width: 610px;
-      }
-      .hero-actions {
-        display: flex;
-        gap: 12px;
-        flex-wrap: wrap;
-        margin-top: 30px;
-      }
-      .hero .pill {
-        border-color: #ffffff80;
-        color: white;
-      }
-      .hero .pill.fill {
-        background: var(--lime);
-        border-color: var(--lime);
-        color: var(--deep);
-      }
-      .hero-note {
-        position: absolute;
-        right: 0;
-        bottom: 28px;
-        z-index: 2;
-        font-size: 11px;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-        color: #ffffffb0;
-      }
-      .intro {
-        padding: 100px 0 110px;
-      }
-      .intro-grid {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 90px;
-        align-items: center;
-      }
-      .intro-image {
-        height: 500px;
-        position: relative;
-      }
-      .intro-image img {
-        height: 100%;
-        border-radius: 4px;
-      }
-      .image-tag {
-        position: absolute;
-        left: -22px;
-        bottom: 28px;
-        background: var(--lime);
-        padding: 20px 24px;
-        color: var(--deep);
-        font-size: 12px;
-        font-weight: 800;
-        letter-spacing: 0.08em;
-      }
-      .section-label {
-        font-size: 11px;
-        font-weight: 800;
-        letter-spacing: 0.17em;
-        text-transform: uppercase;
-        color: var(--green);
-      }
-      h2 {
-        font-size: clamp(34px, 4.5vw, 56px);
-        line-height: 1.08;
-        letter-spacing: -0.055em;
-        margin: 18px 0;
-      }
-      .intro p {
-        color: var(--muted);
-        font-size: 15px;
-        line-height: 1.9;
-      }
-      .statline {
-        display: flex;
-        gap: 35px;
-        border-top: 1px solid var(--line);
-        padding-top: 22px;
-        margin-top: 28px;
-      }
-      .stat strong {
-        font-size: 23px;
-        display: block;
-        color: var(--green);
-      }
-      .stat span {
-        font-size: 11px;
-        color: var(--muted);
-      }
-      .feature {
-        background: #f1f2e9;
-        padding: 92px 0;
-      }
-      .section-head {
-        display: flex;
-        align-items: end;
-        justify-content: space-between;
-        gap: 30px;
-        margin-bottom: 38px;
-      }
-      .section-head h2 {
-        max-width: 570px;
-        margin-bottom: 0;
-      }
-      .feature-grid {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 16px;
-      }
-      .feature-card {
-        position: relative;
-        height: 430px;
-        color: white;
-        overflow: hidden;
-        background: var(--deep);
-      }
-      .feature-card img {
-        height: 100%;
-        transition: transform 0.5s;
-      }
-      .feature-card:hover img {
-        transform: scale(1.04);
-      }
-      .feature-card:after {
-        content: "";
-        position: absolute;
-        inset: 30% 0 0;
-        background: linear-gradient(transparent, rgba(4, 23, 15, 0.88));
-      }
-      .feature-text {
-        position: absolute;
-        z-index: 1;
-        bottom: 28px;
-        left: 28px;
-        right: 24px;
-      }
-      .feature-text small {
-        color: var(--lime);
-        font-weight: 700;
-        letter-spacing: 0.14em;
-        text-transform: uppercase;
-      }
-      .feature-text h3 {
-        font-size: 25px;
-        margin: 10px 0;
-      }
-      .feature-text p {
-        font-size: 13px;
-        color: #ffffffc9;
-        line-height: 1.65;
-        margin: 0;
-      }
-      .numbers {
-        background: var(--deep);
-        color: white;
-        padding: 68px 0;
-      }
-      .numbers-grid {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 24px;
-      }
-      .number {
-        border-left: 1px solid #ffffff30;
-        padding-left: 22px;
-      }
-      .number strong {
-        font-size: 34px;
-        color: var(--lime);
-        letter-spacing: -0.05em;
-      }
-      .number span {
-        display: block;
-        font-size: 11px;
-        color: #ffffff9c;
-        margin-top: 7px;
-      }
-      .products {
-        padding: 100px 0;
-      }
-      .product-grid {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 16px;
-      }
-      .product {
-        background: white;
-        border: 1px solid var(--line);
-        transition: 0.2s;
-      }
-      .product:hover {
-        transform: translateY(-4px);
-        box-shadow: 0 15px 35px #20362912;
-      }
-      .product img {
-        height: 250px;
-        object-fit: contain;
-        padding: 20px;
-        background: #f3f0e8;
-      }
-      .product div {
-        padding: 18px;
-      }
-      .product h3 {
-        margin: 0 0 5px;
-        font-size: 15px;
-      }
-      .product p {
-        font-size: 12px;
-        color: var(--muted);
-        margin: 0;
-      }
-      .news {
-        padding: 90px 0;
-        background: #f1f2e9;
-      }
-      .news-layout {
-        display: grid;
-        grid-template-columns: 1.35fr 1fr 1fr;
-        gap: 18px;
-      }
-      .news-card {
-        background: white;
-      }
-      .news-card img {
-        height: 205px;
-      }
-      .news-card:first-child img {
-        height: 270px;
-      }
-      .news-card div {
-        padding: 21px;
-      }
-      .news-card small {
-        color: var(--green);
-        font-size: 10px;
-        font-weight: 800;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-      }
-      .news-card h3 {
-        font-size: 17px;
-        line-height: 1.45;
-        margin: 10px 0;
-      }
-      .news-card p {
-        font-size: 12px;
-        color: var(--muted);
-        line-height: 1.65;
-      }
-      .cta {
-        padding: 80px 0;
-        background: var(--green);
-        color: white;
-      }
-      .cta-inner {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 30px;
-      }
-      .cta h2 {
-        margin: 12px 0 0;
-      }
-      .cta p {
-        color: #ffffffbb;
-        max-width: 500px;
-        line-height: 1.8;
-      }
-      .cta .pill {
-        background: var(--lime);
-        border-color: var(--lime);
-        color: var(--deep);
-        white-space: nowrap;
-      }
-      .footer {
-        background: #fff;
-        padding: 52px 0 24px;
-      }
-      .footer-top {
-        display: flex;
-        justify-content: space-between;
-        gap: 40px;
-        padding-bottom: 36px;
-      }
-      .footer p {
-        font-size: 12px;
-        color: var(--muted);
-        line-height: 1.8;
-        max-width: 420px;
-      }
-      .footer-links {
-        display: flex;
-        gap: 45px;
-        font-size: 12px;
-        color: var(--muted);
-      }
-      .footer-links div {
-        display: grid;
-        gap: 12px;
-        align-content: start;
-      }
-      .footer-links strong {
-        color: var(--ink);
-      }
-      .copyright {
-        border-top: 1px solid var(--line);
-        padding-top: 20px;
-        font-size: 11px;
-        color: var(--muted);
-      }
-      @media (max-width: 800px) {
-        .links {
-          display: none;
-          position: absolute;
-          left: 0;
-          right: 0;
-          top: 81px;
-          background: white;
-          padding: 24px;
-          flex-direction: column;
-          align-items: stretch;
-          border-bottom: 1px solid var(--line);
-        }
-        .links.open {
-          display: flex;
-        }
-        .menu-toggle {
-          display: block;
-        }
-        .header-cta {
-          display: none;
-        }
-        .hero {
-          min-height: 620px;
-        }
-        .intro-grid {
-          grid-template-columns: 1fr;
-          gap: 40px;
-        }
-        .intro-image {
-          height: 360px;
-          margin-left: 18px;
-        }
-        .feature-grid {
-          grid-template-columns: 1fr;
-        }
-        .feature-card {
-          height: 360px;
-        }
-        .numbers-grid {
-          grid-template-columns: 1fr 1fr;
-          row-gap: 32px;
-        }
-        .product-grid {
-          grid-template-columns: 1fr 1fr;
-        }
-        .news-layout {
-          grid-template-columns: 1fr 1fr;
-        }
-        .news-card:first-child {
-          grid-column: 1/-1;
-        }
-        .cta-inner {
-          align-items: flex-start;
-          flex-direction: column;
-        }
-        .footer-top {
-          flex-direction: column;
-        }
-        .footer-links {
-          flex-wrap: wrap;
-          gap: 28px;
-        }
-      }
-      @media (max-width: 500px) {
-        .wrap {
-          width: calc(100% - 36px);
-        }
-        .topline .wrap {
-          justify-content: center;
-        }
-        .topline span:last-child {
-          display: none;
-        }
-        .hero-content {
-          padding-bottom: 90px;
-        }
-        .hero p {
-          font-size: 15px;
-        }
-        .intro,
-        .products {
-          padding: 72px 0;
-        }
-        .section-head {
-          align-items: flex-start;
-          flex-direction: column;
-        }
-        .numbers-grid {
-          gap: 22px 12px;
-        }
-        .number {
-          padding-left: 12px;
-        }
-        .number strong {
-          font-size: 27px;
-        }
-        .product img {
-          height: 190px;
-        }
-        .news-layout {
-          grid-template-columns: 1fr;
-        }
-        .news-card:first-child {
-          grid-column: auto;
-        }
-        .footer-links {
-          gap: 24px;
-        }
-        .statline {
-          gap: 20px;
-        }
-        .stat strong {
-          font-size: 19px;
-        }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        html {
-          scroll-behavior: auto;
-        }
-        *,
-        *:before,
-        *:after {
-          transition: none !important;
-        }
-      }
-    </style>
-
-    <style>
-      .mobile-menu {
-        display: none;
-      }
-      .mobile-panel {
-        display: none;
-      }
-      .mobile-menu[open] > .mobile-panel {
-        display: block;
-      }
-      .mobile-panel details > div {
-        display: none;
-      }
-      .mobile-panel details[open] > div {
-        display: block;
-      }
-      @media (max-width: 900px) {
-        .desktop-menu,
-        .desktop-cta {
-          display: none !important;
-        }
-        .mobile-menu {
-          display: block;
-        }
-      }
-    </style>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ["Plus Jakarta Sans", "sans-serif"] },
+            colors: {
+              forest: "#14583c",
+              deep: "#103c2b",
+              lime: "#c9e66b",
+              paper: "#fbfaf6",
+              ink: "#17251e",
+              muted: "#66736b",
+            },
+          },
+        },
+      };
+    </script>
   </head>
-  <body>
-    <div class="topline">
-      <div class="wrap">
-        <span>Teaching Factory · Politeknik Negeri Jember</span
-        ><span>Belajar · Mengolah · Berinovasi</span>
+  <body class="bg-paper font-sans text-ink antialiased">
+    <div class="bg-deep py-2 text-[11px] uppercase tracking-widest text-white">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-6">
+        <span>Teaching Factory · Jember State Polytechnic</span>
+        <a href="get-involved/contact/" class="hover:underline">Contact us ↗</a>
       </div>
     </div>
-    <header class="header">
-      <nav
-        class="site-nav mx-auto flex w-full max-w-7xl items-center justify-between gap-4 px-6 py-3"
-        aria-label="Navigasi utama"
-      >
-        <a
-          class="shrink-0 text-xl font-extrabold tracking-tight text-forest"
-          href="./"
-          aria-label="TEFA UHT beranda"
-          >TEFA UHT<span class="text-amber-600">.</span></a
-        >
-        <div class="desktop-menu flex items-center gap-1">
-          <a
-            class="block rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9]"
-            href="about/"
-            >Tentang</a
-          >
-          <details class="group relative">
-            <summary
-              class="flex cursor-pointer list-none items-center gap-1 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden"
-            >
-              Fasilitas<span
-                aria-hidden="true"
-                class="text-xs group-open:rotate-180"
-                ><i class="fa-solid fa-chevron-down" aria-hidden="true"></i
-              ></span>
-            </summary>
-            <div
-              class="absolute left-0 top-full z-40 mt-2 hidden min-w-60 border border-black/10 bg-white p-2 shadow-xl group-open:block"
-            >
-              <a
-                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
-                href="facilities/overview/"
-                >Ikhtisar fasilitas</a
-              ><a
-                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
-                href="facilities/gallery/"
-                >Galeri</a
-              >
+
+    <header class="sticky top-0 z-30 border-b border-black/10 bg-white">
+      <nav class="mx-auto flex w-full max-w-7xl items-center justify-between gap-4 px-6 py-3" aria-label="Main navigation">
+        <a class="shrink-0 text-xl font-extrabold tracking-tight text-forest" href="./" aria-label="TEFA UHT home">TEFA UHT<span class="text-amber-600">.</span></a>
+
+        <div class="hidden items-center gap-1 lg:flex">
+          <a class="rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] hover:text-forest" href="about/">About</a>
+          <div class="group relative">
+            <button type="button" class="flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest" aria-haspopup="true">
+              Facilities <i class="fa-solid fa-chevron-down text-xs transition-transform group-hover:rotate-180 group-focus-within:rotate-180" aria-hidden="true"></i>
+            </button>
+            <div class="invisible pointer-events-none absolute left-0 top-full z-40 w-56 pt-2 opacity-0 transition group-hover:visible group-hover:pointer-events-auto group-hover:opacity-100 group-focus-within:visible group-focus-within:pointer-events-auto group-focus-within:opacity-100">
+              <div class="rounded-xl border border-black/10 bg-white p-2 shadow-xl">
+                <a class="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="facilities/overview/">Facility overview</a>
+                <a class="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="facilities/gallery/">Gallery</a>
+              </div>
             </div>
-          </details>
-          <details class="group relative">
-            <summary
-              class="flex cursor-pointer list-none items-center gap-1 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden"
-            >
-              Produk<span
-                aria-hidden="true"
-                class="text-xs group-open:rotate-180"
-                ><i class="fa-solid fa-chevron-down" aria-hidden="true"></i
-              ></span>
-            </summary>
-            <div
-              class="absolute left-0 top-full z-40 mt-2 hidden min-w-60 border border-black/10 bg-white p-2 shadow-xl group-open:block"
-            >
-              <a
-                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
-                href="products/catalogue/"
-                >Katalog produk</a
-              ><a
-                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
-                href="products/milk-knowledge/"
-                >Pengetahuan susu</a
-              >
+          </div>
+
+          <div class="group relative">
+            <button type="button" class="flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest" aria-haspopup="true">
+              Products <i class="fa-solid fa-chevron-down text-xs transition-transform group-hover:rotate-180 group-focus-within:rotate-180" aria-hidden="true"></i>
+            </button>
+            <div class="invisible pointer-events-none absolute left-0 top-full z-40 w-56 pt-2 opacity-0 transition group-hover:visible group-hover:pointer-events-auto group-hover:opacity-100 group-focus-within:visible group-focus-within:pointer-events-auto group-focus-within:opacity-100">
+              <div class="rounded-xl border border-black/10 bg-white p-2 shadow-xl">
+                <a class="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="products/catalogue/">Product catalogue</a>
+                <a class="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="products/milk-knowledge/">Milk guide</a>
+                <a class="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="products/event-orders/">Event orders</a>
+              </div>
             </div>
-          </details>
-          <details class="group relative">
-            <summary
-              class="flex cursor-pointer list-none items-center gap-1 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden"
-            >
-              Kolaborasi<span
-                aria-hidden="true"
-                class="text-xs group-open:rotate-180"
-                ><i class="fa-solid fa-chevron-down" aria-hidden="true"></i
-              ></span>
-            </summary>
-            <div
-              class="absolute left-0 top-full z-40 mt-2 hidden min-w-60 border border-black/10 bg-white p-2 shadow-xl group-open:block"
-            >
-              <a
-                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
-                href="research-development/"
-                >Layanan R&D</a
-              ><a
-                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
-                href="research-development/#project-inquiry"
-                >Ajukan proyek</a
-              >
+          </div>
+
+          <div class="group relative">
+            <button type="button" class="flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest" aria-haspopup="true">
+              Services <i class="fa-solid fa-chevron-down text-xs transition-transform group-hover:rotate-180 group-focus-within:rotate-180" aria-hidden="true"></i>
+            </button>
+            <div class="invisible pointer-events-none absolute left-0 top-full z-40 w-56 pt-2 opacity-0 transition group-hover:visible group-hover:pointer-events-auto group-hover:opacity-100 group-focus-within:visible group-focus-within:pointer-events-auto group-focus-within:opacity-100">
+              <div class="rounded-xl border border-black/10 bg-white p-2 shadow-xl">
+                <a class="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="research-development/">R&amp;D services</a>
+                <a class="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="research-development/#project-inquiry">Project inquiry</a>
+                <a class="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="get-involved/facility-visit/">Facility visit</a>
+                <a class="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="get-involved/contact/">Contact</a>
+              </div>
             </div>
-          </details>
-          <details class="group relative">
-            <summary
-              class="flex cursor-pointer list-none items-center gap-1 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden"
-            >
-              Kunjungan & kontak<span
-                aria-hidden="true"
-                class="text-xs group-open:rotate-180"
-                ><i class="fa-solid fa-chevron-down" aria-hidden="true"></i
-              ></span>
-            </summary>
-            <div
-              class="absolute left-0 top-full z-40 mt-2 hidden min-w-60 border border-black/10 bg-white p-2 shadow-xl group-open:block"
-            >
-              <a
-                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
-                href="get-involved/facility-visit/"
-                >Kunjungan fasilitas</a
-              ><a
-                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
-                href="get-involved/contact/"
-                >Kontak</a
-              >
-            </div>
-          </details>
+          </div>
+
+          <a class="rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] hover:text-forest" href="news/">News</a>
         </div>
-        <details class="mobile-menu relative">
-          <summary
-            class="cursor-pointer list-none rounded-full border border-forest px-4 py-2 text-sm font-bold text-forest [&::-webkit-details-marker]:hidden"
-          >
+
+        <a class="hidden shrink-0 items-center gap-2 rounded-full border border-forest px-5 py-2.5 text-sm font-bold text-forest transition hover:bg-forest hover:text-white lg:inline-flex" href="get-involved/contact/">Work with us ↗</a>
+
+        <details class="relative lg:hidden">
+          <summary class="flex cursor-pointer list-none items-center gap-2 rounded-full border border-forest px-4 py-2 text-sm font-bold text-forest [&::-webkit-details-marker]:hidden">
             Menu <i class="fa-solid fa-bars" aria-hidden="true"></i>
           </summary>
-          <div
-            class="mobile-panel absolute right-0 top-full z-50 mt-2 hidden w-[min(88vw,360px)] border border-black/10 bg-white p-4 shadow-xl group-open:block"
-          >
-            <a
-              class="block rounded px-3 py-3 text-sm font-semibold hover:bg-[#f1f2e9]"
-              href="about/"
-              >Tentang</a
-            >
-            <details class="border-t border-black/10 py-1">
-              <summary
-                class="cursor-pointer list-none px-3 py-3 text-sm font-semibold [&::-webkit-details-marker]:hidden"
-              >
-                Fasilitas
-                <span aria-hidden="true"
-                  ><i class="fa-solid fa-chevron-down" aria-hidden="true"></i
-                ></span>
+          <div class="absolute right-0 top-full z-40 mt-3 w-[calc(100vw-3rem)] max-w-sm rounded-2xl border border-black/10 bg-white p-4 shadow-xl">
+            <a class="block rounded-lg px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9]" href="about/">About</a>
+            <details class="py-1">
+              <summary class="flex cursor-pointer list-none items-center justify-between rounded-lg px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] [&::-webkit-details-marker]:hidden">
+                Facilities <i class="fa-solid fa-chevron-down text-xs" aria-hidden="true"></i>
               </summary>
-              <div class="pl-3">
-                <a
-                  class="block px-3 py-2 text-sm font-semibold"
-                  href="facilities/overview/"
-                  >Ikhtisar fasilitas</a
-                ><a
-                  class="block px-3 py-2 text-sm text-muted"
-                  href="facilities/gallery/"
-                  >Galeri</a
-                >
+              <div class="space-y-1 pl-4 pt-1">
+                <a class="block rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="facilities/overview/">Facility overview</a>
+                <a class="block rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="facilities/gallery/">Gallery</a>
               </div>
             </details>
-            <details class="border-t border-black/10 py-1">
-              <summary
-                class="cursor-pointer list-none px-3 py-3 text-sm font-semibold [&::-webkit-details-marker]:hidden"
-              >
-                Produk
-                <span aria-hidden="true"
-                  ><i class="fa-solid fa-chevron-down" aria-hidden="true"></i
-                ></span>
+            <details class="py-1">
+              <summary class="flex cursor-pointer list-none items-center justify-between rounded-lg px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] [&::-webkit-details-marker]:hidden">
+                Products <i class="fa-solid fa-chevron-down text-xs" aria-hidden="true"></i>
               </summary>
-              <div class="pl-3">
-                <a
-                  class="block px-3 py-2 text-sm font-semibold"
-                  href="products/catalogue/"
-                  >Katalog produk</a
-                ><a
-                  class="block px-3 py-2 text-sm text-muted"
-                  href="products/milk-knowledge/"
-                  >Pengetahuan susu</a
-                >
+              <div class="space-y-1 pl-4 pt-1">
+                <a class="block rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="products/catalogue/">Product catalogue</a>
+                <a class="block rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="products/milk-knowledge/">Milk guide</a>
+                <a class="block rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="products/event-orders/">Event orders</a>
               </div>
             </details>
-            <details class="border-t border-black/10 py-1">
-              <summary
-                class="cursor-pointer list-none px-3 py-3 text-sm font-semibold [&::-webkit-details-marker]:hidden"
-              >
-                Kolaborasi
-                <span aria-hidden="true"
-                  ><i class="fa-solid fa-chevron-down" aria-hidden="true"></i
-                ></span>
+            <details class="py-1">
+              <summary class="flex cursor-pointer list-none items-center justify-between rounded-lg px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] [&::-webkit-details-marker]:hidden">
+                Services <i class="fa-solid fa-chevron-down text-xs" aria-hidden="true"></i>
               </summary>
-              <div class="pl-3">
-                <a
-                  class="block px-3 py-2 text-sm font-semibold"
-                  href="research-development/"
-                  >Layanan R&D</a
-                ><a
-                  class="block px-3 py-2 text-sm text-muted"
-                  href="research-development/#project-inquiry"
-                  >Ajukan proyek</a
-                >
+              <div class="space-y-1 pl-4 pt-1">
+                <a class="block rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="research-development/">R&amp;D services</a>
+                <a class="block rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="research-development/#project-inquiry">Project inquiry</a>
+                <a class="block rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="get-involved/facility-visit/">Facility visit</a>
+                <a class="block rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="get-involved/contact/">Contact</a>
               </div>
             </details>
-            <details class="border-t border-black/10 py-1">
-              <summary
-                class="cursor-pointer list-none px-3 py-3 text-sm font-semibold [&::-webkit-details-marker]:hidden"
-              >
-                Kunjungan & kontak
-                <span aria-hidden="true"
-                  ><i class="fa-solid fa-chevron-down" aria-hidden="true"></i
-                ></span>
-              </summary>
-              <div class="pl-3">
-                <a
-                  class="block px-3 py-2 text-sm font-semibold"
-                  href="get-involved/facility-visit/"
-                  >Kunjungan fasilitas</a
-                ><a
-                  class="block px-3 py-2 text-sm text-muted"
-                  href="get-involved/contact/"
-                  >Kontak</a
-                >
-              </div>
-            </details>
-            <a
-              class="mt-3 block rounded-full bg-forest px-4 py-3 text-center text-sm font-bold text-white"
-              href="get-involved/contact/"
-              >Jadi Mitra ↗</a
-            >
+            <a class="block rounded-lg px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9]" href="news/">News</a>
+            <a class="mt-3 block rounded-full bg-forest px-4 py-2.5 text-center text-sm font-bold text-white" href="get-involved/contact/">Work with us ↗</a>
           </div>
         </details>
-        <a
-          class="desktop-cta shrink-0 rounded-full bg-forest px-4 py-2.5 text-sm font-bold text-white hover:bg-deep"
-          href="get-involved/contact/"
-          >Jadi Mitra ↗</a
-        >
       </nav>
     </header>
     <main>
-      <section class="hero">
-        <div class="wrap hero-content">
-          <div class="eyebrow">Mengolah potensi, membangun masa depan</div>
-          <h1>Dari ide pangan<br />menjadi <em>inovasi nyata.</em></h1>
-          <p>
-            Teaching Factory UHT Politeknik Negeri Jember mempertemukan
-            pembelajaran terapan, produksi kampus, dan riset industri dalam satu
-            fasilitas pengolahan pangan cair.
-          </p>
-          <div class="hero-actions">
-            <a class="pill fill" href="research-development/"
-              >Jelajahi layanan R&amp;D <span>↗</span></a
-            ><a class="pill" href="facilities/overview/">Kenali fasilitas</a>
+      <section class="relative flex min-h-[540px] items-end overflow-hidden bg-deep text-white md:min-h-[640px]">
+        <img
+          src="assets/images/hero.jpg"
+          alt="TEFA UHT liquid food processing line"
+          class="absolute inset-0 h-full w-full object-cover"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#082317]/85 via-[#082317]/55 to-[#082317]/20"></div>
+        <div class="relative mx-auto flex w-full max-w-7xl flex-col justify-between gap-6 px-6 py-16 md:flex-row md:items-end md:py-20">
+          <div class="max-w-2xl">
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-lime">
+              Food ideas. A better future.
+            </p>
+            <h1 class="mt-3 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl md:text-6xl">
+              From food ideas<br />to <em class="font-normal italic text-lime">real products.</em>
+            </h1>
+            <p class="mt-5 max-w-xl text-base leading-7 text-white/85 sm:text-lg">
+              Teaching Factory UHT at Jember State Polytechnic brings student learning, campus milk production, and industry food testing together in one place.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a
+                class="inline-flex items-center gap-2 rounded-full bg-lime px-6 py-3.5 text-sm font-bold text-deep transition hover:bg-white"
+                href="research-development/"
+                >Explore R&amp;D services <span>↗</span></a
+              >
+              <a
+                class="inline-flex items-center gap-2 rounded-full border border-white/60 px-6 py-3.5 text-sm font-bold text-white transition hover:bg-white hover:text-deep"
+                href="facilities/overview/"
+                >Explore our facilities</a
+              >
+            </div>
+          </div>
+          <div class="text-xs font-semibold uppercase tracking-widest text-white/75">
+            Jember State Polytechnic · East Java
           </div>
         </div>
-        <div class="wrap hero-note">Politeknik Negeri Jember · Jawa Timur</div>
       </section>
-      <section class="intro">
-        <div class="wrap intro-grid">
-          <div class="intro-image">
-            <img
-              src="assets/images/practical-learning.jpeg"
-              alt="Mahasiswa belajar langsung di fasilitas Teaching Factory"
-              loading="lazy"
-            />
-            <div class="image-tag">PRAKTIK LANGSUNG<br />DI LINI PRODUKSI</div>
+
+      <section class="py-16 md:py-24">
+        <div class="mx-auto grid max-w-7xl items-center gap-10 px-6 lg:grid-cols-2 lg:gap-14">
+          <div class="relative overflow-hidden rounded-2xl bg-[#f3f0e8]">
+            <div class="aspect-[4/3] w-full overflow-hidden">
+              <img
+                src="assets/images/practical-learning.jpeg"
+                alt="Students learning directly in the Teaching Factory"
+                loading="lazy"
+                class="h-full w-full object-cover"
+              />
+            </div>
+            <div class="absolute bottom-4 left-4 rounded-xl bg-deep/90 px-4 py-3 text-xs font-bold uppercase tracking-wider text-lime backdrop-blur">
+              Learn by doing<br />in a real factory
+            </div>
           </div>
+
           <div>
-            <div class="section-label">Sekilas TEFA UHT</div>
-            <h2>Ruang belajar yang bergerak seperti industri.</h2>
-            <p>
-              Di sini, teori bertemu proses nyata. Mahasiswa belajar memahami
-              alur produksi dan kendali proses, sementara mitra dapat
-              mengeksplorasi pengembangan produk pangan cair melalui skala
-              pilot.
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-forest">About TEFA UHT</p>
+            <h2 class="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">
+              A place to learn by doing.
+            </h2>
+            <p class="mt-4 text-base leading-7 text-muted">
+              Here, classroom lessons meet real factory work every day. Students learn how production steps and machine controls work, while partners test new liquid food ideas on a small scale.
             </p>
-            <p>
-              Dengan fasilitas UHT dan pengemasan aseptik, kami menjembatani
-              kebutuhan pendidikan vokasi dengan tantangan pengolahan pangan
-              masa kini.
+            <p class="mt-3 text-base leading-7 text-muted">
+              With UHT heating and clean filling equipment, we connect vocational training with today&apos;s food processing needs.
             </p>
-            <div class="statline">
-              <div class="stat">
-                <strong>1.000 L</strong><span>Kapasitas per batch</span>
+
+            <div class="mt-8 grid grid-cols-3 gap-4 border-y border-black/10 py-6">
+              <div>
+                <strong class="block text-xl font-extrabold text-forest sm:text-2xl">1,000 L</strong>
+                <span class="text-xs text-muted sm:text-sm">Capacity per batch</span>
               </div>
-              <div class="stat">
-                <strong>3 peran</strong><span>Belajar · Produksi · Riset</span>
+              <div>
+                <strong class="block text-xl font-extrabold text-forest sm:text-2xl">3 roles</strong>
+                <span class="text-xs text-muted sm:text-sm">Learn · Make · Explore</span>
               </div>
-              <div class="stat">
-                <strong>PLC</strong><span>Kendali proses</span>
+              <div>
+                <strong class="block text-xl font-extrabold text-forest sm:text-2xl">PLC</strong>
+                <span class="text-xs text-muted sm:text-sm">Process control</span>
               </div>
             </div>
-            <a class="pill" style="margin-top: 26px" href="about/"
-              >Tentang TEFA UHT <span>↗</span></a
+
+            <a
+              class="mt-8 inline-flex items-center gap-2 rounded-full border border-forest px-6 py-3 text-sm font-bold text-forest transition hover:bg-forest hover:text-white"
+              href="about/"
+              >About TEFA UHT <span>↗</span></a
             >
           </div>
         </div>
       </section>
-      <section class="feature">
-        <div class="wrap">
-          <div class="section-head">
+
+      <section class="border-y border-black/10 bg-white py-16 md:py-24">
+        <div class="mx-auto max-w-7xl px-6">
+          <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <div class="section-label">
-                Satu fasilitas, banyak kemungkinan
+              <p class="text-xs font-bold uppercase tracking-[0.18em] text-forest">
+                One factory. Many ideas.
+              </p>
+              <h2 class="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">
+                Real work. Useful skills.
+              </h2>
+            </div>
+            <a
+              class="inline-flex w-fit items-center gap-2 rounded-full border border-forest px-5 py-2.5 text-sm font-bold text-forest transition hover:bg-forest hover:text-white"
+              href="facilities/overview/"
+              >Explore facilities <span>↗</span></a
+            >
+          </div>
+
+          <div class="mt-10 grid gap-6 md:grid-cols-3">
+            <a
+              class="group overflow-hidden rounded-2xl border border-black/10 bg-paper transition hover:-translate-y-1 hover:shadow-lg"
+              href="facilities/overview/"
+            >
+              <div class="aspect-[16/10] w-full overflow-hidden bg-[#f3f0e8]">
+                <img
+                  src="assets/images/mesin.jpg"
+                  alt="Food processing machine at TEFA UHT"
+                  loading="lazy"
+                  class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                />
               </div>
-              <h2>Proses nyata. Pengalaman yang relevan.</h2>
-            </div>
-            <a class="pill" href="facilities/overview/"
-              >Jelajahi fasilitas <span>↗</span></a
+              <div class="p-6">
+                <span class="text-xs font-bold uppercase tracking-widest text-forest">01 · Learning</span>
+                <h3 class="mt-2 text-xl font-bold">Learn by doing</h3>
+                <p class="mt-2 text-sm leading-6 text-muted">
+                  Learn process steps, temperature settings, and safe work habits inside a working factory.
+                </p>
+              </div>
+            </a>
+
+            <a
+              class="group overflow-hidden rounded-2xl border border-black/10 bg-paper transition hover:-translate-y-1 hover:shadow-lg"
+              href="products/catalogue/"
             >
-          </div>
-          <div class="feature-grid">
-            <a class="feature-card" href="facilities/overview/"
-              ><img
-                src="assets/images/mesin.jpg"
-                alt="Mesin pengolahan di fasilitas TEFA UHT"
-                loading="lazy"
-              />
-              <div class="feature-text">
-                <small>01 · Pembelajaran</small>
-                <h3>Belajar dengan mengoperasikan</h3>
-                <p>
-                  Kenali proses, parameter, dan disiplin kerja langsung di
-                  fasilitas pengolahan.
+              <div class="aspect-[16/10] w-full overflow-hidden bg-[#f3f0e8]">
+                <img
+                  src="assets/images/packing-botol.jpg"
+                  alt="Bottle filling and packing line"
+                  loading="lazy"
+                  class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-6">
+                <span class="text-xs font-bold uppercase tracking-widest text-forest">02 · Campus products</span>
+                <h3 class="mt-2 text-xl font-bold">Products for our campus</h3>
+                <p class="mt-2 text-sm leading-6 text-muted">
+                  Produce liquid food and milk drinks for campus events and daily campus needs.
                 </p>
-              </div></a
-            ><a class="feature-card" href="products/catalogue/"
-              ><img
-                src="assets/images/packing-botol.jpg"
-                alt="Proses pengemasan produk"
-                loading="lazy"
-              />
-              <div class="feature-text">
-                <small>02 · Produksi kampus</small>
-                <h3>Produk untuk komunitas kampus</h3>
-                <p>
-                  Mendukung kebutuhan produk pangan cair untuk kegiatan dan
-                  lingkungan kampus.
-                </p>
-              </div></a
-            ><a class="feature-card" href="research-development/"
-              ><img
-                src="assets/images/rnd.jpeg"
-                alt="Kegiatan riset dan pengembangan"
-                loading="lazy"
-              />
-              <div class="feature-text">
-                <small>03 · Kolaborasi industri</small>
-                <h3>Uji gagasan pada skala pilot</h3>
-                <p>
-                  Eksplorasi formulasi dan proses bersama tim TEFA sesuai
-                  kebutuhan proyek.
-                </p>
-              </div></a
+              </div>
+            </a>
+
+            <a
+              class="group overflow-hidden rounded-2xl border border-black/10 bg-paper transition hover:-translate-y-1 hover:shadow-lg"
+              href="research-development/"
             >
+              <div class="aspect-[16/10] w-full overflow-hidden bg-[#f3f0e8]">
+                <img
+                  src="assets/images/rnd.jpeg"
+                  alt="Research and development testing in the lab"
+                  loading="lazy"
+                  class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-6">
+                <span class="text-xs font-bold uppercase tracking-widest text-forest">03 · Partner work</span>
+                <h3 class="mt-2 text-xl font-bold">Test ideas on a small scale</h3>
+                <p class="mt-2 text-sm leading-6 text-muted">
+                  Work with our team to test recipes and heat treatment before full production.
+                </p>
+              </div>
+            </a>
           </div>
         </div>
       </section>
-      <section class="numbers">
-        <div class="wrap numbers-grid">
-          <div class="number">
-            <strong>1.000 L</strong><span>Kapasitas proses per batch</span>
+
+      <section class="bg-deep py-14 text-white">
+        <div class="mx-auto grid max-w-7xl gap-8 px-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="border-l-2 border-lime pl-5">
+            <strong class="block text-3xl font-extrabold text-lime">1,000 L</strong>
+            <span class="mt-1 block text-sm text-white/80">Capacity per batch</span>
           </div>
-          <div class="number">
-            <strong>300–2.000 L</strong><span>Rentang bahan baku uji coba</span>
+          <div class="border-l-2 border-lime pl-5">
+            <strong class="block text-3xl font-extrabold text-lime">300–2,000 L</strong>
+            <span class="mt-1 block text-sm text-white/80">Trial material amount</span>
           </div>
-          <div class="number">
-            <strong>PLC</strong><span>Sistem kendali proses terpusat</span>
+          <div class="border-l-2 border-lime pl-5">
+            <strong class="block text-3xl font-extrabold text-lime">PLC</strong>
+            <span class="mt-1 block text-sm text-white/80">Central process control</span>
           </div>
-          <div class="number">
-            <strong>UHT</strong><span>Pengolahan dan pengemasan aseptik</span>
+          <div class="border-l-2 border-lime pl-5">
+            <strong class="block text-3xl font-extrabold text-lime">UHT</strong>
+            <span class="mt-1 block text-sm text-white/80">UHT process and clean filling</span>
           </div>
         </div>
       </section>
-      <section class="products">
-        <div class="wrap">
-          <div class="section-head">
+
+      <section class="py-16 md:py-24">
+        <div class="mx-auto max-w-7xl px-6">
+          <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <div class="section-label">Produk &amp; pengetahuan</div>
-              <h2>Dari produk kampus hingga wawasan proses.</h2>
+              <p class="text-xs font-bold uppercase tracking-[0.18em] text-forest">
+                Products &amp; guides
+              </p>
+              <h2 class="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">
+                Products and simple guides.
+              </h2>
             </div>
-            <a class="pill" href="products/catalogue/"
-              >Lihat katalog <span>↗</span></a
+            <a
+              class="inline-flex w-fit items-center gap-2 rounded-full border border-forest px-5 py-2.5 text-sm font-bold text-forest transition hover:bg-forest hover:text-white"
+              href="products/catalogue/"
+              >View products <span>↗</span></a
             >
           </div>
-          <div class="product-grid">
-            <a class="product" href="products/catalogue/"
-              ><img
-                src="assets/images/products/plain-milk.png"
-                alt="Susu pasteurisasi plain"
-                loading="lazy"
-              />
-              <div>
-                <h3>Susu pasteurisasi</h3>
-                <p>Produk susu untuk kebutuhan kampus</p>
-              </div></a
-            ><a class="product" href="products/catalogue/"
-              ><img
-                src="assets/images/products/strawberry-milk.png"
-                alt="Susu rasa stroberi"
-                loading="lazy"
-              />
-              <div>
-                <h3>Varian rasa</h3>
-                <p>Eksplorasi pangan cair beragam rasa</p>
-              </div></a
-            ><a class="product" href="products/milk-knowledge/"
-              ><img
-                src="assets/images/milk-knowledge.webp"
-                alt="Pengetahuan tentang pengolahan susu"
-                loading="lazy"
-              />
-              <div>
-                <h3>Milk knowledge</h3>
-                <p>Mengenal pasteurisasi, UHT, dan sterilisasi</p>
-              </div></a
-            ><a class="product" href="products/event-orders/"
-              ><img
-                src="assets/images/products/susu-uht.png"
-                alt="Produk susu UHT"
-                loading="lazy"
-              />
-              <div>
-                <h3>Pesanan acara</h3>
-                <p>Produk untuk kegiatan internal kampus</p>
-              </div></a
+
+          <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <a
+              class="group overflow-hidden rounded-2xl border border-black/10 bg-white transition hover:-translate-y-1 hover:shadow-lg"
+              href="products/catalogue/"
             >
+              <div class="aspect-[4/3] w-full overflow-hidden bg-[#f3f0e8]">
+                <img
+                  src="assets/images/products/plain-milk.png"
+                  alt="Plain pasteurized milk"
+                  loading="lazy"
+                  class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-5">
+                <h3 class="text-lg font-bold">Pasteurized milk</h3>
+                <p class="mt-1 text-sm text-muted">Milk for campus use</p>
+              </div>
+            </a>
+
+            <a
+              class="group overflow-hidden rounded-2xl border border-black/10 bg-white transition hover:-translate-y-1 hover:shadow-lg"
+              href="products/catalogue/"
+            >
+              <div class="aspect-[4/3] w-full overflow-hidden bg-[#f3f0e8]">
+                <img
+                  src="assets/images/products/strawberry-milk.png"
+                  alt="Strawberry flavoured milk"
+                  loading="lazy"
+                  class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-5">
+                <h3 class="text-lg font-bold">Milk flavours</h3>
+                <p class="mt-1 text-sm text-muted">Liquid food with new flavours</p>
+              </div>
+            </a>
+
+            <a
+              class="group overflow-hidden rounded-2xl border border-black/10 bg-white transition hover:-translate-y-1 hover:shadow-lg"
+              href="products/milk-knowledge/"
+            >
+              <div class="aspect-[4/3] w-full overflow-hidden bg-[#f3f0e8]">
+                <img
+                  src="assets/images/milk-knowledge.webp"
+                  alt="Guide to milk processing"
+                  loading="lazy"
+                  class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-5">
+                <h3 class="text-lg font-bold">Milk guide</h3>
+                <p class="mt-1 text-sm text-muted">Learn about pasteurization and UHT</p>
+              </div>
+            </a>
+
+            <a
+              class="group overflow-hidden rounded-2xl border border-black/10 bg-white transition hover:-translate-y-1 hover:shadow-lg"
+              href="products/event-orders/"
+            >
+              <div class="aspect-[4/3] w-full overflow-hidden bg-[#f3f0e8]">
+                <img
+                  src="assets/images/products/susu-uht.png"
+                  alt="UHT milk packs for campus events"
+                  loading="lazy"
+                  class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                />
+              </div>
+              <div class="p-5">
+                <h3 class="text-lg font-bold">Event orders</h3>
+                <p class="mt-1 text-sm text-muted">Products for campus events</p>
+              </div>
+            </a>
           </div>
         </div>
       </section>
-      <section class="news">
-        <div class="wrap">
-          <div class="section-head">
+
+      <section class="border-t border-black/10 bg-white py-16 md:py-24">
+        <div class="mx-auto max-w-7xl px-6">
+          <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <div class="section-label">Cerita dari TEFA</div>
-              <h2>Aktivitas, kolaborasi, dan kabar terbaru.</h2>
+              <p class="text-xs font-bold uppercase tracking-[0.18em] text-forest">News &amp; stories</p>
+              <h2 class="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">
+                News and stories from our team.
+              </h2>
             </div>
-            <a class="pill" href="about/"
-              >Kenali kegiatan kami <span>↗</span></a
+            <a
+              class="inline-flex w-fit items-center gap-2 rounded-full border border-forest px-5 py-2.5 text-sm font-bold text-forest transition hover:bg-forest hover:text-white"
+              href="news/"
+              >Read all stories <span>↗</span></a
             >
           </div>
-          <div class="news-layout">
-            <article class="news-card">
-              <img
-                src="assets/images/industrial.jpg"
-                alt="Fasilitas pengolahan industri"
-                loading="lazy"
-              />
-              <div>
-                <small>Fasilitas</small>
-                <h3>
-                  Melihat lebih dekat proses dan fasilitas pengolahan TEFA UHT
-                </h3>
-                <p>
-                  Kenali fasilitas yang mendukung kegiatan praktik, produksi,
-                  dan uji coba pangan cair.
+
+          <div class="mt-10 grid gap-6 md:grid-cols-3">
+            <article class="flex flex-col overflow-hidden rounded-2xl border border-black/10 bg-paper">
+              <a
+                href="news/#pilot-process"
+                aria-label="Read story: How a pilot food process works"
+                class="block aspect-[16/10] w-full overflow-hidden bg-[#f3f0e8]"
+              >
+                <img
+                  src="assets/images/mesin.jpg"
+                  alt="Food processing equipment at TEFA UHT"
+                  loading="lazy"
+                  class="h-full w-full object-cover transition duration-300 hover:scale-105"
+                />
+              </a>
+              <div class="flex flex-1 flex-col p-6">
+                <span class="text-xs font-bold uppercase tracking-widest text-forest">Process</span>
+                <h3 class="mt-2 text-xl font-bold">How a pilot food process works</h3>
+                <p class="mt-2 flex-1 text-sm leading-6 text-muted">
+                  See the main steps, from mixing ingredients to heat treatment and filling.
                 </p>
-                <a href="facilities/overview/">Lihat fasilitas ↗</a>
+                <a
+                  href="news/#pilot-process"
+                  class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-forest hover:underline"
+                  >Read story ↗</a
+                >
               </div>
             </article>
-            <article class="news-card">
-              <img
-                src="assets/images/foto-bersama-duta-polije.png"
-                alt="Komunitas Politeknik Negeri Jember"
-                loading="lazy"
-              />
-              <div>
-                <small>Kampus</small>
-                <h3>Kolaborasi tumbuh dari pengalaman belajar bersama</h3>
-                <p>
-                  Teaching Factory membuka ruang belajar yang dekat dengan
-                  praktik profesional.
+
+            <article class="flex flex-col overflow-hidden rounded-2xl border border-black/10 bg-paper">
+              <a
+                href="news/#product-trials"
+                aria-label="Read story: From milk products to new ideas"
+                class="block aspect-[16/10] w-full overflow-hidden bg-[#f3f0e8]"
+              >
+                <img
+                  src="assets/images/products/strawberry-milk.png"
+                  alt="Strawberry milk product"
+                  loading="lazy"
+                  class="h-full w-full object-cover transition duration-300 hover:scale-105"
+                />
+              </a>
+              <div class="flex flex-1 flex-col p-6">
+                <span class="text-xs font-bold uppercase tracking-widest text-forest">Products</span>
+                <h3 class="mt-2 text-xl font-bold">From milk products to new ideas</h3>
+                <p class="mt-2 flex-1 text-sm leading-6 text-muted">
+                  Learn what is in our product list and what is still being tested.
                 </p>
-                <a href="about/">Tentang kami ↗</a>
+                <a
+                  href="news/#product-trials"
+                  class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-forest hover:underline"
+                  >Read story ↗</a
+                >
               </div>
             </article>
-            <article class="news-card">
-              <img
-                src="assets/images/controlling.jpg"
-                alt="Pengendalian proses pengolahan"
-                loading="lazy"
-              />
-              <div>
-                <small>Teknologi proses</small>
-                <h3>Kendali proses sebagai bagian dari mutu produk</h3>
-                <p>
-                  PLC membantu operator memantau dan mengendalikan parameter
-                  produksi.
+
+            <article class="flex flex-col overflow-hidden rounded-2xl border border-black/10 bg-paper">
+              <a
+                href="news/#learning"
+                aria-label="Read story: Learning with real equipment"
+                class="block aspect-[16/10] w-full overflow-hidden bg-[#f3f0e8]"
+              >
+                <img
+                  src="assets/images/practical-learning.jpeg"
+                  alt="Students learning in the factory"
+                  loading="lazy"
+                  class="h-full w-full object-cover transition duration-300 hover:scale-105"
+                />
+              </a>
+              <div class="flex flex-1 flex-col p-6">
+                <span class="text-xs font-bold uppercase tracking-widest text-forest">Learning</span>
+                <h3 class="mt-2 text-xl font-bold">Learning with real equipment</h3>
+                <p class="mt-2 flex-1 text-sm leading-6 text-muted">
+                  Students learn about machines, process steps, safe work, and teamwork.
                 </p>
-                <a href="facilities/overview/">Pelajari fasilitas ↗</a>
+                <a
+                  href="news/#learning"
+                  class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-forest hover:underline"
+                  >Read story ↗</a
+                >
               </div>
             </article>
           </div>
         </div>
       </section>
-      <section class="cta">
-        <div class="wrap cta-inner">
-          <div>
-            <div class="eyebrow">Mari mulai percakapan</div>
-            <h2>Punya gagasan untuk<br />dikembangkan bersama?</h2>
-            <p>
-              Diskusikan kebutuhan uji coba, kunjungan fasilitas, atau peluang
-              kemitraan dengan tim TEFA UHT.
+
+      <section class="bg-lime/35 py-16">
+        <div class="mx-auto flex max-w-7xl flex-col justify-between gap-6 px-6 md:flex-row md:items-center">
+          <div class="max-w-xl">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-forest">Let&apos;s talk</p>
+            <h2 class="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">
+              Have a food idea to test with us?
+            </h2>
+            <p class="mt-3 text-base leading-7 text-muted">
+              Talk with the TEFA UHT team about product trials, facility visits, or partner projects.
             </p>
           </div>
-          <a class="pill" href="research-development/#project-inquiry"
-            >Diskusikan proyek <span>↗</span></a
+          <a
+            class="inline-flex w-fit shrink-0 items-center gap-2 rounded-full bg-forest px-6 py-3.5 text-sm font-bold text-white transition hover:bg-deep"
+            href="research-development/#project-inquiry"
+            >Discuss a project <span>↗</span></a
           >
         </div>
       </section>
     </main>
-    <footer class="footer">
-      <div class="wrap">
-        <div class="footer-top">
+
+    <footer class="bg-deep py-14 text-white">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="grid gap-10 border-b border-white/15 pb-10 md:grid-cols-4">
           <div>
-            <a class="brand" href="./">TEFA UHT<i>.</i></a>
-            <p>
-              Teaching Factory UHT<br />Politeknik Negeri Jember<br />Jl.
-              Mastrip, Jember 68101, Jawa Timur<br /><a
-                href="mailto:tefa.uht@polije.ac.id"
-                >tefa.uht@polije.ac.id</a
-              >
+            <a class="text-xl font-extrabold tracking-tight text-white" href="./">
+              TEFA UHT<span class="text-lime">.</span>
+            </a>
+            <p class="mt-3 text-sm leading-6 text-white/75">
+              Teaching Factory UHT<br />
+              Jember State Polytechnic<br />
+              Jl. Mastrip, Jember 68101, East Java<br />
+              <a href="mailto:tefa.uht@polije.ac.id" class="underline hover:text-lime">tefa.uht@polije.ac.id</a>
             </p>
           </div>
-          <div class="footer-links">
-            <div>
-              <strong>Jelajahi</strong><a href="about/">Tentang Kami</a
-              ><a href="facilities/overview/">Fasilitas</a
-              ><a href="facilities/gallery/">Galeri</a>
-            </div>
-            <div>
-              <strong>Produk &amp; layanan</strong
-              ><a href="products/catalogue/">Katalog Produk</a
-              ><a href="research-development/">Layanan R&amp;D</a
-              ><a href="get-involved/facility-visit/">Kunjungan Fasilitas</a>
-            </div>
-            <div>
-              <strong>Hubungi</strong><a href="get-involved/contact/">Kontak</a
-              ><a href="get-involved/contact/">Kemitraan</a>
-            </div>
+          <div>
+            <h3 class="text-xs font-bold uppercase tracking-widest text-lime">Explore</h3>
+            <ul class="mt-3 space-y-2 text-sm text-white/80">
+              <li><a href="about/" class="hover:text-white">About TEFA UHT</a></li>
+              <li><a href="facilities/overview/" class="hover:text-white">Facilities</a></li>
+              <li><a href="facilities/gallery/" class="hover:text-white">Gallery</a></li>
+              <li><a href="news/" class="hover:text-white">News</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-xs font-bold uppercase tracking-widest text-lime">Products &amp; services</h3>
+            <ul class="mt-3 space-y-2 text-sm text-white/80">
+              <li><a href="products/catalogue/" class="hover:text-white">Product catalogue</a></li>
+              <li><a href="products/milk-knowledge/" class="hover:text-white">Milk guide</a></li>
+              <li><a href="products/event-orders/" class="hover:text-white">Event orders</a></li>
+              <li><a href="research-development/" class="hover:text-white">R&amp;D services</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-xs font-bold uppercase tracking-widest text-lime">Connect</h3>
+            <ul class="mt-3 space-y-2 text-sm text-white/80">
+              <li><a href="get-involved/facility-visit/" class="hover:text-white">Facility visit</a></li>
+              <li><a href="get-involved/contact/" class="hover:text-white">Contact</a></li>
+              <li><a href="get-involved/contact/" class="hover:text-white">Work with us</a></li>
+            </ul>
           </div>
         </div>
-        <div class="copyright">© 2026 TEFA UHT · Politeknik Negeri Jember</div>
+        <div class="pt-6 text-xs text-white/65">
+          © 2026 TEFA UHT · Jember State Polytechnic
+        </div>
       </div>
     </footer>
-    <script>
-      const menuButton = document.querySelector(".menu-toggle"),
-        navigation = document.querySelector("#main-nav");
-      menuButton.addEventListener("click", () => {
-        const open = menuButton.getAttribute("aria-expanded") !== "true";
-        menuButton.setAttribute("aria-expanded", String(open));
-        menuButton.setAttribute(
-          "aria-label",
-          open ? "Tutup navigasi" : "Buka navigasi",
-        );
-        navigation.classList.toggle("open", open);
-      });
-      navigation.addEventListener("click", (event) => {
-        if (event.target.closest("a")) {
-          navigation.classList.remove("open");
-          menuButton.setAttribute("aria-expanded", "false");
-          menuButton.setAttribute("aria-label", "Buka navigasi");
-        }
-      });
-    </script>
   </body>
 </html>

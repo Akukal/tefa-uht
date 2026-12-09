@@ -1,0 +1,23 @@
+/* Desktop dropdowns open on hover or keyboard focus; mobile stays click-controlled. */
+@media (min-width: 901px) {
+  .desktop-menu details { position: relative; }
+  .desktop-menu details > div { display: none; position: absolute; z-index: 30; top: 100%; left: 0; min-width: 220px; padding: 8px; border: 1px solid rgb(0 0 0 / 10%); border-radius: 12px; background: #fff; box-shadow: 0 16px 40px rgb(0 0 0 / 12%); }
+  .desktop-menu details:hover > div, .desktop-menu details:focus-within > div { display: block; }
+  .desktop-menu details > summary { cursor: pointer; list-style: none; }
+  .desktop-menu details > summary::-webkit-details-marker { display: none; }
+  .desktop-menu details > div a { display: block; padding: 10px 12px; border-radius: 8px; font-size: 14px; }
+  .desktop-menu details > div a:hover, .desktop-menu details > div a:focus-visible { background: #f1f2e9; }
+}
+@media (max-width: 900px) {
+  .desktop-menu, .desktop-cta { display: none !important; }
+  .mobile-menu { display: block !important; }
+  .mobile-menu[open] > .mobile-panel { display: block !important; }
+  .mobile-panel details > div { display: none; }
+  .mobile-panel details[open] > div { display: block; }
+}
+/* Image frames keep a fixed shape regardless of source image dimensions. */
+.news-card img { display: block; width: 100%; height: 240px; object-fit: cover; }
+.news-card:first-child img { height: 300px; }
+.story-image { display: block; width: 100%; aspect-ratio: 16 / 10; overflow: hidden; background: #f3f0e8; }
+.story-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.story[hidden] { display: none !important; }

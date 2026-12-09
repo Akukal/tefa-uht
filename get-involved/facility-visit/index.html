@@ -1,388 +1,373 @@
 <!doctype html>
-<html lang="id">
+<html lang="en" class="scroll-smooth">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Ajukan kunjungan pembelajaran ke Teaching Factory UHT Politeknik Negeri Jember."
+      content="Request a scheduled visit to TEFA UHT at Jember State Polytechnic to learn about our liquid food processing facility."
     />
-    <title>Kunjungan Fasilitas | TEFA UHT</title>
+    <title>Facility Visit | TEFA UHT</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="../../src/tailwind.css" />
-
-    <style>
-      .mobile-menu {
-        display: none;
-      }
-      .mobile-panel {
-        display: none;
-      }
-      .mobile-menu[open] > .mobile-panel {
-        display: block;
-      }
-      .mobile-panel details > div {
-        display: none;
-      }
-      .mobile-panel details[open] > div {
-        display: block;
-      }
-      @media (max-width: 900px) {
-        .desktop-menu,
-        .desktop-cta {
-          display: none !important;
-        }
-        .mobile-menu {
-          display: block;
-        }
-      }
-    </style>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', "system-ui", "sans-serif"],
+            },
+            colors: {
+              forest: "#14583c",
+              deep: "#103c2b",
+              lime: "#c9e66b",
+              paper: "#fbfaf6",
+              ink: "#17251e",
+              muted: "#66736b",
+              line: "#e3e8e2",
+              gold: "#d58e41",
+            },
+          },
+        },
+      };
+    </script>
+    <script src="../../assets/main.js" defer></script>
   </head>
   <body class="bg-paper font-sans text-ink antialiased">
-    <div class="bg-deep py-2 text-[11px] uppercase tracking-widest text-white">
-      <div class="mx-auto flex max-w-7xl justify-between px-6">
-        <span>Teaching Factory · Politeknik Negeri Jember</span
-        ><a href="../contact/">Hubungi kami ↗</a>
+    <div class="bg-deep py-2.5 text-[11px] uppercase tracking-[0.12em] text-white">
+      <div class="mx-auto flex max-w-7xl items-center justify-center px-6 sm:justify-between">
+        <span>Teaching Factory · Jember State Polytechnic</span>
+        <span class="hidden sm:inline">Learn · Make · Explore</span>
       </div>
     </div>
-    <header class="sticky top-0 z-20 border-b border-black/10 bg-white">
+
+    <header class="sticky top-0 z-30 border-b border-line bg-white">
       <nav
-        class="site-nav mx-auto flex w-full max-w-7xl items-center justify-between gap-4 px-6 py-3"
-        aria-label="Navigasi utama"
+        class="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-6"
+        aria-label="Main navigation"
       >
-        <a
-          class="shrink-0 text-xl font-extrabold tracking-tight text-forest"
-          href="../../"
-          aria-label="TEFA UHT beranda"
-          >TEFA UHT<span class="text-amber-600">.</span></a
+        <a class="text-[22px] font-extrabold tracking-tight text-forest" href="../../"
+          >TEFA UHT<span class="text-gold">.</span></a
         >
-        <div class="desktop-menu flex items-center gap-1">
+
+        <div class="hidden items-center gap-2 lg:flex">
           <a
-            class="block rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9]"
+            class="rounded-full px-3 py-2 text-sm font-semibold text-ink transition hover:bg-[#f1f2e9] hover:text-forest"
             href="../../about/"
-            >Tentang</a
+            >About</a
           >
-          <details class="group relative">
-            <summary
-              class="flex cursor-pointer list-none items-center gap-1 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden"
+          <div class="group relative">
+            <button
+              type="button"
+              class="flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold text-ink transition hover:bg-[#f1f2e9] hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest"
             >
-              Fasilitas<span
+              Facilities
+              <i
+                class="fa-solid fa-chevron-down text-[10px] transition-transform group-hover:rotate-180 group-focus-within:rotate-180"
                 aria-hidden="true"
-                class="text-xs group-open:rotate-180"
-                ><i class="fa-solid fa-chevron-down" aria-hidden="true"></i
-              ></span>
-            </summary>
+              ></i>
+            </button>
             <div
-              class="absolute left-0 top-full z-40 mt-2 hidden min-w-60 border border-black/10 bg-white p-2 shadow-xl group-open:block"
+              class="invisible absolute left-0 top-full z-40 pt-2 opacity-0 transition-all group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100"
             >
-              <a
-                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
-                href="../../facilities/overview/"
-                >Ikhtisar fasilitas</a
-              ><a
-                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
-                href="../../facilities/gallery/"
-                >Galeri</a
-              >
+              <div class="min-w-[220px] rounded-xl border border-black/10 bg-white p-2 shadow-xl">
+                <a
+                  class="block rounded-lg px-3 py-2.5 text-sm font-medium text-ink transition hover:bg-[#f1f2e9] hover:text-forest"
+                  href="../../facilities/overview/"
+                  >Facility overview</a
+                >
+                <a
+                  class="block rounded-lg px-3 py-2.5 text-sm font-medium text-ink transition hover:bg-[#f1f2e9] hover:text-forest"
+                  href="../../facilities/gallery/"
+                  >Gallery</a
+                >
+              </div>
             </div>
-          </details>
-          <details class="group relative">
-            <summary
-              class="flex cursor-pointer list-none items-center gap-1 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden"
+          </div>
+          <div class="group relative">
+            <button
+              type="button"
+              class="flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold text-ink transition hover:bg-[#f1f2e9] hover:text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest"
             >
-              Produk<span
+              Products
+              <i
+                class="fa-solid fa-chevron-down text-[10px] transition-transform group-hover:rotate-180 group-focus-within:rotate-180"
                 aria-hidden="true"
-                class="text-xs group-open:rotate-180"
-                ><i class="fa-solid fa-chevron-down" aria-hidden="true"></i
-              ></span>
-            </summary>
+              ></i>
+            </button>
             <div
-              class="absolute left-0 top-full z-40 mt-2 hidden min-w-60 border border-black/10 bg-white p-2 shadow-xl group-open:block"
+              class="invisible absolute left-0 top-full z-40 pt-2 opacity-0 transition-all group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100"
             >
-              <a
-                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
-                href="../../products/catalogue/"
-                >Katalog produk</a
-              ><a
-                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
-                href="../../products/milk-knowledge/"
-                >Pengetahuan susu</a
-              >
+              <div class="min-w-[220px] rounded-xl border border-black/10 bg-white p-2 shadow-xl">
+                <a
+                  class="block rounded-lg px-3 py-2.5 text-sm font-medium text-ink transition hover:bg-[#f1f2e9] hover:text-forest"
+                  href="../../products/catalogue/"
+                  >Product catalogue</a
+                >
+                <a
+                  class="block rounded-lg px-3 py-2.5 text-sm font-medium text-ink transition hover:bg-[#f1f2e9] hover:text-forest"
+                  href="../../products/milk-knowledge/"
+                  >Milk guide</a
+                >
+                <a
+                  class="block rounded-lg px-3 py-2.5 text-sm font-medium text-ink transition hover:bg-[#f1f2e9] hover:text-forest"
+                  href="../../products/event-orders/"
+                  >Event orders</a
+                >
+              </div>
             </div>
-          </details>
-          <details class="group relative">
-            <summary
-              class="flex cursor-pointer list-none items-center gap-1 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden"
+          </div>
+          <div class="group relative">
+            <button
+              type="button"
+              class="flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold text-forest transition hover:bg-[#f1f2e9] focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest"
             >
-              Kolaborasi<span
+              Services
+              <i
+                class="fa-solid fa-chevron-down text-[10px] transition-transform group-hover:rotate-180 group-focus-within:rotate-180"
                 aria-hidden="true"
-                class="text-xs group-open:rotate-180"
-                ><i class="fa-solid fa-chevron-down" aria-hidden="true"></i
-              ></span>
-            </summary>
+              ></i>
+            </button>
             <div
-              class="absolute left-0 top-full z-40 mt-2 hidden min-w-60 border border-black/10 bg-white p-2 shadow-xl group-open:block"
+              class="invisible absolute left-0 top-full z-40 pt-2 opacity-0 transition-all group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100"
             >
-              <a
-                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
-                href="../../research-development/"
-                >Layanan R&D</a
-              ><a
-                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
-                href="../../research-development/#project-inquiry"
-                >Ajukan proyek</a
-              >
+              <div class="min-w-[220px] rounded-xl border border-black/10 bg-white p-2 shadow-xl">
+                <a
+                  class="block rounded-lg px-3 py-2.5 text-sm font-medium text-ink transition hover:bg-[#f1f2e9] hover:text-forest"
+                  href="../../research-development/"
+                  >R&amp;D services</a
+                >
+                <a
+                  class="block rounded-lg px-3 py-2.5 text-sm font-medium text-ink transition hover:bg-[#f1f2e9] hover:text-forest"
+                  href="../../research-development/#project-inquiry"
+                  >Project inquiry</a
+                >
+                <a
+                  class="block rounded-lg px-3 py-2.5 text-sm font-semibold text-forest transition hover:bg-[#f1f2e9]"
+                  href="./"
+                  aria-current="page"
+                  >Facility visit</a
+                >
+                <a
+                  class="block rounded-lg px-3 py-2.5 text-sm font-medium text-ink transition hover:bg-[#f1f2e9] hover:text-forest"
+                  href="../contact/"
+                  >Contact</a
+                >
+              </div>
             </div>
-          </details>
-          <details class="group relative">
-            <summary
-              class="flex cursor-pointer list-none items-center gap-1 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden"
-            >
-              Kunjungan & kontak<span
-                aria-hidden="true"
-                class="text-xs group-open:rotate-180"
-                ><i class="fa-solid fa-chevron-down" aria-hidden="true"></i
-              ></span>
-            </summary>
-            <div
-              class="absolute left-0 top-full z-40 mt-2 hidden min-w-60 border border-black/10 bg-white p-2 shadow-xl group-open:block"
-            >
-              <a
-                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
-                href="../../get-involved/facility-visit/"
-                >Kunjungan fasilitas</a
-              ><a
-                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
-                href="../../get-involved/contact/"
-                >Kontak</a
-              >
-            </div>
-          </details>
+          </div>
+          <a
+            class="rounded-full px-3 py-2 text-sm font-semibold text-ink transition hover:bg-[#f1f2e9] hover:text-forest"
+            href="../../news/"
+            >News</a
+          >
         </div>
-        <details class="mobile-menu relative">
+
+        <a
+          class="hidden shrink-0 rounded-full bg-forest px-5 py-2.5 text-sm font-bold text-white transition hover:bg-deep lg:inline-flex"
+          href="../contact/"
+          >Work with us ↗</a
+        >
+
+        <details class="relative lg:hidden">
           <summary
-            class="cursor-pointer list-none rounded-full border border-forest px-4 py-2 text-sm font-bold text-forest [&::-webkit-details-marker]:hidden"
+            class="flex cursor-pointer list-none items-center gap-2 rounded-full border border-forest px-4 py-2 text-sm font-bold text-forest [&::-webkit-details-marker]:hidden"
           >
             Menu <i class="fa-solid fa-bars" aria-hidden="true"></i>
           </summary>
           <div
-            class="mobile-panel absolute right-0 top-full z-50 mt-2 hidden w-[min(88vw,360px)] border border-black/10 bg-white p-4 shadow-xl group-open:block"
+            class="absolute right-0 top-full z-50 mt-2 max-h-[calc(100vh-90px)] w-[min(88vw,360px)] overflow-y-auto rounded-2xl border border-black/10 bg-white p-4 shadow-xl"
           >
             <a
-              class="block rounded px-3 py-3 text-sm font-semibold hover:bg-[#f1f2e9]"
+              class="block rounded-lg px-3 py-2.5 text-sm font-semibold text-ink hover:bg-[#f1f2e9]"
               href="../../about/"
-              >Tentang</a
+              >About</a
             >
             <details class="border-t border-black/10 py-1">
               <summary
-                class="cursor-pointer list-none px-3 py-3 text-sm font-semibold [&::-webkit-details-marker]:hidden"
+                class="flex cursor-pointer list-none items-center justify-between px-3 py-2.5 text-sm font-semibold text-ink [&::-webkit-details-marker]:hidden"
               >
-                Fasilitas
-                <span aria-hidden="true"
-                  ><i class="fa-solid fa-chevron-down" aria-hidden="true"></i
-                ></span>
+                Facilities <i class="fa-solid fa-chevron-down text-xs" aria-hidden="true"></i>
               </summary>
               <div class="pl-3">
                 <a
-                  class="block px-3 py-2 text-sm font-semibold"
+                  class="block px-3 py-2 text-sm text-muted hover:text-forest"
                   href="../../facilities/overview/"
-                  >Ikhtisar fasilitas</a
-                ><a
-                  class="block px-3 py-2 text-sm text-muted"
+                  >Facility overview</a
+                >
+                <a
+                  class="block px-3 py-2 text-sm text-muted hover:text-forest"
                   href="../../facilities/gallery/"
-                  >Galeri</a
+                  >Gallery</a
                 >
               </div>
             </details>
             <details class="border-t border-black/10 py-1">
               <summary
-                class="cursor-pointer list-none px-3 py-3 text-sm font-semibold [&::-webkit-details-marker]:hidden"
+                class="flex cursor-pointer list-none items-center justify-between px-3 py-2.5 text-sm font-semibold text-ink [&::-webkit-details-marker]:hidden"
               >
-                Produk
-                <span aria-hidden="true"
-                  ><i class="fa-solid fa-chevron-down" aria-hidden="true"></i
-                ></span>
+                Products <i class="fa-solid fa-chevron-down text-xs" aria-hidden="true"></i>
               </summary>
               <div class="pl-3">
                 <a
-                  class="block px-3 py-2 text-sm font-semibold"
+                  class="block px-3 py-2 text-sm text-muted hover:text-forest"
                   href="../../products/catalogue/"
-                  >Katalog produk</a
-                ><a
-                  class="block px-3 py-2 text-sm text-muted"
+                  >Product catalogue</a
+                >
+                <a
+                  class="block px-3 py-2 text-sm text-muted hover:text-forest"
                   href="../../products/milk-knowledge/"
-                  >Pengetahuan susu</a
+                  >Milk guide</a
+                >
+                <a
+                  class="block px-3 py-2 text-sm text-muted hover:text-forest"
+                  href="../../products/event-orders/"
+                  >Event orders</a
                 >
               </div>
             </details>
-            <details class="border-t border-black/10 py-1">
+            <details class="border-t border-black/10 py-1" open>
               <summary
-                class="cursor-pointer list-none px-3 py-3 text-sm font-semibold [&::-webkit-details-marker]:hidden"
+                class="flex cursor-pointer list-none items-center justify-between px-3 py-2.5 text-sm font-semibold text-forest [&::-webkit-details-marker]:hidden"
               >
-                Kolaborasi
-                <span aria-hidden="true"
-                  ><i class="fa-solid fa-chevron-down" aria-hidden="true"></i
-                ></span>
+                Services <i class="fa-solid fa-chevron-down text-xs" aria-hidden="true"></i>
               </summary>
               <div class="pl-3">
                 <a
-                  class="block px-3 py-2 text-sm font-semibold"
+                  class="block px-3 py-2 text-sm text-muted hover:text-forest"
                   href="../../research-development/"
-                  >Layanan R&D</a
-                ><a
-                  class="block px-3 py-2 text-sm text-muted"
-                  href="../../research-development/#project-inquiry"
-                  >Ajukan proyek</a
+                  >R&amp;D services</a
                 >
-              </div>
-            </details>
-            <details class="border-t border-black/10 py-1">
-              <summary
-                class="cursor-pointer list-none px-3 py-3 text-sm font-semibold [&::-webkit-details-marker]:hidden"
-              >
-                Kunjungan & kontak
-                <span aria-hidden="true"
-                  ><i class="fa-solid fa-chevron-down" aria-hidden="true"></i
-                ></span>
-              </summary>
-              <div class="pl-3">
                 <a
-                  class="block px-3 py-2 text-sm font-semibold"
-                  href="../../get-involved/facility-visit/"
-                  >Kunjungan fasilitas</a
-                ><a
-                  class="block px-3 py-2 text-sm text-muted"
-                  href="../../get-involved/contact/"
-                  >Kontak</a
+                  class="block px-3 py-2 text-sm text-muted hover:text-forest"
+                  href="../../research-development/#project-inquiry"
+                  >Project inquiry</a
+                >
+                <a
+                  class="block px-3 py-2 text-sm font-semibold text-forest"
+                  href="./"
+                  aria-current="page"
+                  >Facility visit</a
+                >
+                <a class="block px-3 py-2 text-sm text-muted hover:text-forest" href="../contact/"
+                  >Contact</a
                 >
               </div>
             </details>
             <a
+              class="block border-t border-black/10 px-3 py-2.5 text-sm font-semibold text-ink hover:bg-[#f1f2e9]"
+              href="../../news/"
+              >News</a
+            >
+            <a
               class="mt-3 block rounded-full bg-forest px-4 py-3 text-center text-sm font-bold text-white"
-              href="../../get-involved/contact/"
-              >Jadi Mitra ↗</a
+              href="../contact/"
+              >Work with us ↗</a
             >
           </div>
         </details>
-        <a
-          class="desktop-cta shrink-0 rounded-full bg-forest px-4 py-2.5 text-sm font-bold text-white hover:bg-deep"
-          href="../../get-involved/contact/"
-          >Jadi Mitra ↗</a
-        >
       </nav>
     </header>
+
     <main>
-      <section class="relative bg-deep text-white">
+      <section class="relative overflow-hidden bg-deep text-white">
         <img
           class="absolute inset-0 h-full w-full object-cover opacity-35"
           src="../../assets/images/practical-learning.jpeg"
-          alt=""
+          alt="Students learning at TEFA UHT facility"
         />
         <div class="relative mx-auto max-w-7xl px-6 py-24 md:py-32">
-          <p class="text-xs font-bold uppercase tracking-[.2em] text-lime">
-            Kunjungan fasilitas
-          </p>
-          <h1
-            class="mt-5 max-w-4xl text-5xl font-extrabold leading-tight md:text-7xl"
-          >
-            Belajar dari proses
-            <span class="font-normal italic text-lime">langsung.</span>
+          <p class="text-xs font-bold uppercase tracking-[.2em] text-lime">Facility visit</p>
+          <h1 class="mt-5 max-w-4xl text-5xl font-extrabold leading-tight md:text-7xl">
+            Learn from the process
+            <span class="font-normal italic text-lime">in person.</span>
           </h1>
           <p class="mt-6 max-w-2xl text-lg leading-8 text-white/80">
-            Ajukan kunjungan ke Teaching Factory UHT untuk mengenal lingkungan
-            pembelajaran dan fasilitas pengolahan. Kunjungan perlu dijadwalkan
-            dan dikonfirmasi terlebih dahulu.
+            Request a visit to Teaching Factory UHT to see our learning environment and processing
+            equipment. Visits must be scheduled and confirmed in advance.
           </p>
         </div>
       </section>
-      <section
-        class="mx-auto grid max-w-7xl gap-12 px-6 py-20 md:grid-cols-[.8fr_1.2fr]"
-      >
+
+      <section class="mx-auto grid max-w-7xl gap-12 px-6 py-20 md:grid-cols-[.8fr_1.2fr]">
         <div>
-          <p class="text-xs font-bold uppercase tracking-[.2em] text-forest">
-            Rencanakan kunjungan
-          </p>
-          <h2 class="mt-4 text-4xl font-extrabold">
-            Ceritakan kebutuhan grupmu.
-          </h2>
+          <p class="text-xs font-bold uppercase tracking-[.2em] text-forest">Plan your visit</p>
+          <h2 class="mt-4 text-4xl font-extrabold">Tell us about your group.</h2>
           <div class="mt-8 space-y-6">
             <div class="border-t border-black/10 pt-5">
-              <p
-                class="text-xs font-bold uppercase tracking-widest text-forest"
-              >
-                Lokasi
-              </p>
+              <p class="text-xs font-bold uppercase tracking-widest text-forest">Location</p>
               <p class="mt-2 leading-7 text-muted">
-                Politeknik Negeri Jember<br />Jl. Mastrip, Jember, Jawa Timur
+                Jember State Polytechnic<br />
+                Jl. Mastrip, Jember, East Java
               </p>
             </div>
             <div class="border-t border-black/10 pt-5">
-              <p
-                class="text-xs font-bold uppercase tracking-widest text-forest"
-              >
-                Jam operasional
-              </p>
+              <p class="text-xs font-bold uppercase tracking-widest text-forest">Opening hours</p>
               <p class="mt-2 leading-7 text-muted">
-                Senin–Jumat<br />08.00–16.00 WIB
+                Monday–Friday<br />
+                08:00–16:00 WIB
               </p>
             </div>
             <div class="border-t border-black/10 pt-5">
-              <p
-                class="text-xs font-bold uppercase tracking-widest text-forest"
-              >
-                Saat mengajukan
-              </p>
+              <p class="text-xs font-bold uppercase tracking-widest text-forest">When applying</p>
               <p class="mt-2 leading-7 text-muted">
-                Sertakan institusi, jumlah peserta, tujuan kunjungan, dan
-                beberapa pilihan tanggal.
+                Include your school or organization, number of visitors, visit goal, and preferred
+                dates.
               </p>
             </div>
           </div>
         </div>
+
         <form
-          class="space-y-5 bg-white p-6 shadow-sm ring-1 ring-black/5 md:p-8"
+          class="space-y-5 rounded-2xl bg-white p-6 shadow-sm ring-1 ring-black/5 md:p-8"
           action="https://formsubmit.co/haikalidris199@gmail.com"
           method="POST"
         >
-          <h2 class="text-2xl font-bold">Permintaan kunjungan</h2>
-          <input
-            type="hidden"
-            name="_subject"
-            value="New TEFA UHT facility visit request"
-          /><input type="hidden" name="topic" value="Facility visit" /><label
-            class="block text-sm font-semibold"
-            >Nama lengkap<input
-              class="mt-2 w-full border border-black/20 bg-paper px-4 py-3 font-normal"
+          <h2 class="text-2xl font-bold">Visit request</h2>
+          <input type="hidden" name="_subject" value="New TEFA UHT facility visit request" />
+          <input type="hidden" name="topic" value="Facility visit" />
+          <label class="block text-sm font-semibold">
+            Full name
+            <input
+              class="mt-2 w-full rounded-lg border border-black/20 bg-paper px-4 py-3 font-normal outline-forest"
               name="full_name"
               autocomplete="name"
-              required /></label
-          ><label class="block text-sm font-semibold"
-            >Institusi / organisasi<input
-              class="mt-2 w-full border border-black/20 bg-paper px-4 py-3 font-normal"
+              required
+            />
+          </label>
+          <label class="block text-sm font-semibold">
+            Institution / organization
+            <input
+              class="mt-2 w-full rounded-lg border border-black/20 bg-paper px-4 py-3 font-normal outline-forest"
               name="organization"
               autocomplete="organization"
               required
-          /></label>
+            />
+          </label>
           <div class="grid gap-5 sm:grid-cols-2">
-            <label class="block text-sm font-semibold"
-              >Email<input
-                class="mt-2 w-full border border-black/20 bg-paper px-4 py-3 font-normal"
+            <label class="block text-sm font-semibold">
+              Email
+              <input
+                class="mt-2 w-full rounded-lg border border-black/20 bg-paper px-4 py-3 font-normal outline-forest"
                 type="email"
                 name="email"
                 autocomplete="email"
-                required /></label
-            ><label class="block text-sm font-semibold"
-              >Nomor WhatsApp<input
-                class="mt-2 w-full border border-black/20 bg-paper px-4 py-3 font-normal"
+                required
+              />
+            </label>
+            <label class="block text-sm font-semibold">
+              WhatsApp number
+              <input
+                class="mt-2 w-full rounded-lg border border-black/20 bg-paper px-4 py-3 font-normal outline-forest"
                 type="tel"
                 name="whatsapp"
                 inputmode="numeric"
@@ -390,52 +375,60 @@
                 minlength="11"
                 maxlength="13"
                 placeholder="081234567890"
-                title="Masukkan 11–13 digit, diawali 08."
+                title="Enter 11 to 13 digits, starting with 08."
                 required
-            /></label>
+              />
+            </label>
           </div>
           <div class="grid gap-5 sm:grid-cols-2">
-            <label class="block text-sm font-semibold"
-              >Perkiraan jumlah peserta<input
-                class="mt-2 w-full border border-black/20 bg-paper px-4 py-3 font-normal"
+            <label class="block text-sm font-semibold">
+              Estimated number of visitors
+              <input
+                class="mt-2 w-full rounded-lg border border-black/20 bg-paper px-4 py-3 font-normal outline-forest"
                 type="number"
                 name="visitor_count"
                 min="1"
-                required /></label
-            ><label class="block text-sm font-semibold"
-              >Tanggal pilihan<input
-                class="mt-2 w-full border border-black/20 bg-paper px-4 py-3 font-normal"
+                required
+              />
+            </label>
+            <label class="block text-sm font-semibold">
+              Preferred date
+              <input
+                class="mt-2 w-full rounded-lg border border-black/20 bg-paper px-4 py-3 font-normal outline-forest"
                 type="date"
                 name="preferred_date"
                 required
-            /></label>
+              />
+            </label>
           </div>
-          <label class="block text-sm font-semibold"
-            >Tujuan kunjungan<textarea
-              class="mt-2 w-full border border-black/20 bg-paper px-4 py-3 font-normal"
+          <label class="block text-sm font-semibold">
+            Purpose of visit
+            <textarea
+              class="mt-2 w-full rounded-lg border border-black/20 bg-paper px-4 py-3 font-normal outline-forest"
               name="message"
               rows="4"
               required
-            ></textarea></label
-          ><button
-            class="rounded-full bg-forest px-6 py-3 text-sm font-bold text-white"
+            ></textarea>
+          </label>
+          <button
+            class="rounded-full bg-forest px-6 py-3 text-sm font-bold text-white transition hover:bg-deep"
             type="submit"
           >
-            Kirim permintaan ↗
+            Send request ↗
           </button>
           <p class="text-xs leading-5 text-muted">
-            Permintaan akan ditinjau. Tanggal kunjungan berlaku setelah
-            dikonfirmasi oleh tim.
+            Requests will be reviewed. Your visit date is valid once confirmed by our team.
           </p>
         </form>
       </section>
+
       <section class="bg-[#f1f2e9] py-16">
         <div class="mx-auto max-w-7xl px-6">
-          <h2 class="text-3xl font-extrabold">Lokasi kampus</h2>
+          <h2 class="text-3xl font-extrabold">Campus location</h2>
           <iframe
-            class="mt-7 h-[420px] w-full border-0"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d200634.54734583898!2d113.73284722535799!3d-8.12738932009882!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd695b617d8f623%3A0xf6c4437632474338!2sPoliteknik%20Negeri%20Jember!5e0!3m2!1sid!2sid!4v1796196574231!5m2!1sid!2sid"
-            title="Peta Politeknik Negeri Jember"
+            class="mt-7 h-[420px] w-full rounded-2xl border-0"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d200634.54734583898!2d113.73284722535799!3d-8.12738932009882!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd695b617d8f623%3A0xf6c4437632474338!2sPoliteknik%20Negeri%20Jember!5e0!3m2!1sen!2sid!4v1796196574231!5m2!1sen!2sid"
+            title="Jember State Polytechnic Map"
             loading="lazy"
             referrerpolicy="strict-origin-when-cross-origin"
             allowfullscreen
@@ -443,31 +436,49 @@
         </div>
       </section>
     </main>
-    <footer class="bg-white">
-      <div
-        class="mx-auto flex max-w-7xl flex-col gap-8 px-6 py-10 md:flex-row md:justify-between"
-      >
-        <div>
-          <a class="text-xl font-extrabold text-forest" href="../../"
-            >TEFA UHT.</a
-          >
-          <p class="mt-3 text-sm leading-7 text-muted">
-            Politeknik Negeri Jember · Jl. Mastrip, Jember<br /><a
-              href="mailto:tefa.uht@polije.ac.id"
-              >tefa.uht@polije.ac.id</a
+
+    <footer class="border-t border-line bg-white">
+      <div class="mx-auto max-w-7xl px-6 py-12">
+        <div class="flex flex-col justify-between gap-10 md:flex-row">
+          <div>
+            <a class="text-xl font-extrabold tracking-tight text-forest" href="../../"
+              >TEFA UHT<span class="text-gold">.</span></a
             >
-          </p>
+            <p class="mt-3 max-w-sm text-sm leading-7 text-muted">
+              Teaching Factory UHT<br />
+              Jember State Polytechnic<br />
+              Jl. Mastrip, Jember 68101, East Java<br />
+              <a class="font-medium text-forest hover:underline" href="mailto:tefa.uht@polije.ac.id"
+                >tefa.uht@polije.ac.id</a
+              >
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-8 text-sm text-muted sm:grid-cols-3">
+            <div class="flex flex-col gap-2.5">
+              <strong class="text-ink">Explore</strong>
+              <a class="hover:text-forest" href="../../about/">About TEFA UHT</a>
+              <a class="hover:text-forest" href="../../facilities/overview/">Facilities</a>
+              <a class="hover:text-forest" href="../../facilities/gallery/">Gallery</a>
+              <a class="hover:text-forest" href="../../news/">News</a>
+            </div>
+            <div class="flex flex-col gap-2.5">
+              <strong class="text-ink">Products &amp; Services</strong>
+              <a class="hover:text-forest" href="../../products/catalogue/">Product catalogue</a>
+              <a class="hover:text-forest" href="../../products/milk-knowledge/">Milk guide</a>
+              <a class="hover:text-forest" href="../../products/event-orders/">Event orders</a>
+              <a class="hover:text-forest" href="../../research-development/">R&amp;D services</a>
+            </div>
+            <div class="flex flex-col gap-2.5">
+              <strong class="text-ink">Connect</strong>
+              <a class="hover:text-forest" href="./">Facility visit</a>
+              <a class="hover:text-forest" href="../contact/">Contact</a>
+              <a class="hover:text-forest" href="../contact/">Work with us</a>
+            </div>
+          </div>
         </div>
-        <div class="flex flex-wrap gap-7 text-sm text-muted">
-          <a href="../../about/">Tentang</a
-          ><a href="../../facilities/overview/">Fasilitas</a
-          ><a href="../../products/catalogue/">Produk</a
-          ><a href="../../research-development/">Layanan R&amp;D</a
-          ><a href="../contact/">Kontak</a>
+        <div class="mt-10 border-t border-line pt-6 text-xs text-muted">
+          © 2026 TEFA UHT · Jember State Polytechnic
         </div>
-      </div>
-      <div class="border-t border-black/10 py-5 text-center text-xs text-muted">
-        © 2026 TEFA UHT · Politeknik Negeri Jember
       </div>
     </footer>
   </body>
