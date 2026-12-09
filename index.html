@@ -10,6 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
     <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/partners.js" defer></script>
     <script>
       window.tailwind = window.tailwind || {}; window.tailwind.config = {
         theme: {
@@ -75,6 +76,7 @@
             </div>
           </div>
 
+          <a class="rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] hover:text-forest" href="#mitra">Partners</a>
           <a class="rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] hover:text-forest" href="news/">News</a>
         </div>
 
@@ -116,6 +118,7 @@
                 <a class="block rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest" href="get-involved/contact/">Contact</a>
               </div>
             </details>
+            <a class="block rounded-lg px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9]" href="#mitra">Partners</a>
             <a class="block rounded-lg px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9]" href="news/">News</a>
             <a class="mt-3 block rounded-full bg-forest px-4 py-2.5 text-center text-sm font-bold text-white" href="get-involved/contact/">Work with us ↗</a>
           </div>
@@ -510,6 +513,36 @@
             <span class="mt-1 block text-sm text-white/80">UHT process and clean filling</span>
           </div>
         </div>
+      </section>
+
+      <section id="mitra" class="overflow-hidden border-y border-black/10 bg-white py-16 md:py-20" aria-labelledby="partners-heading">
+        <div class="mx-auto max-w-7xl px-6">
+          <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-[0.18em] text-forest">
+                Industry &amp; academic collaboration
+              </p>
+              <h2 id="partners-heading" class="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">
+                TEFA UHT Partners
+              </h2>
+            </div>
+            <p class="max-w-xl text-sm leading-6 text-muted">
+              Together with industry and academic partners, we develop products, technology, and
+              hands-on learning.
+            </p>
+          </div>
+        </div>
+
+        <div
+          id="partner-marquee"
+          class="relative mt-9 overflow-hidden py-3 [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)] [-webkit-mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]"
+          aria-label="TEFA UHT partner list"
+        >
+          <div id="partner-track" class="flex w-max items-center gap-8 px-4 will-change-transform sm:gap-12" role="list"></div>
+        </div>
+        <p class="mx-auto mt-5 max-w-7xl px-6 text-xs text-muted">
+          Hover or focus on a logo to pause.
+        </p>
       </section>
 
       <section class="py-16 md:py-24">
