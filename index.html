@@ -123,7 +123,7 @@
       </nav>
     </header>
     <main>
-      <section class="relative flex min-h-[calc(100svh-6rem)] items-end overflow-hidden bg-deep text-white">
+      <section class="relative flex min-h-screen items-end overflow-hidden bg-deep text-white">
         <img
           src="assets/images/hero.jpg"
           alt="TEFA UHT liquid food processing line"
@@ -212,7 +212,7 @@
         </div>
       </section>
 
-      <section class="border-y border-black/10 bg-white py-16 md:py-24">
+      <section class="border-y border-black/10 bg-white py-16 md:py-24 overflow-hidden">
         <div class="mx-auto max-w-7xl px-6">
           <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
@@ -230,72 +230,266 @@
             >
           </div>
 
-          <div class="mt-10 grid gap-6 md:grid-cols-3">
-            <a
-              class="group overflow-hidden rounded-2xl border border-black/10 bg-paper transition hover:-translate-y-1 hover:shadow-lg"
-              href="facilities/overview/"
-            >
-              <div class="aspect-[16/10] w-full overflow-hidden bg-[#f3f0e8]">
-                <img
-                  src="assets/images/mesin.jpg"
-                  alt="Food processing machine at TEFA UHT"
-                  loading="lazy"
-                  class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
-                />
-              </div>
-              <div class="p-6">
-                <span class="text-xs font-bold uppercase tracking-widest text-forest">01 · Learning</span>
-                <h3 class="mt-2 text-xl font-bold">Learn by doing</h3>
-                <p class="mt-2 text-sm leading-6 text-muted">
-                  Learn process steps, temperature settings, and safe work habits inside a working factory.
-                </p>
-              </div>
-            </a>
+          <div class="mt-10 grid items-center lg:grid-cols-12">
+            <div class="aspect-[16/10] w-full overflow-hidden rounded-2xl bg-[#f3f0e8] sm:aspect-[16/9] lg:col-span-5 lg:aspect-auto lg:h-[440px] xl:h-[460px]">
+              <img
+                id="facility-showcase-img"
+                src="assets/images/mesin.jpg"
+                alt="Food processing machine at TEFA UHT"
+                loading="lazy"
+                class="h-full w-full object-cover transition-opacity duration-300 ease-out"
+              />
+            </div>
 
-            <a
-              class="group overflow-hidden rounded-2xl border border-black/10 bg-paper transition hover:-translate-y-1 hover:shadow-lg"
-              href="products/catalogue/"
-            >
-              <div class="aspect-[16/10] w-full overflow-hidden bg-[#f3f0e8]">
-                <img
-                  src="assets/images/packing-botol.jpg"
-                  alt="Bottle filling and packing line"
-                  loading="lazy"
-                  class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
-                />
+            <div class="relative z-10 mt-6 lg:col-span-7 lg:mt-0 lg:-ml-16 xl:-ml-24">
+              <div class="overflow-hidden py-2">
+                <div
+                  id="facility-track"
+                  class="flex gap-4 sm:gap-5 will-change-transform"
+                ></div>
               </div>
-              <div class="p-6">
-                <span class="text-xs font-bold uppercase tracking-widest text-forest">02 · Campus products</span>
-                <h3 class="mt-2 text-xl font-bold">Products for our campus</h3>
-                <p class="mt-2 text-sm leading-6 text-muted">
-                  Produce liquid food and milk drinks for campus events and daily campus needs.
-                </p>
-              </div>
-            </a>
 
-            <a
-              class="group overflow-hidden rounded-2xl border border-black/10 bg-paper transition hover:-translate-y-1 hover:shadow-lg"
-              href="research-development/"
-            >
-              <div class="aspect-[16/10] w-full overflow-hidden bg-[#f3f0e8]">
-                <img
-                  src="assets/images/rnd.jpeg"
-                  alt="Research and development testing in the lab"
-                  loading="lazy"
-                  class="h-full w-full object-cover transition duration-300 group-hover:scale-105"
-                />
+              <div class="mt-4 flex items-center justify-between gap-4">
+                <div id="facility-dots" class="flex items-center gap-2 lg:pl-20 xl:pl-28" aria-label="Slide indicators"></div>
+                <div class="flex gap-2.5">
+                  <button
+                    id="facility-prev"
+                    type="button"
+                    aria-label="Previous facility card"
+                    class="flex h-10 w-10 items-center justify-center rounded-lg border border-black/15 bg-white text-sm font-bold text-ink transition hover:border-forest hover:text-forest active:scale-95"
+                  >
+                    ←
+                  </button>
+                  <button
+                    id="facility-next"
+                    type="button"
+                    aria-label="Next facility card"
+                    class="flex h-10 w-10 items-center justify-center rounded-lg border border-black/15 bg-white text-sm font-bold text-ink transition hover:border-forest hover:text-forest active:scale-95"
+                  >
+                    →
+                  </button>
+                </div>
               </div>
-              <div class="p-6">
-                <span class="text-xs font-bold uppercase tracking-widest text-forest">03 · Partner work</span>
-                <h3 class="mt-2 text-xl font-bold">Test ideas on a small scale</h3>
-                <p class="mt-2 text-sm leading-6 text-muted">
-                  Work with our team to test recipes and heat treatment before full production.
-                </p>
-              </div>
-            </a>
+            </div>
           </div>
         </div>
       </section>
+      <script>
+        (() => {
+          const FACILITY_SLIDES = [
+            {
+              title: "Learn by doing",
+              desc: "Learn process steps, temperature settings, and safe work habits inside a working factory.",
+              href: "facilities/overview/",
+              img: "assets/images/mesin.jpg",
+              alt: "Food processing machine at TEFA UHT",
+            },
+            {
+              title: "Products for our campus",
+              desc: "Produce liquid food and milk drinks for campus events and daily campus needs.",
+              href: "products/catalogue/",
+              img: "assets/images/packing-botol.jpg",
+              alt: "Bottle filling and packing line",
+            },
+            {
+              title: "Test ideas on a small scale",
+              desc: "Work with our team to test recipes and heat treatment before full production.",
+              href: "research-development/",
+              img: "assets/images/rnd.jpeg",
+              alt: "Research and development testing in the lab",
+            },
+            {
+              title: "Control & facility gallery",
+              desc: "See our PLC control panels, processing tanks, and filling line inside the gallery.",
+              href: "facilities/gallery/",
+              img: "assets/images/PLC.webp",
+              alt: "Central PLC control panel at TEFA UHT",
+            },
+          ];
+
+          const track = document.getElementById("facility-track");
+          const dotsWrap = document.getElementById("facility-dots");
+          const img = document.getElementById("facility-showcase-img");
+          const prev = document.getElementById("facility-prev");
+          const next = document.getElementById("facility-next");
+          if (!track || !dotsWrap) return;
+
+          let activeIndex = 0;
+          let isAnimating = false;
+          const SLIDE_MS = 420;
+          const EASING = "cubic-bezier(0.22, 1, 0.36, 1)";
+
+          function createCard(item, index) {
+            const a = document.createElement("a");
+            a.href = item.href;
+            a.dataset.index = String(index);
+            a.className =
+              "facility-card flex min-h-[260px] w-[82vw] max-w-[300px] shrink-0 flex-col justify-between rounded-xl border border-black/10 bg-white p-6 text-ink shadow-md transition-colors duration-300 sm:min-h-[290px] sm:w-[280px] sm:p-7 lg:w-[270px] xl:w-[290px]";
+            a.innerHTML = `
+              <div>
+                <h3 class="text-xl font-bold leading-snug">${item.title}</h3>
+                <div class="facility-bar mt-3 h-[3px] w-8 bg-forest transition-colors duration-300"></div>
+                <p class="facility-desc mt-4 text-sm leading-6 text-muted transition-colors duration-300 sm:mt-5">${item.desc}</p>
+              </div>
+              <div class="mt-6 flex justify-end text-lg font-bold" aria-hidden="true">↗</div>
+            `;
+            return a;
+          }
+
+          function renderInitial() {
+            track.innerHTML = "";
+            FACILITY_SLIDES.forEach((item, i) => track.appendChild(createCard(item, i)));
+
+            dotsWrap.innerHTML = FACILITY_SLIDES.map(
+              (_, i) =>
+                `<button type="button" data-facility-dot="${i}" aria-label="Slide ${i + 1}" class="h-2 rounded-full transition-all duration-300 ${i === 0 ? "w-6 bg-forest" : "w-2 bg-black/20 hover:bg-forest/50"}"></button>`,
+            ).join("");
+
+            styleCards(0);
+          }
+
+          function styleCards(targetIndex) {
+            Array.from(track.children).forEach((card) => {
+              const isActive = Number(card.dataset.index) === targetIndex;
+              const bar = card.querySelector(".facility-bar");
+              const desc = card.querySelector(".facility-desc");
+
+              card.classList.toggle("bg-forest", isActive);
+              card.classList.toggle("text-white", isActive);
+              card.classList.toggle("shadow-xl", isActive);
+              card.classList.toggle("border-transparent", isActive);
+
+              card.classList.toggle("bg-white", !isActive);
+              card.classList.toggle("text-ink", !isActive);
+              card.classList.toggle("border-black/10", !isActive);
+              card.classList.toggle("shadow-md", !isActive);
+
+              if (bar) {
+                bar.classList.toggle("bg-white", isActive);
+                bar.classList.toggle("bg-forest", !isActive);
+              }
+              if (desc) {
+                desc.classList.toggle("text-white/85", isActive);
+                desc.classList.toggle("text-muted", !isActive);
+              }
+            });
+
+            Array.from(dotsWrap.children).forEach((dot, i) => {
+              const isActive = i === targetIndex;
+              dot.classList.toggle("w-6", isActive);
+              dot.classList.toggle("bg-forest", isActive);
+              dot.classList.toggle("w-2", !isActive);
+              dot.classList.toggle("bg-black/20", !isActive);
+            });
+
+            const activeItem = FACILITY_SLIDES[targetIndex];
+            if (img && activeItem && img.getAttribute("src") !== activeItem.img) {
+              img.classList.add("opacity-40");
+              setTimeout(() => {
+                img.src = activeItem.img;
+                img.alt = activeItem.alt;
+                img.classList.remove("opacity-40");
+              }, 150);
+            }
+          }
+
+          function getStepWidth() {
+            const first = track.firstElementChild;
+            if (!first) return 300;
+            const gap = parseFloat(getComputedStyle(track).gap) || 20;
+            return first.getBoundingClientRect().width + gap;
+          }
+
+          function slideNext() {
+            if (isAnimating) return;
+            isAnimating = true;
+            const step = getStepWidth();
+            activeIndex = (activeIndex + 1) % FACILITY_SLIDES.length;
+            styleCards(activeIndex);
+
+            track.style.transition = `transform ${SLIDE_MS}ms ${EASING}`;
+            track.style.transform = `translate3d(-${step}px, 0, 0)`;
+
+            setTimeout(() => {
+              track.style.transition = "none";
+              track.appendChild(track.firstElementChild);
+              track.style.transform = "translate3d(0, 0, 0)";
+              isAnimating = false;
+            }, SLIDE_MS + 20);
+          }
+
+          function slidePrev() {
+            if (isAnimating) return;
+            isAnimating = true;
+            const step = getStepWidth();
+            activeIndex = (activeIndex - 1 + FACILITY_SLIDES.length) % FACILITY_SLIDES.length;
+
+            track.style.transition = "none";
+            track.prepend(track.lastElementChild);
+            track.style.transform = `translate3d(-${step}px, 0, 0)`;
+            void track.offsetWidth;
+
+            styleCards(activeIndex);
+            track.style.transition = `transform ${SLIDE_MS}ms ${EASING}`;
+            track.style.transform = "translate3d(0, 0, 0)";
+
+            setTimeout(() => {
+              track.style.transition = "none";
+              isAnimating = false;
+            }, SLIDE_MS + 20);
+          }
+
+          function goTo(targetIndex) {
+            if (isAnimating || targetIndex === activeIndex) return;
+            const diff = (targetIndex - activeIndex + FACILITY_SLIDES.length) % FACILITY_SLIDES.length;
+            if (diff === 1) {
+              slideNext();
+              return;
+            }
+            if (diff === FACILITY_SLIDES.length - 1) {
+              slidePrev();
+              return;
+            }
+            isAnimating = true;
+            const step = getStepWidth() * diff;
+            activeIndex = targetIndex;
+            styleCards(activeIndex);
+            track.style.transition = `transform ${SLIDE_MS}ms ${EASING}`;
+            track.style.transform = `translate3d(-${step}px, 0, 0)`;
+
+            setTimeout(() => {
+              track.style.transition = "none";
+              for (let i = 0; i < diff; i++) {
+                track.appendChild(track.firstElementChild);
+              }
+              track.style.transform = "translate3d(0, 0, 0)";
+              isAnimating = false;
+            }, SLIDE_MS + 20);
+          }
+
+          renderInitial();
+
+          prev?.addEventListener("click", slidePrev);
+          next?.addEventListener("click", slideNext);
+          dotsWrap.addEventListener("click", (e) => {
+            const btn = e.target.closest("[data-facility-dot]");
+            if (btn) goTo(Number(btn.dataset.facilityDot));
+          });
+
+          // Touch swipe support on mobile
+          let touchStartX = 0;
+          track.addEventListener("touchstart", (e) => {
+            touchStartX = e.changedTouches[0].clientX;
+          }, { passive: true });
+          track.addEventListener("touchend", (e) => {
+            const dx = e.changedTouches[0].clientX - touchStartX;
+            if (Math.abs(dx) > 40) {
+              if (dx < 0) slideNext();
+              else slidePrev();
+            }
+          }, { passive: true });
+        })();
+      </script>
 
       <section class="bg-deep py-14 text-white">
         <div class="mx-auto grid max-w-7xl gap-8 px-6 sm:grid-cols-2 lg:grid-cols-4">
