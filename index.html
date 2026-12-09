@@ -14,6 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="src/tailwind.css" />
     <style>
       :root {
         --green: #14583c;
@@ -619,6 +620,33 @@
         }
       }
     </style>
+
+    <style>
+      .mobile-menu {
+        display: none;
+      }
+      .mobile-panel {
+        display: none;
+      }
+      .mobile-menu[open] > .mobile-panel {
+        display: block;
+      }
+      .mobile-panel details > div {
+        display: none;
+      }
+      .mobile-panel details[open] > div {
+        display: block;
+      }
+      @media (max-width: 900px) {
+        .desktop-menu,
+        .desktop-cta {
+          display: none !important;
+        }
+        .mobile-menu {
+          display: block;
+        }
+      }
+    </style>
   </head>
   <body>
     <div class="topline">
@@ -628,144 +656,218 @@
       </div>
     </div>
     <header class="header">
-      <div class="wrap nav">
-        <a class="brand" href="./" aria-label="TEFA UHT beranda"
-          >TEFA UHT<i>.</i></a
+      <nav
+        class="site-nav mx-auto flex w-full max-w-7xl items-center justify-between gap-4 px-6 py-3"
+        aria-label="Navigasi utama"
+      >
+        <a
+          class="shrink-0 text-xl font-extrabold tracking-tight text-forest"
+          href="./"
+          aria-label="TEFA UHT beranda"
+          >TEFA UHT<span class="text-amber-600">.</span></a
         >
-        <nav
-          class="mx-auto flex w-full max-w-7xl flex-wrap items-center justify-between gap-3 px-6 py-4"
-          aria-label="Navigasi utama"
-        >
+        <div class="desktop-menu flex items-center gap-1">
           <a
-            class="shrink-0 text-xl font-extrabold tracking-tight text-forest"
-            href=""
-            aria-label="TEFA UHT beranda"
-            >TEFA UHT<span class="text-amber-600">.</span></a
+            class="block rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9]"
+            href="about/"
+            >Tentang</a
           >
-          <div class="flex flex-wrap items-center gap-1">
-            <details class="group relative">
+          <details class="group relative">
+            <summary
+              class="flex cursor-pointer list-none items-center gap-1 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden"
+            >
+              Fasilitas<span
+                aria-hidden="true"
+                class="text-xs group-open:rotate-180"
+                >⌄</span
+              >
+            </summary>
+            <div
+              class="absolute left-0 top-full z-40 mt-2 hidden min-w-60 border border-black/10 bg-white p-2 shadow-xl group-open:block"
+            >
+              <a
+                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
+                href="facilities/overview/"
+                >Ikhtisar fasilitas</a
+              ><a
+                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
+                href="facilities/gallery/"
+                >Galeri</a
+              >
+            </div>
+          </details>
+          <details class="group relative">
+            <summary
+              class="flex cursor-pointer list-none items-center gap-1 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden"
+            >
+              Produk<span
+                aria-hidden="true"
+                class="text-xs group-open:rotate-180"
+                >⌄</span
+              >
+            </summary>
+            <div
+              class="absolute left-0 top-full z-40 mt-2 hidden min-w-60 border border-black/10 bg-white p-2 shadow-xl group-open:block"
+            >
+              <a
+                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
+                href="products/catalogue/"
+                >Katalog produk</a
+              ><a
+                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
+                href="products/milk-knowledge/"
+                >Pengetahuan susu</a
+              >
+            </div>
+          </details>
+          <details class="group relative">
+            <summary
+              class="flex cursor-pointer list-none items-center gap-1 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden"
+            >
+              Kolaborasi<span
+                aria-hidden="true"
+                class="text-xs group-open:rotate-180"
+                >⌄</span
+              >
+            </summary>
+            <div
+              class="absolute left-0 top-full z-40 mt-2 hidden min-w-60 border border-black/10 bg-white p-2 shadow-xl group-open:block"
+            >
+              <a
+                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
+                href="research-development/"
+                >Layanan R&D</a
+              ><a
+                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
+                href="research-development/#project-inquiry"
+                >Ajukan proyek</a
+              >
+            </div>
+          </details>
+          <details class="group relative">
+            <summary
+              class="flex cursor-pointer list-none items-center gap-1 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden"
+            >
+              Kunjungan & kontak<span
+                aria-hidden="true"
+                class="text-xs group-open:rotate-180"
+                >⌄</span
+              >
+            </summary>
+            <div
+              class="absolute left-0 top-full z-40 mt-2 hidden min-w-60 border border-black/10 bg-white p-2 shadow-xl group-open:block"
+            >
+              <a
+                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
+                href="get-involved/facility-visit/"
+                >Kunjungan fasilitas</a
+              ><a
+                class="block px-3 py-2 text-sm text-muted hover:bg-[#f1f2e9] hover:text-forest"
+                href="get-involved/contact/"
+                >Kontak</a
+              >
+            </div>
+          </details>
+        </div>
+        <details class="mobile-menu relative">
+          <summary
+            class="cursor-pointer list-none rounded-full border border-forest px-4 py-2 text-sm font-bold text-forest [&::-webkit-details-marker]:hidden"
+          >
+            Menu +
+          </summary>
+          <div
+            class="mobile-panel absolute right-0 top-full z-50 mt-2 hidden w-[min(88vw,360px)] border border-black/10 bg-white p-4 shadow-xl group-open:block"
+          >
+            <a
+              class="block rounded px-3 py-3 text-sm font-semibold hover:bg-[#f1f2e9]"
+              href="about/"
+              >Tentang</a
+            >
+            <details class="border-t border-black/10 py-1">
               <summary
-                class="flex cursor-pointer list-none items-center gap-1 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden"
+                class="cursor-pointer list-none px-3 py-3 text-sm font-semibold [&::-webkit-details-marker]:hidden"
               >
-                Tentang<span
-                  aria-hidden="true"
-                  class="text-xs transition-transform group-open:rotate-180"
-                  >⌄</span
-                >
+                Fasilitas <span aria-hidden="true">⌄</span>
               </summary>
-              <div
-                class="absolute left-0 top-full z-30 mt-2 hidden min-w-56 overflow-hidden border border-black/10 bg-white py-1 shadow-xl group-open:block"
-              >
+              <div class="pl-3">
                 <a
-                  class="block px-4 py-2.5 text-sm font-medium text-ink hover:bg-[#f1f2e9] hover:text-forest"
-                  href="about/"
-                  >Tentang</a
-                >
-              </div>
-            </details>
-            <details class="group relative">
-              <summary
-                class="flex cursor-pointer list-none items-center gap-1 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden"
-              >
-                Fasilitas<span
-                  aria-hidden="true"
-                  class="text-xs transition-transform group-open:rotate-180"
-                  >⌄</span
-                >
-              </summary>
-              <div
-                class="absolute left-0 top-full z-30 mt-2 hidden min-w-56 overflow-hidden border border-black/10 bg-white py-1 shadow-xl group-open:block"
-              >
-                <a
-                  class="block px-4 py-2.5 text-sm font-medium text-ink hover:bg-[#f1f2e9] hover:text-forest"
+                  class="block px-3 py-2 text-sm font-semibold"
                   href="facilities/overview/"
-                  >Fasilitas</a
+                  >Ikhtisar fasilitas</a
                 ><a
-                  class="block px-4 py-2.5 text-sm font-medium text-ink hover:bg-[#f1f2e9] hover:text-forest"
+                  class="block px-3 py-2 text-sm text-muted"
                   href="facilities/gallery/"
                   >Galeri</a
                 >
               </div>
             </details>
-            <details class="group relative">
+            <details class="border-t border-black/10 py-1">
               <summary
-                class="flex cursor-pointer list-none items-center gap-1 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden"
+                class="cursor-pointer list-none px-3 py-3 text-sm font-semibold [&::-webkit-details-marker]:hidden"
               >
-                Produk<span
-                  aria-hidden="true"
-                  class="text-xs transition-transform group-open:rotate-180"
-                  >⌄</span
-                >
+                Produk <span aria-hidden="true">⌄</span>
               </summary>
-              <div
-                class="absolute left-0 top-full z-30 mt-2 hidden min-w-56 overflow-hidden border border-black/10 bg-white py-1 shadow-xl group-open:block"
-              >
+              <div class="pl-3">
                 <a
-                  class="block px-4 py-2.5 text-sm font-medium text-ink hover:bg-[#f1f2e9] hover:text-forest"
+                  class="block px-3 py-2 text-sm font-semibold"
                   href="products/catalogue/"
-                  >Produk</a
+                  >Katalog produk</a
                 ><a
-                  class="block px-4 py-2.5 text-sm font-medium text-ink hover:bg-[#f1f2e9] hover:text-forest"
+                  class="block px-3 py-2 text-sm text-muted"
                   href="products/milk-knowledge/"
-                  >Pengetahuan Susu</a
-                ><a
-                  class="block px-4 py-2.5 text-sm font-medium text-ink hover:bg-[#f1f2e9] hover:text-forest"
-                  href="products/event-orders/"
-                  >Pesanan Acara</a
+                  >Pengetahuan susu</a
                 >
               </div>
             </details>
-            <details class="group relative">
+            <details class="border-t border-black/10 py-1">
               <summary
-                class="flex cursor-pointer list-none items-center gap-1 rounded-full px-3 py-2 text-sm font-semibold hover:bg-[#f1f2e9] focus-visible:outline-2 focus-visible:outline-forest [&::-webkit-details-marker]:hidden"
+                class="cursor-pointer list-none px-3 py-3 text-sm font-semibold [&::-webkit-details-marker]:hidden"
               >
-                Kolaborasi<span
-                  aria-hidden="true"
-                  class="text-xs transition-transform group-open:rotate-180"
-                  >⌄</span
-                >
+                Kolaborasi <span aria-hidden="true">⌄</span>
               </summary>
-              <div
-                class="absolute left-0 top-full z-30 mt-2 hidden min-w-56 overflow-hidden border border-black/10 bg-white py-1 shadow-xl group-open:block"
-              >
+              <div class="pl-3">
                 <a
-                  class="block px-4 py-2.5 text-sm font-medium text-ink hover:bg-[#f1f2e9] hover:text-forest"
+                  class="block px-3 py-2 text-sm font-semibold"
                   href="research-development/"
-                  >Kolaborasi</a
+                  >Layanan R&D</a
                 ><a
-                  class="block px-4 py-2.5 text-sm font-medium text-ink hover:bg-[#f1f2e9] hover:text-forest"
+                  class="block px-3 py-2 text-sm text-muted"
                   href="research-development/#project-inquiry"
-                  >Ringkasan Proyek</a
-                ><a
-                  class="block px-4 py-2.5 text-sm font-medium text-ink hover:bg-[#f1f2e9] hover:text-forest"
+                  >Ajukan proyek</a
+                >
+              </div>
+            </details>
+            <details class="border-t border-black/10 py-1">
+              <summary
+                class="cursor-pointer list-none px-3 py-3 text-sm font-semibold [&::-webkit-details-marker]:hidden"
+              >
+                Kunjungan & kontak <span aria-hidden="true">⌄</span>
+              </summary>
+              <div class="pl-3">
+                <a
+                  class="block px-3 py-2 text-sm font-semibold"
                   href="get-involved/facility-visit/"
-                  >Kunjungan Fasilitas</a
+                  >Kunjungan fasilitas</a
                 ><a
-                  class="block px-4 py-2.5 text-sm font-medium text-ink hover:bg-[#f1f2e9] hover:text-forest"
+                  class="block px-3 py-2 text-sm text-muted"
                   href="get-involved/contact/"
                   >Kontak</a
                 >
               </div>
             </details>
+            <a
+              class="mt-3 block rounded-full bg-forest px-4 py-3 text-center text-sm font-bold text-white"
+              href="get-involved/contact/"
+              >Jadi Mitra ↗</a
+            >
           </div>
-          <a
-            class="rounded-full bg-forest px-4 py-2.5 text-sm font-bold text-white hover:bg-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
-            href="get-involved/contact/"
-            >Jadi Mitra ↗</a
-          >
-        </nav>
-        <a class="pill header-cta" href="get-involved/contact/"
-          >Jadi Mitra <span>↗</span></a
-        ><button
-          class="menu-toggle"
-          type="button"
-          aria-label="Buka navigasi"
-          aria-expanded="false"
-          aria-controls="main-nav"
+        </details>
+        <a
+          class="desktop-cta shrink-0 rounded-full bg-forest px-4 py-2.5 text-sm font-bold text-white hover:bg-deep"
+          href="get-involved/contact/"
+          >Jadi Mitra ↗</a
         >
-          ☰
-        </button>
-      </div>
+      </nav>
     </header>
     <main>
       <section class="hero">
