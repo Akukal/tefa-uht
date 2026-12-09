@@ -1,311 +1,982 @@
 <!doctype html>
-<html lang="en">
-
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description"
-        content="TEFA UHT is a Teaching Factory at Politeknik Negeri Jember for learning, campus production, and industrial R&D.">
-    <title>TEFA UHT — Teaching Factory · Politeknik Negeri Jember</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Teaching Factory UHT Politeknik Negeri Jember — ruang belajar, produksi, dan kolaborasi inovasi pangan cair."
+    />
+    <title>TEFA UHT — Dari Laboratorium ke Lini Produksi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="src/home.css">
-</head>
-
-<body>
-
-    <div class="topbar">
-        <div class="wrap topbar-inner">
-            <span class="topbar-tag"><span class="dot"></span> Teaching Factory · Politeknik Negeri Jember</span>
-            <a href="get-involved/contact/">Contact →</a>
-        </div>
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --green: #14583c;
+        --deep: #103c2b;
+        --lime: #c9e66b;
+        --ink: #17251e;
+        --muted: #66736b;
+        --paper: #fbfaf6;
+        --line: #e3e8e2;
+        --wrap: 1200px;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      img {
+        display: block;
+        width: 100%;
+        object-fit: cover;
+      }
+      button {
+        font: inherit;
+      }
+      .wrap {
+        width: min(var(--wrap), calc(100% - 48px));
+        margin: auto;
+      }
+      .topline {
+        font-size: 11px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        background: var(--deep);
+        color: #fff;
+        padding: 10px 0;
+      }
+      .topline .wrap {
+        display: flex;
+        justify-content: space-between;
+      }
+      .header {
+        height: 82px;
+        background: #fff;
+        display: flex;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        border-bottom: 1px solid var(--line);
+      }
+      .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .brand {
+        font-weight: 800;
+        font-size: 22px;
+        letter-spacing: -1px;
+        color: var(--green);
+      }
+      .brand i {
+        font-style: normal;
+        color: #d58e41;
+      }
+      .links {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        font-size: 13px;
+        font-weight: 600;
+      }
+      .links a:hover {
+        color: var(--green);
+      }
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        padding: 13px 20px;
+        border: 1px solid var(--green);
+        border-radius: 40px;
+        color: var(--green);
+        font-size: 13px;
+        font-weight: 700;
+        transition: 0.2s;
+      }
+      .pill:hover {
+        background: var(--green);
+        color: white;
+      }
+      .pill.fill {
+        background: var(--green);
+        color: white;
+      }
+      .menu-toggle {
+        display: none;
+        border: 0;
+        background: none;
+        color: var(--green);
+        font-size: 24px;
+      }
+      .hero {
+        min-height: 660px;
+        position: relative;
+        display: flex;
+        align-items: flex-end;
+        color: white;
+        background:
+          linear-gradient(90deg, rgba(8, 35, 23, 0.78), rgba(8, 35, 23, 0.1)),
+          url("assets/images/hero.jpg") center/cover;
+      }
+      .hero:after {
+        content: "";
+        position: absolute;
+        inset: 45% 0 0;
+        background: linear-gradient(transparent, rgba(6, 25, 17, 0.45));
+      }
+      .hero-content {
+        position: relative;
+        z-index: 1;
+        padding: 110px 0 84px;
+        max-width: 850px;
+      }
+      .eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #9ccf9f;
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.19em;
+        text-transform: uppercase;
+      }
+      .eyebrow:before {
+        content: "";
+        width: 28px;
+        height: 2px;
+        background: #8dbb68;
+      }
+      .hero h1 {
+        font-size: clamp(44px, 7.4vw, 88px);
+        line-height: 1.02;
+        letter-spacing: -0.065em;
+        margin: 24px 0;
+      }
+      .hero h1 em {
+        font-family: Georgia, serif;
+        font-weight: 400;
+        color: var(--lime);
+      }
+      .hero p {
+        font-size: 17px;
+        line-height: 1.8;
+        color: #e6ece7;
+        max-width: 610px;
+      }
+      .hero-actions {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-top: 30px;
+      }
+      .hero .pill {
+        border-color: #ffffff80;
+        color: white;
+      }
+      .hero .pill.fill {
+        background: var(--lime);
+        border-color: var(--lime);
+        color: var(--deep);
+      }
+      .hero-note {
+        position: absolute;
+        right: 0;
+        bottom: 28px;
+        z-index: 2;
+        font-size: 11px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #ffffffb0;
+      }
+      .intro {
+        padding: 100px 0 110px;
+      }
+      .intro-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 90px;
+        align-items: center;
+      }
+      .intro-image {
+        height: 500px;
+        position: relative;
+      }
+      .intro-image img {
+        height: 100%;
+        border-radius: 4px;
+      }
+      .image-tag {
+        position: absolute;
+        left: -22px;
+        bottom: 28px;
+        background: var(--lime);
+        padding: 20px 24px;
+        color: var(--deep);
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+      }
+      .section-label {
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.17em;
+        text-transform: uppercase;
+        color: var(--green);
+      }
+      h2 {
+        font-size: clamp(34px, 4.5vw, 56px);
+        line-height: 1.08;
+        letter-spacing: -0.055em;
+        margin: 18px 0;
+      }
+      .intro p {
+        color: var(--muted);
+        font-size: 15px;
+        line-height: 1.9;
+      }
+      .statline {
+        display: flex;
+        gap: 35px;
+        border-top: 1px solid var(--line);
+        padding-top: 22px;
+        margin-top: 28px;
+      }
+      .stat strong {
+        font-size: 23px;
+        display: block;
+        color: var(--green);
+      }
+      .stat span {
+        font-size: 11px;
+        color: var(--muted);
+      }
+      .feature {
+        background: #f1f2e9;
+        padding: 92px 0;
+      }
+      .section-head {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 30px;
+        margin-bottom: 38px;
+      }
+      .section-head h2 {
+        max-width: 570px;
+        margin-bottom: 0;
+      }
+      .feature-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+      .feature-card {
+        position: relative;
+        height: 430px;
+        color: white;
+        overflow: hidden;
+        background: var(--deep);
+      }
+      .feature-card img {
+        height: 100%;
+        transition: transform 0.5s;
+      }
+      .feature-card:hover img {
+        transform: scale(1.04);
+      }
+      .feature-card:after {
+        content: "";
+        position: absolute;
+        inset: 30% 0 0;
+        background: linear-gradient(transparent, rgba(4, 23, 15, 0.88));
+      }
+      .feature-text {
+        position: absolute;
+        z-index: 1;
+        bottom: 28px;
+        left: 28px;
+        right: 24px;
+      }
+      .feature-text small {
+        color: var(--lime);
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+      .feature-text h3 {
+        font-size: 25px;
+        margin: 10px 0;
+      }
+      .feature-text p {
+        font-size: 13px;
+        color: #ffffffc9;
+        line-height: 1.65;
+        margin: 0;
+      }
+      .numbers {
+        background: var(--deep);
+        color: white;
+        padding: 68px 0;
+      }
+      .numbers-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+      }
+      .number {
+        border-left: 1px solid #ffffff30;
+        padding-left: 22px;
+      }
+      .number strong {
+        font-size: 34px;
+        color: var(--lime);
+        letter-spacing: -0.05em;
+      }
+      .number span {
+        display: block;
+        font-size: 11px;
+        color: #ffffff9c;
+        margin-top: 7px;
+      }
+      .products {
+        padding: 100px 0;
+      }
+      .product-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+      }
+      .product {
+        background: white;
+        border: 1px solid var(--line);
+        transition: 0.2s;
+      }
+      .product:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 15px 35px #20362912;
+      }
+      .product img {
+        height: 250px;
+        object-fit: contain;
+        padding: 20px;
+        background: #f3f0e8;
+      }
+      .product div {
+        padding: 18px;
+      }
+      .product h3 {
+        margin: 0 0 5px;
+        font-size: 15px;
+      }
+      .product p {
+        font-size: 12px;
+        color: var(--muted);
+        margin: 0;
+      }
+      .news {
+        padding: 90px 0;
+        background: #f1f2e9;
+      }
+      .news-layout {
+        display: grid;
+        grid-template-columns: 1.35fr 1fr 1fr;
+        gap: 18px;
+      }
+      .news-card {
+        background: white;
+      }
+      .news-card img {
+        height: 205px;
+      }
+      .news-card:first-child img {
+        height: 270px;
+      }
+      .news-card div {
+        padding: 21px;
+      }
+      .news-card small {
+        color: var(--green);
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+      .news-card h3 {
+        font-size: 17px;
+        line-height: 1.45;
+        margin: 10px 0;
+      }
+      .news-card p {
+        font-size: 12px;
+        color: var(--muted);
+        line-height: 1.65;
+      }
+      .cta {
+        padding: 80px 0;
+        background: var(--green);
+        color: white;
+      }
+      .cta-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 30px;
+      }
+      .cta h2 {
+        margin: 12px 0 0;
+      }
+      .cta p {
+        color: #ffffffbb;
+        max-width: 500px;
+        line-height: 1.8;
+      }
+      .cta .pill {
+        background: var(--lime);
+        border-color: var(--lime);
+        color: var(--deep);
+        white-space: nowrap;
+      }
+      .footer {
+        background: #fff;
+        padding: 52px 0 24px;
+      }
+      .footer-top {
+        display: flex;
+        justify-content: space-between;
+        gap: 40px;
+        padding-bottom: 36px;
+      }
+      .footer p {
+        font-size: 12px;
+        color: var(--muted);
+        line-height: 1.8;
+        max-width: 420px;
+      }
+      .footer-links {
+        display: flex;
+        gap: 45px;
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .footer-links div {
+        display: grid;
+        gap: 12px;
+        align-content: start;
+      }
+      .footer-links strong {
+        color: var(--ink);
+      }
+      .copyright {
+        border-top: 1px solid var(--line);
+        padding-top: 20px;
+        font-size: 11px;
+        color: var(--muted);
+      }
+      @media (max-width: 800px) {
+        .links {
+          display: none;
+          position: absolute;
+          left: 0;
+          right: 0;
+          top: 81px;
+          background: white;
+          padding: 24px;
+          flex-direction: column;
+          align-items: stretch;
+          border-bottom: 1px solid var(--line);
+        }
+        .links.open {
+          display: flex;
+        }
+        .menu-toggle {
+          display: block;
+        }
+        .header-cta {
+          display: none;
+        }
+        .hero {
+          min-height: 620px;
+        }
+        .intro-grid {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+        .intro-image {
+          height: 360px;
+          margin-left: 18px;
+        }
+        .feature-grid {
+          grid-template-columns: 1fr;
+        }
+        .feature-card {
+          height: 360px;
+        }
+        .numbers-grid {
+          grid-template-columns: 1fr 1fr;
+          row-gap: 32px;
+        }
+        .product-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+        .news-layout {
+          grid-template-columns: 1fr 1fr;
+        }
+        .news-card:first-child {
+          grid-column: 1/-1;
+        }
+        .cta-inner {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+        .footer-top {
+          flex-direction: column;
+        }
+        .footer-links {
+          flex-wrap: wrap;
+          gap: 28px;
+        }
+      }
+      @media (max-width: 500px) {
+        .wrap {
+          width: calc(100% - 36px);
+        }
+        .topline .wrap {
+          justify-content: center;
+        }
+        .topline span:last-child {
+          display: none;
+        }
+        .hero-content {
+          padding-bottom: 90px;
+        }
+        .hero p {
+          font-size: 15px;
+        }
+        .intro,
+        .products {
+          padding: 72px 0;
+        }
+        .section-head {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+        .numbers-grid {
+          gap: 22px 12px;
+        }
+        .number {
+          padding-left: 12px;
+        }
+        .number strong {
+          font-size: 27px;
+        }
+        .product img {
+          height: 190px;
+        }
+        .news-layout {
+          grid-template-columns: 1fr;
+        }
+        .news-card:first-child {
+          grid-column: auto;
+        }
+        .footer-links {
+          gap: 24px;
+        }
+        .statline {
+          gap: 20px;
+        }
+        .stat strong {
+          font-size: 19px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *:before,
+        *:after {
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="topline">
+      <div class="wrap">
+        <span>Teaching Factory · Politeknik Negeri Jember</span
+        ><span>Belajar · Mengolah · Berinovasi</span>
+      </div>
     </div>
-
-    <!-- HEADER: navigasi utama dan akses ke layanan situs. -->
-    <header class="site-header" id="top">
-        <div class="wrap header-inner">
-            <a class="brand" href="./">
-                <span class="brand-mark">UHT<span class="brand-dot">.</span></span>
-                <span class="brand-copy"><strong>TEFA UHT</strong><small>Politeknik Negeri Jember</small></span>
-            </a>
-            <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Toggle navigation"
-                aria-controls="mainNav">
-                <span></span><span></span><span></span>
-            </button>
-            <nav class="main-nav" id="mainNav" aria-label="Primary">
-                <a class="nav-link active" href="./">Home</a>
-                <a class="nav-link" href="about/">About</a>
-                <div class="nav-dropdown">
-                    <button class="nav-link dropdown-trigger" type="button">R&amp;D Services <svg class="caret"
-                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                            <path d="M6 9l6 6 6-6" />
-                        </svg></button>
-                    <div class="dropdown-menu">
-                        <a href="research-development/">Overview</a>
-                        <a href="research-development/#project-inquiry">Project Inquiry</a>
-                    </div>
-                </div>
-                <div class="nav-dropdown">
-                    <button class="nav-link dropdown-trigger" type="button">Facilities <svg class="caret"
-                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                            <path d="M6 9l6 6 6-6" />
-                        </svg></button>
-                    <div class="dropdown-menu">
-                        <a href="facilities/overview/">Overview</a>
-                        <a href="facilities/gallery/">Gallery</a>
-                    </div>
-                </div>
-                <div class="nav-dropdown">
-                    <button class="nav-link dropdown-trigger" type="button">Products <svg class="caret"
-                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                            <path d="M6 9l6 6 6-6" />
-                        </svg></button>
-                    <div class="dropdown-menu">
-                        <a href="products/catalogue/">Catalogue</a>
-                        <a href="products/milk-knowledge/">Milk Knowledge</a>
-                        <a href="products/event-orders/">Event Orders</a>
-                    </div>
-                </div>
-                <div class="nav-dropdown">
-                    <button class="nav-link dropdown-trigger" type="button">Get Involved <svg class="caret"
-                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                            <path d="M6 9l6 6 6-6" />
-                        </svg></button>
-                    <div class="dropdown-menu">
-                        <a href="get-involved/facility-visit/">Facility Visit</a>
-                        <a href="get-involved/contact/">Contact</a>
-                    </div>
-                </div>
-                <a class="nav-link nav-cta" href="get-involved/contact/">Contact</a>
-            </nav>
-            <a class="header-cta" href="get-involved/contact/">Contact →</a>
-        </div>
+    <header class="header">
+      <div class="wrap nav">
+        <a class="brand" href="./" aria-label="TEFA UHT beranda"
+          >TEFA UHT<i>.</i></a
+        >
+        <nav class="links" id="main-nav" aria-label="Navigasi utama">
+          <a href="about/">Tentang</a
+          ><a href="facilities/overview/">Fasilitas</a
+          ><a href="products/catalogue/">Produk</a
+          ><a href="research-development/">Layanan R&amp;D</a
+          ><a href="get-involved/contact/">Kontak</a>
+        </nav>
+        <a class="pill header-cta" href="get-involved/contact/"
+          >Jadi Mitra <span>↗</span></a
+        ><button
+          class="menu-toggle"
+          type="button"
+          aria-label="Buka navigasi"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          ☰
+        </button>
+      </div>
     </header>
-
     <main>
-        <!-- HERO: pesan utama, tautan aksi, dan ringkasan fasilitas. -->
-        <section class="hero">
-            <div class="wrap">
-                <div class="hero-grid">
-                    <div>
-                        <span class="eyebrow">Learning · Production · Innovation</span>
-                        <h1>From product ideas<br>to <em>real innovation.</em></h1>
-                        <p class="lead">A Teaching Factory at Politeknik Negeri Jember for food processing, campus
-                            production, and product development.</p>
-                        <div class="hero-actions">
-                            <a class="btn btn-primary" href="research-development/">Explore R&amp;D Services
-                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.2">
-                                    <path d="M7 17L17 7M9 7h8v8" />
-                                </svg>
-                            </a>
-                            <a class="btn btn-ghost" href="about/">Discover TEFA UHT</a>
-                        </div>
-                    </div>
-                    <div class="hero-media">
-                        <img src="./assets/images/hero.jpg"
-                            alt="Illustrative image of a food processing environment">
-                        <div class="hero-card">
-                            <span class="badge accent">Pilot-scale</span>
-                            <p>Liquid food processing — from formulation to small-batch production trials.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="stat-strip">
-                    <div class="stat"><strong>3 Pillars</strong><span>Learning, production &amp; industrial
-                            R&amp;D</span></div>
-                    <div class="stat"><strong>1,000 L</strong><span>Published capacity per production batch</span></div>
-                    <div class="stat"><strong>PLC</strong><span>Centralised process control</span></div>
-                </div>
-                <p class="form-note" style="margin-top:16px">The facility's published production capacity is up to
-                    1,000 litres per process.</p>
+      <section class="hero">
+        <div class="wrap hero-content">
+          <div class="eyebrow">Mengolah potensi, membangun masa depan</div>
+          <h1>Dari ide pangan<br />menjadi <em>inovasi nyata.</em></h1>
+          <p>
+            Teaching Factory UHT Politeknik Negeri Jember mempertemukan
+            pembelajaran terapan, produksi kampus, dan riset industri dalam satu
+            fasilitas pengolahan pangan cair.
+          </p>
+          <div class="hero-actions">
+            <a class="pill fill" href="research-development/"
+              >Jelajahi layanan R&amp;D <span>↗</span></a
+            ><a class="pill" href="facilities/overview/">Kenali fasilitas</a>
+          </div>
+        </div>
+        <div class="wrap hero-note">Politeknik Negeri Jember · Jawa Timur</div>
+      </section>
+      <section class="intro">
+        <div class="wrap intro-grid">
+          <div class="intro-image">
+            <img
+              src="assets/images/practical-learning.jpeg"
+              alt="Mahasiswa belajar langsung di fasilitas Teaching Factory"
+              loading="lazy"
+            />
+            <div class="image-tag">PRAKTIK LANGSUNG<br />DI LINI PRODUKSI</div>
+          </div>
+          <div>
+            <div class="section-label">Sekilas TEFA UHT</div>
+            <h2>Ruang belajar yang bergerak seperti industri.</h2>
+            <p>
+              Di sini, teori bertemu proses nyata. Mahasiswa belajar memahami
+              alur produksi dan kendali proses, sementara mitra dapat
+              mengeksplorasi pengembangan produk pangan cair melalui skala
+              pilot.
+            </p>
+            <p>
+              Dengan fasilitas UHT dan pengemasan aseptik, kami menjembatani
+              kebutuhan pendidikan vokasi dengan tantangan pengolahan pangan
+              masa kini.
+            </p>
+            <div class="statline">
+              <div class="stat">
+                <strong>1.000 L</strong><span>Kapasitas per batch</span>
+              </div>
+              <div class="stat">
+                <strong>3 peran</strong><span>Belajar · Produksi · Riset</span>
+              </div>
+              <div class="stat">
+                <strong>PLC</strong><span>Kendali proses</span>
+              </div>
             </div>
-        </section>
-
-        <!-- TIGA PERAN: pembelajaran, produksi kampus, dan R&D. -->
-        <section class="section">
-            <div class="wrap">
-                <div class="section-head">
-                    <div>
-                        <span class="eyebrow">A Teaching Factory with three roles</span>
-                        <h2>Learning meets<br><em>real-world industry.</em></h2>
-                    </div>
-                    <p>TEFA UHT connects practical learning, campus production, and industrial research in one
-                        pilot-scale environment.</p>
-                </div>
-                <div class="card-grid">
-                    <article class="card">
-                        <div class="num">01</div>
-                        <h3>Learning &amp; Practicum</h3>
-                        <p>Students learn production workflows, equipment operation, and troubleshooting across dairy
-                            and liquid food processing.</p>
-                    </article>
-                    <article class="card featured">
-                        <div class="num">02</div>
-                        <h3>Campus Production</h3>
-                        <p>Pasteurized milk and selected liquid food products support canteens, orientation, graduation,
-                            and campus events.</p>
-                    </article>
-                    <article class="card">
-                        <div class="num">03</div>
-                        <h3>Industrial R&amp;D</h3>
-                        <p>A pilot-scale setting for product trials with industry partners — subject to project fit and
-                            facility readiness.</p>
-                    </article>
-                </div>
+            <a class="pill" style="margin-top: 26px" href="about/"
+              >Tentang TEFA UHT <span>↗</span></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="feature">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="section-label">
+                Satu fasilitas, banyak kemungkinan
+              </div>
+              <h2>Proses nyata. Pengalaman yang relevan.</h2>
             </div>
-        </section>
-
-        <!-- TEASER R&D: pengantar layanan uji produk dan kolaborasi industri. -->
-        <section class="section cream">
-            <div class="wrap">
-                <div class="split">
-                    <div>
-                        <span class="eyebrow">Industrial product exploration</span>
-                        <h2>Test the process<br>before the <em>next step.</em></h2>
-                        <p class="lead">Explore liquid food processing ideas in a pilot-scale environment, at a scale
-                            that makes early project discussion meaningful.</p>
-                        <p>Production runs may require roughly 300 to 2,000 litres of raw material. Project fit,
-                            material volume, process route, packaging, and schedule are reviewed together with the TEFA
-                            UHT team.</p>
-                        <a class="btn btn-ghost" href="research-development/">Explore R&amp;D Services →</a>
-                    </div>
-                    <div class="split-media">
-                        <img src="./assets/images/industrial.jpg"
-                            alt="Industrial processing equipment (illustrative)">
-                    </div>
-                </div>
+            <a class="pill" href="facilities/overview/"
+              >Jelajahi fasilitas <span>↗</span></a
+            >
+          </div>
+          <div class="feature-grid">
+            <a class="feature-card" href="facilities/overview/"
+              ><img
+                src="assets/images/mesin.jpg"
+                alt="Mesin pengolahan di fasilitas TEFA UHT"
+                loading="lazy"
+              />
+              <div class="feature-text">
+                <small>01 · Pembelajaran</small>
+                <h3>Belajar dengan mengoperasikan</h3>
+                <p>
+                  Kenali proses, parameter, dan disiplin kerja langsung di
+                  fasilitas pengolahan.
+                </p>
+              </div></a
+            ><a class="feature-card" href="products/catalogue/"
+              ><img
+                src="assets/images/packing-botol.jpg"
+                alt="Proses pengemasan produk"
+                loading="lazy"
+              />
+              <div class="feature-text">
+                <small>02 · Produksi kampus</small>
+                <h3>Produk untuk komunitas kampus</h3>
+                <p>
+                  Mendukung kebutuhan produk pangan cair untuk kegiatan dan
+                  lingkungan kampus.
+                </p>
+              </div></a
+            ><a class="feature-card" href="research-development/"
+              ><img
+                src="assets/images/rnd.jpeg"
+                alt="Kegiatan riset dan pengembangan"
+                loading="lazy"
+              />
+              <div class="feature-text">
+                <small>03 · Kolaborasi industri</small>
+                <h3>Uji gagasan pada skala pilot</h3>
+                <p>
+                  Eksplorasi formulasi dan proses bersama tim TEFA sesuai
+                  kebutuhan proyek.
+                </p>
+              </div></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="numbers">
+        <div class="wrap numbers-grid">
+          <div class="number">
+            <strong>1.000 L</strong><span>Kapasitas proses per batch</span>
+          </div>
+          <div class="number">
+            <strong>300–2.000 L</strong><span>Rentang bahan baku uji coba</span>
+          </div>
+          <div class="number">
+            <strong>PLC</strong><span>Sistem kendali proses terpusat</span>
+          </div>
+          <div class="number">
+            <strong>UHT</strong><span>Pengolahan dan pengemasan aseptik</span>
+          </div>
+        </div>
+      </section>
+      <section class="products">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="section-label">Produk &amp; pengetahuan</div>
+              <h2>Dari produk kampus hingga wawasan proses.</h2>
             </div>
-        </section>
-
-        <!-- JELAJAHI: pintasan ke fasilitas, produk, dan pengetahuan susu. -->
-        <section class="section dark">
-            <div class="wrap">
-                <div class="section-head">
-                    <div>
-                        <span class="eyebrow light">Explore the facility</span>
-                        <h2>One place.<br><em>Multiple possibilities.</em></h2>
-                    </div>
-                    <p>Explore our facilities, products, and processing methods.</p>
-                </div>
-                <div class="card-grid">
-                    <article class="card">
-                        <div class="num">A</div>
-                        <h3>Facilities &amp; Technology</h3>
-                        <p>UHT line, sterilization equipment, automatic packaging, and PLC-based control alongside other valuale resources.</p>
-                        <a class="btn btn-light" href="facilities/overview/"
-                            style="margin-top:16px;align-self:flex-start">View facilities →</a>
-                    </article>
-                    <article class="card">
-                        <div class="num">B</div>
-                        <h3>Products &amp; Exploration</h3>
-                        <p>Current pasteurized milk varieties and non-dairy liquid products that have been explored.</p>
-                        <a class="btn btn-light" href="products/catalogue/" style="margin-top:16px;align-self:flex-start">View
-                            products →</a>
-                    </article>
-                    <article class="card">
-                        <div class="num">C</div>
-                        <h3>Milk Knowledge</h3>
-                        <p>Understand the differences between pasteurization, sterilization, and UHT processing.</p>
-                        <a class="btn btn-light" href="products/milk-knowledge/"
-                            style="margin-top:16px;align-self:flex-start">Learn the process →</a>
-                    </article>
-                </div>
+            <a class="pill" href="products/catalogue/"
+              >Lihat katalog <span>↗</span></a
+            >
+          </div>
+          <div class="product-grid">
+            <a class="product" href="products/catalogue/"
+              ><img
+                src="assets/images/products/plain-milk.png"
+                alt="Susu pasteurisasi plain"
+                loading="lazy"
+              />
+              <div>
+                <h3>Susu pasteurisasi</h3>
+                <p>Produk susu untuk kebutuhan kampus</p>
+              </div></a
+            ><a class="product" href="products/catalogue/"
+              ><img
+                src="assets/images/products/strawberry-milk.png"
+                alt="Susu rasa stroberi"
+                loading="lazy"
+              />
+              <div>
+                <h3>Varian rasa</h3>
+                <p>Eksplorasi pangan cair beragam rasa</p>
+              </div></a
+            ><a class="product" href="products/milk-knowledge/"
+              ><img
+                src="assets/images/milk-knowledge.webp"
+                alt="Pengetahuan tentang pengolahan susu"
+                loading="lazy"
+              />
+              <div>
+                <h3>Milk knowledge</h3>
+                <p>Mengenal pasteurisasi, UHT, dan sterilisasi</p>
+              </div></a
+            ><a class="product" href="products/event-orders/"
+              ><img
+                src="assets/images/products/susu-uht.png"
+                alt="Produk susu UHT"
+                loading="lazy"
+              />
+              <div>
+                <h3>Pesanan acara</h3>
+                <p>Produk untuk kegiatan internal kampus</p>
+              </div></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="news">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="section-label">Cerita dari TEFA</div>
+              <h2>Aktivitas, kolaborasi, dan kabar terbaru.</h2>
             </div>
-        </section>
-
-        <!-- PENGGUNA: kelompok yang dilayani TEFA UHT. -->
-        <section class="section">
-            <div class="wrap">
-                <div class="section-head">
-                    <div>
-                        <span class="eyebrow">Who we serve</span>
-                        <h2>Built around<br><em>different needs.</em></h2>
-                    </div>
-                    <p>Find the right way to explore or work with TEFA UHT.</p>
-                </div>
-                <div class="feature-list">
-                    <article><b>01</b>
-                        <div>
-                            <h3>Public visitors</h3>
-                            <p>Explore product information, facility location, and basic knowledge about liquid food and
-                                milk processing.</p>
-                        </div>
-                    </article>
-                    <article><b>02</b>
-                        <div>
-                            <h3>Industry partners</h3>
-                            <p>Learn about the pilot plant environment and discuss whether a new product trial may fit
-                                the facility's capabilities.</p>
-                        </div>
-                    </article>
-                    <article><b>03</b>
-                        <div>
-                            <h3>Campus event committees</h3>
-                            <p>Ask about product supply for internal campus activities, including event dates, flavours,
-                                and estimated quantities.</p>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- CTA: ajakan untuk memulai konsultasi proyek. -->
-        <section class="cta-band">
-            <div class="wrap cta-inner">
-                <h2>Have an idea worth <em>exploring?</em></h2>
-                <a class="btn btn-primary" href="research-development/#project-inquiry">Start an R&amp;D project inquiry →</a>
-            </div>
-        </section>
+            <a class="pill" href="about/"
+              >Kenali kegiatan kami <span>↗</span></a
+            >
+          </div>
+          <div class="news-layout">
+            <article class="news-card">
+              <img
+                src="assets/images/industrial.jpg"
+                alt="Fasilitas pengolahan industri"
+                loading="lazy"
+              />
+              <div>
+                <small>Fasilitas</small>
+                <h3>
+                  Melihat lebih dekat proses dan fasilitas pengolahan TEFA UHT
+                </h3>
+                <p>
+                  Kenali fasilitas yang mendukung kegiatan praktik, produksi,
+                  dan uji coba pangan cair.
+                </p>
+                <a href="facilities/overview/">Lihat fasilitas ↗</a>
+              </div>
+            </article>
+            <article class="news-card">
+              <img
+                src="assets/images/foto-bersama-duta-polije.png"
+                alt="Komunitas Politeknik Negeri Jember"
+                loading="lazy"
+              />
+              <div>
+                <small>Kampus</small>
+                <h3>Kolaborasi tumbuh dari pengalaman belajar bersama</h3>
+                <p>
+                  Teaching Factory membuka ruang belajar yang dekat dengan
+                  praktik profesional.
+                </p>
+                <a href="about/">Tentang kami ↗</a>
+              </div>
+            </article>
+            <article class="news-card">
+              <img
+                src="assets/images/controlling.jpg"
+                alt="Pengendalian proses pengolahan"
+                loading="lazy"
+              />
+              <div>
+                <small>Teknologi proses</small>
+                <h3>Kendali proses sebagai bagian dari mutu produk</h3>
+                <p>
+                  PLC membantu operator memantau dan mengendalikan parameter
+                  produksi.
+                </p>
+                <a href="facilities/overview/">Pelajari fasilitas ↗</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="cta">
+        <div class="wrap cta-inner">
+          <div>
+            <div class="eyebrow">Mari mulai percakapan</div>
+            <h2>Punya gagasan untuk<br />dikembangkan bersama?</h2>
+            <p>
+              Diskusikan kebutuhan uji coba, kunjungan fasilitas, atau peluang
+              kemitraan dengan tim TEFA UHT.
+            </p>
+          </div>
+          <a class="pill" href="research-development/#project-inquiry"
+            >Diskusikan proyek <span>↗</span></a
+          >
+        </div>
+      </section>
     </main>
-
-    <!-- FOOTER: identitas, tautan halaman, dan informasi penutup. -->
-    <footer class="site-footer">
-        <div class="wrap footer-grid">
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div>
+            <a class="brand" href="./">TEFA UHT<i>.</i></a>
+            <p>
+              Teaching Factory UHT<br />Politeknik Negeri Jember<br />Jl.
+              Mastrip, Jember 68101, Jawa Timur<br /><a
+                href="mailto:tefa.uht@polije.ac.id"
+                >tefa.uht@polije.ac.id</a
+              >
+            </p>
+          </div>
+          <div class="footer-links">
             <div>
-                <a class="brand" href="./">
-                    <span class="brand-mark">UHT<span class="brand-dot">.</span></span>
-                    <span class="brand-copy"><strong>TEFA UHT</strong><small>Politeknik Negeri Jember</small></span>
-                </a>
-                <p class="footer-tagline">Learning. Production. Innovation.</p>
+              <strong>Jelajahi</strong><a href="about/">Tentang Kami</a
+              ><a href="facilities/overview/">Fasilitas</a
+              ><a href="facilities/gallery/">Galeri</a>
             </div>
             <div>
-                <h4>Explore</h4>
-                <ul>
-                    <li><a href="about/">About</a></li>
-                    <li><a href="facilities/overview/">Facilities</a></li>
-                    <li><a href="products/catalogue/">Products</a></li>
-                    <li><a href="products/milk-knowledge/">Milk Knowledge</a></li>
-                </ul>
+              <strong>Produk &amp; layanan</strong
+              ><a href="products/catalogue/">Katalog Produk</a
+              ><a href="research-development/">Layanan R&amp;D</a
+              ><a href="get-involved/facility-visit/">Kunjungan Fasilitas</a>
             </div>
             <div>
-                <h4>Services</h4>
-                <ul>
-                    <li><a href="research-development/">R&amp;D Services</a></li>
-                    <li><a href="get-involved/facility-visit/">Facility Visit</a></li>
-                    <li><a href="products/event-orders/">Event Orders</a></li>
-                </ul>
+              <strong>Hubungi</strong><a href="get-involved/contact/">Kontak</a
+              ><a href="get-involved/contact/">Kemitraan</a>
             </div>
-            <div>
-                <h4>Get Involved</h4>
-                <ul>
-
-                    <li><a href="get-involved/contact/">Contact</a></li>
-                    <li><a href="#top">Back to top ↑</a></li>
-                </ul>
-            </div>
+          </div>
         </div>
-        <div class="wrap footer-bottom">
-            <span>© 2026 TEFA UHT · Politeknik Negeri Jember, Jember, East Java</span>
-            <span>Facility manager: Hutama Puranto Aji</span>
-        </div>
+        <div class="copyright">© 2026 TEFA UHT · Politeknik Negeri Jember</div>
+      </div>
     </footer>
-
-    <script src="assets/main.js" defer></script>
-</body>
-
+    <script>
+      const menuButton = document.querySelector(".menu-toggle"),
+        navigation = document.querySelector("#main-nav");
+      menuButton.addEventListener("click", () => {
+        const open = menuButton.getAttribute("aria-expanded") !== "true";
+        menuButton.setAttribute("aria-expanded", String(open));
+        menuButton.setAttribute(
+          "aria-label",
+          open ? "Tutup navigasi" : "Buka navigasi",
+        );
+        navigation.classList.toggle("open", open);
+      });
+      navigation.addEventListener("click", (event) => {
+        if (event.target.closest("a")) {
+          navigation.classList.remove("open");
+          menuButton.setAttribute("aria-expanded", "false");
+          menuButton.setAttribute("aria-label", "Buka navigasi");
+        }
+      });
+    </script>
+  </body>
 </html>
