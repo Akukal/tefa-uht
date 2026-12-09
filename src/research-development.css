@@ -520,7 +520,7 @@ em {
     width: 420px;
     height: 420px;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(217, 130, 43, .18), transparent 70%);
+    /* background: radial-gradient(circle, rgba(217, 130, 43, .18), transparent 70%); */
     pointer-events: none
 }
 

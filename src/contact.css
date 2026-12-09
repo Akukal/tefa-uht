@@ -522,13 +522,13 @@ em {
     display: grid;
     grid-template-columns: 1.1fr .9fr;
     gap: 48px;
-    align-items: end;
     margin-bottom: 56px
 }
 
 .section-head p {
     color: var(--muted);
     margin: 0;
+    text-align: left;
     max-width: 42ch;
     font-size: 16px
 }
